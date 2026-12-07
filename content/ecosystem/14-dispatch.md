@@ -51,7 +51,7 @@ rollback, remote participant trust or general machine-loss recovery.
 
 ## Upgrade to 1.4.0
 
-Dispatch 1.4.0 adds revision-bound approval recovery, graph settlement and retained-host recovery, with resource and attempt accounting. Back up persisted state and stop older workers before upgrading. Filesystem and SQLite paused-workflow upgrade, restart and recovery checks passed. Experimental graph/operator state remains bound to its original source and dependency identities; automatic cross-version graph migration is not supported. Follow the [release and upgrade evidence](https://github.com/kujolang/dispatch/blob/v1.4.0/docs/audits/dispatch-1.4.0-release.md).
+Dispatch 1.4.0 adds revision-bound approval recovery, graph settlement and retained-host recovery, with resource and attempt accounting. Back up persisted state and stop older workers before upgrading. Filesystem and SQLite paused-workflow upgrade, restart and recovery checks passed. Experimental graph/operator state remains bound to its original source and dependency identities; automatic cross-version graph migration is not supported. Follow the [release and upgrade evidence](https://github.com/kujolang/dispatch/releases/tag/v1.4.0).
 
 ## Inspect the evidence
 
