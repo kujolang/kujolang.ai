@@ -1,0 +1,82 @@
+WEBVTT
+
+00:04.350 --> 00:09.367
+This one-line bug sent a three-billion-
+parameter model request down the wrong
+
+00:09.367 --> 00:14.320
+path. We’re replaying the actual fix from
+this repository, and using Kujo for
+
+00:14.320 --> 00:16.378
+Gemini CLI to verify the result.
+
+00:17.683 --> 00:22.758
+Start with the release archive. Check its
+published checksum, extract it, and
+
+00:22.758 --> 00:28.031
+install the extension in Gemini. The MCP
+list confirms Kujo is connected in this
+
+00:28.031 --> 00:28.690
+workspace.
+
+00:30.017 --> 00:34.363
+The regression test covers the fixed-
+location edit route. Separately, the
+
+00:34.363 --> 00:38.827
+operator binds the source file to the
+checksum from the reviewed fix commit.
+
+00:38.827 --> 00:41.998
+That gives Kujo an expected result before
+Gemini runs.
+
+00:43.317 --> 00:48.701
+The regression test fails on the old
+code. Gemini's headless run completes,
+
+00:48.701 --> 00:54.086
+but the source checksum still differs.
+Kujo records failed verification and
+
+00:54.086 --> 00:57.388
+returns exit code one, so automation can
+stop.
+
+00:58.717 --> 01:03.826
+Now the operator applies the historical
+patch. The change admits fixed-location
+
+01:03.826 --> 01:09.000
+requests to the three-B route. The same
+regression test now passes. The expected
+
+01:09.000 --> 01:11.070
+checksum stays exactly the same.
+
+01:12.383 --> 01:17.391
+Run Gemini headlessly again. This
+recording uses a local, scripted model
+
+01:17.391 --> 01:22.885
+endpoint, while Gemini and the Kujo tools
+run for real. Kujo checks the patched
+
+01:22.885 --> 01:26.362
+bytes, records a pass, and returns exit
+code zero.
+
+01:27.683 --> 01:32.732
+Use inspect with the returned receipt ID.
+You can see the Gemini session, the
+
+01:32.732 --> 01:37.583
+verified path, and the expected and
+observed hashes. A separate regression
+
+01:37.583 --> 01:42.173
+test proves the behavior. The receipt
+proves which bytes were checked.

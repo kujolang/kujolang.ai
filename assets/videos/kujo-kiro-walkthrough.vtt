@@ -1,0 +1,89 @@
+WEBVTT
+
+00:04.520 --> 00:08.600
+Install Kujo Kiro from the checkout, point
+it at your project, and
+
+00:08.760 --> 00:13.080
+open Kiro from that workspace. The Kiro
+command line lists the Kujo
+
+00:13.160 --> 00:13.880
+server.
+
+00:16.520 --> 00:19.880
+Here is a Kiro spec with an acceptance
+criterion for the published
+
+00:19.960 --> 00:24.600
+price. A design decision and a completed
+task both link to criterion
+
+00:24.680 --> 00:29.480
+one point one. Kujo still reports the
+implementation as unverified.
+
+00:31.520 --> 00:36.720
+From Kiro, call Kujo Spec Verify on
+pricing. Kujo Eval compares the
+
+00:36.800 --> 00:40.800
+file with the approved digest. Then call
+Kujo Evidence with the
+
+00:41.040 --> 00:45.440
+returned receipt ID. The result from Kiro
+matches the local receipt.
+
+00:48.520 --> 00:52.600
+Now change the artifact. The old receipt
+stays on disk, but the
+
+00:52.680 --> 00:57.000
+evidence becomes stale. Rerun the check and
+it fails. Edit the
+
+00:57.080 --> 01:01.480
+criterion and the old result stays stale.
+Restore the approved output
+
+01:01.560 --> 01:04.600
+and run the check again to get a new
+passing receipt.
+
+01:07.520 --> 01:11.680
+For a second look, the Kiro commander
+delegates to the named Kujo code
+
+01:11.840 --> 01:15.440
+reviewer. Kiro asks for permission to
+delegate and to read the
+
+01:15.520 --> 01:19.360
+evidence. The reviewer retrieves the same
+receipt for criterion one
+
+01:19.440 --> 01:20.320
+point one.
+
+01:22.520 --> 01:26.200
+Workcell verified twelve manifest files in
+a Docker container with
+
+01:26.280 --> 01:30.440
+networking off. A Web Ops fixture verified
+its package with zero
+
+01:30.520 --> 01:32.920
+provider calls and stopped at approval.
+
+01:36.520 --> 01:40.680
+Before a release, ShipCheck reports the
+gate and its warnings. The
+
+01:40.760 --> 01:44.760
+spec, verification status, and receipts
+give you a record you can
+
+01:44.960 --> 01:45.720
+return to.

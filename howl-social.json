@@ -4477,6 +4477,34 @@
       "font_file": "assets/css/fonts/DepartureMono-Regular.woff2"
     },
     {
+      "id": "kujo-gemini-cli",
+      "title": "Kujo for Gemini CLI",
+      "tagline": "Local verification and inspectable receipts.",
+      "file": "social-card.txt",
+      "variant": "social",
+      "label": "tooling",
+      "url": "kujolang.ai/ecosystem/kujo-gemini-cli/",
+      "background_image": "assets/images/ecosystem/gemini-cli-verification-terminal.webp",
+      "font_file": "assets/css/fonts/DepartureMono-Regular.woff2",
+      "show_border": false,
+      "show_url": false,
+      "caption": "Run local checks in Gemini CLI and inspect the receipt."
+    },
+    {
+      "id": "kujo-kiro",
+      "title": "Kujo Kiro",
+      "tagline": "Local acceptance checks for Kiro specifications.",
+      "file": "social-card.txt",
+      "variant": "social",
+      "label": "tooling",
+      "url": "kujolang.ai/ecosystem/kujo-kiro/",
+      "background_image": "assets/images/ecosystem/kiro-specification-inspection-bench.webp",
+      "font_file": "assets/css/fonts/DepartureMono-Regular.woff2",
+      "show_border": false,
+      "show_url": false,
+      "caption": "Trace Kiro requirements to local acceptance checks."
+    },
+    {
       "id": "kujo-hermes",
       "title": "Kujo Hermes",
       "tagline": "Engineering checks. Human approvals. Inspectable receipts.",
