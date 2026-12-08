@@ -674,6 +674,36 @@
     background: linear-gradient(90deg, var(--sk-surface-page) 0%, color-mix(in srgb, var(--sk-surface-page) 96%, transparent) 42%, color-mix(in srgb, var(--sk-surface-page) 44%, transparent) 68%, transparent 100%);
   }
 
+  .tool-hero--featured-art {
+    display: flex;
+    flex-direction: column;
+    padding-block-end: 0;
+  }
+
+  .tool-hero--featured-art .tool-hero__media {
+    position: relative;
+    z-index: auto;
+    order: 1;
+    inline-size: 100%;
+    block-size: clamp(11rem, 31vw, 24rem);
+    margin-block-start: var(--sk-space-8);
+    background: #fff;
+  }
+
+  .tool-hero--featured-art .tool-hero__media .featured-image {
+    object-fit: contain;
+  }
+
+  .tool-hero--featured-art .tool-hero__wash {
+    display: none;
+  }
+
+  @media (max-width: 40rem) {
+    .tool-hero--featured-art .tool-hero__media .featured-image {
+      object-fit: cover;
+    }
+  }
+
   .page-hero .sk-hero__inner {
     inline-size: min(100%, var(--sk-size-content-xl));
     max-inline-size: var(--sk-size-content-xl);

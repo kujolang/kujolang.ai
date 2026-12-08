@@ -4614,7 +4614,12 @@ func build_site(settings) {
 					}
 				}
 
+				hero_class := ""
+				if collection_slug == "ecosystem" && slug == "kujo-openclaw" {
+					hero_class = " tool-hero--featured-art"
+				}
 				item_inner := apply_template(selected_collection_template, {
+					"hero_class": hero_class,
 					"title": title,
 					"description": description,
 					"install_command": meta_string(meta, "install_command", ""),

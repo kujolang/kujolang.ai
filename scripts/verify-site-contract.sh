@@ -585,6 +585,7 @@ done
 
 require_text "${output_dir}/integrations/index.html" 'href="/ecosystem/kujo-openclaw/#walkthrough"'
 require_text "${output_dir}/integrations/index.html" '<!--email_off--><code>openclaw plugins install clawhub:kujo-openclaw@0.11.0 --accept-capabilities</code><!--/email_off-->'
+require_text "${output_dir}/ecosystem/kujo-openclaw/index.html" 'class="sk-hero tool-hero tool-hero--featured-art"'
 require_text "${output_dir}/ecosystem/kujo-openclaw/index.html" '<figure id="walkthrough">'
 for openclaw_page in "${output_dir}/integrations/index.html" "${output_dir}/ecosystem/kujo-openclaw/index.html"; do
 	require_text "$openclaw_page" 'openclaw plugins install clawhub:kujo-openclaw@0.11.0 --accept-capabilities'
