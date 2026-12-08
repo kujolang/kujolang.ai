@@ -1,0 +1,51 @@
+WEBVTT
+
+00:00:03.000 --> 00:00:07.894
+Before you commit a change, see what your
+Grok Build agent actually checked. Kujo
+
+00:00:07.894 --> 00:00:11.640
+reviews the local diff and gives you
+evidence you can inspect.
+
+00:00:12.500 --> 00:00:18.176
+Bind a Git checkout during Kujo setup.
+Then open Customize in the desktop app,
+
+00:00:18.176 --> 00:00:23.707
+choose MCPs, and enable Kujo Workspace.
+Six tools are now available for that
+
+00:00:23.707 --> 00:00:24.289
+project.
+
+00:00:24.875 --> 00:00:29.545
+Ask Grok Build to review the changed
+pricing file. This run keeps your files
+
+00:00:29.545 --> 00:00:33.355
+untouched and uses the Kujo tools from the
+approved workspace.
+
+00:00:33.750 --> 00:00:39.127
+The agent checks the workspace, inspects
+PatchBrief, and runs it on the local Git
+
+00:00:39.127 --> 00:00:43.110
+diff. One file changed, with one line
+added and one removed.
+
+00:00:43.750 --> 00:00:48.177
+The agent looks up the receipt and
+confirms it matches. Export the same
+
+00:00:48.177 --> 00:00:52.230
+receipt locally to verify what ran and
+check the digest yourself.
+
+00:00:53.750 --> 00:00:59.438
+Install Kujo for Grok Build. Ask for a
+review of your next change and see exactly
+
+00:00:59.438 --> 00:01:00.070
+what ran.

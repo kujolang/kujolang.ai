@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add Kujo for Grok Build 0.1.0 to the tooling catalog and integration guide, with a captioned pricing review, a dither hero, and a Howl sharing card.
+
 - Add Kujo for Gemini CLI 0.9.2 and Kujo Kiro 0.2.0 to the tooling catalog and integration guide. Each page includes setup instructions, a captioned walkthrough, and matching hero and social artwork.
 
 - Adopt the complete SiteKit 1.2.0 distribution, publish current recipe/release guidance, and verify vendored asset integrity through the site build.
