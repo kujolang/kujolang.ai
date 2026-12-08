@@ -573,11 +573,7 @@ for integration in kujo-gemini-cli kujo-kiro kujo-grokbuild kujo-openclaw; do
 	require_file "${output_dir}/assets/videos/${integration}-walkthrough.mp4"
 	require_file "${output_dir}/assets/videos/${integration}-walkthrough.vtt"
 	require_file "${output_dir}/assets/images/${integration}-walkthrough-poster.jpg"
-	if [[ "$integration" == kujo-openclaw ]]; then
-		require_text "$integration_html" 'width="1672" height="941"'
-	else
-		require_text "$integration_html" 'width="1916" height="821"'
-	fi
+	require_text "$integration_html" 'width="1916" height="821"'
 	require_text "$integration_html" 'kind="captions"'
 	require_text "$integration_html" '"@type": "VideoObject"'
 	reject_text "$integration_html" 'INTEGRATION_WALKTHROUGH'
