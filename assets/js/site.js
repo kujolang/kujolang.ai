@@ -328,6 +328,7 @@
     ];
 
     document.querySelectorAll('.home-hero__media, .page-hero__media, .tool-hero__media').forEach(function (media) {
+      if (media.closest('.tool-hero--featured-art')) return;
       var image = media.querySelector('img');
       if (!image) return;
 
