@@ -699,6 +699,11 @@
   }
 
   @media (max-width: 40rem) {
+    .tool-hero--featured-art .tool-hero__media {
+      order: -1;
+      margin-block: 0 var(--sk-space-8);
+    }
+
     .tool-hero--featured-art .tool-hero__media .featured-image {
       object-fit: cover;
     }
