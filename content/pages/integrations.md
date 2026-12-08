@@ -2,7 +2,7 @@
 template: guide-integrations
 title: Coding agent integrations
 custom_url: integrations
-description: "Use Kujo checks, repository context and receipts in Hermes, OpenCode, Pi, Paperclip or an MCP host. Compare setup and execution boundaries."
+description: "Use Kujo checks, repository context and receipts in OpenClaw, Hermes, OpenCode, Pi, Paperclip or an MCP host. Compare setup and execution boundaries."
 seo_title: "Coding agent integrations | Kujo"
 social_image: /assets/images/social/integrations.jpg
 ---
@@ -16,6 +16,7 @@ social_image: /assets/images/social/integrations.jpg
 <tr><td><a href="/ecosystem/kujo-gemini-cli/">Gemini CLI</a></td><td>Extension 0.9.2. Use Gemini CLI 0.71.1 and Kujo 1.10.0 for local verification and headless checks.</td><td>Tests used scripted model responses. Live runs need working Gemini CLI authentication.</td></tr>
 <tr><td><a href="/ecosystem/kujo-kiro/">Kiro</a></td><td>Extension 0.2.0 and Kujo 1.10.0. Trace specs and run local acceptance checks.</td><td>A signed-in Kiro CLI 3.8.0 session verified a spec. Live MCP discovery and hooks in the Kiro IDE are still unverified.</td></tr>
 <tr><td><a href="/ecosystem/kujo-grokbuild/">Grok Build</a></td><td>Plugin 0.1.0. Use PatchBrief and ChangeBucket to review a local Git diff and inspect receipts.</td><td>Local MCP tests covered 80 standalone Abilities. A signed-in Desktop recording shows one project review and receipt lookup.</td></tr>
+<tr><td><a href="/ecosystem/kujo-openclaw/">OpenClaw</a></td><td>Review Git changes and verify receipts. <code>openclaw plugins install clawhub:kujo-openclaw@0.11.0 --accept-capabilities</code><br><a href="/ecosystem/kujo-openclaw/#walkthrough">Watch the walkthrough</a> · <a href="https://github.com/kujolang/kujo-openclaw/releases/tag/v0.11.0">v0.11.0 release</a></td><td>Tested with OpenClaw 2026.11.12. The host manages tool access and approvals. Local checks need a bound checkout.</td></tr>
 <tr><td><a href="/ecosystem/paperclip/">Paperclip</a></td><td>Plugin 0.2.1; local project knowledge, bundled checks and workflow examples.</td><td>Execution requires explicit human approval. A plugin does not establish universal agent isolation.</td></tr>
 <tr><td><a href="/ecosystem/mcp/">MCP hosts</a></td><td>Generated servers and portable Ability bridges expose declared operations.</td><td>Host authentication, authorization and transport configuration remain your responsibility. Check the specific bridge and host compatibility.</td></tr>
 </tbody></table><p><a href="/ecosystem/bb-kujo/">BB Kujo</a> is a theme for BB 0.43.x. It does not run agents or provide execution controls.</p></section>

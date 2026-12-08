@@ -296,10 +296,10 @@ ecosystem_outputs=$(find "${output_dir}/ecosystem" -mindepth 1 -maxdepth 1 -type
 primitive_count=$(grep -l '^section: "Primitives"$' "${repo_root}"/content/ecosystem/*.md | wc -l | tr -d ' ')
 tooling_count=$(grep -l '^section: "Tooling"$' "${repo_root}"/content/ecosystem/*.md | wc -l | tr -d ' ')
 showcase_count=$(grep -l '^section: "Showcase"$' "${repo_root}"/content/ecosystem/*.md | wc -l | tr -d ' ')
-[[ "$ecosystem_sources" == 67 ]] || fail "expected 67 ecosystem sources, found ${ecosystem_sources}"
-[[ "$ecosystem_outputs" == 71 ]] || fail "expected 67 project and 4 catalog output routes, found ${ecosystem_outputs}"
+[[ "$ecosystem_sources" == 68 ]] || fail "expected 68 ecosystem sources, found ${ecosystem_sources}"
+[[ "$ecosystem_outputs" == 72 ]] || fail "expected 68 project and 4 catalog output routes, found ${ecosystem_outputs}"
 [[ "$primitive_count" == 16 ]] || fail "expected 16 primitive cards, found ${primitive_count}"
-[[ "$tooling_count" == 35 ]] || fail "expected 35 tooling cards, found ${tooling_count}"
+[[ "$tooling_count" == 36 ]] || fail "expected 36 tooling cards, found ${tooling_count}"
 [[ "$showcase_count" == 11 ]] || fail "expected 11 showcase cards, found ${showcase_count}"
 
 for source_file in "${repo_root}"/content/ecosystem/*.md; do
@@ -567,7 +567,7 @@ require_text "${output_dir}/ecosystem/kujo-hermes/index.html" 'width="1916" heig
 require_text "${output_dir}/ecosystem/tooling/index.html" 'href="/ecosystem/kujo-hermes/"'
 require_text "${output_dir}/sitemap.xml" '/ecosystem/kujo-hermes/'
 require_social_meta "${output_dir}/ecosystem/kujo-hermes/index.html" 'kujo-hermes'
-for integration in kujo-gemini-cli kujo-kiro kujo-grokbuild; do
+for integration in kujo-gemini-cli kujo-kiro kujo-grokbuild kujo-openclaw; do
 	integration_html="${output_dir}/ecosystem/${integration}/index.html"
 	require_file "$integration_html"
 	require_file "${output_dir}/assets/videos/${integration}-walkthrough.mp4"
@@ -581,6 +581,13 @@ for integration in kujo-gemini-cli kujo-kiro kujo-grokbuild; do
 	require_text "${output_dir}/integrations/index.html" "href=\"/ecosystem/${integration}/\""
 	require_text "${output_dir}/sitemap.xml" "/ecosystem/${integration}/"
 	require_social_meta "$integration_html" "$integration"
+done
+
+require_text "${output_dir}/integrations/index.html" 'href="/ecosystem/kujo-openclaw/#walkthrough"'
+require_text "${output_dir}/ecosystem/kujo-openclaw/index.html" '<figure id="walkthrough">'
+for openclaw_page in "${output_dir}/integrations/index.html" "${output_dir}/ecosystem/kujo-openclaw/index.html"; do
+	require_text "$openclaw_page" 'openclaw plugins install clawhub:kujo-openclaw@0.11.0 --accept-capabilities'
+	require_text "$openclaw_page" 'https://github.com/kujolang/kujo-openclaw/releases/tag/v0.11.0'
 done
 
 python3 "${repo_root}/scripts/verify-sitekit.py" "$output_dir" || fail 'SiteKit integrity check failed'

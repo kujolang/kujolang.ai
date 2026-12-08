@@ -4519,6 +4519,20 @@
       "caption": "Review Git changes in Grok Build with local checks and inspectable receipts."
     },
     {
+      "id": "kujo-openclaw",
+      "title": "Kujo OpenClaw",
+      "tagline": "Review Git changes and verify receipts.",
+      "file": "social-card.txt",
+      "variant": "social",
+      "label": "tooling",
+      "url": "kujolang.ai/ecosystem/kujo-openclaw/",
+      "background_image": "assets/images/ecosystem/openclaw-receipt-check.webp",
+      "font_file": "assets/css/fonts/DepartureMono-Regular.woff2",
+      "show_border": false,
+      "show_url": false,
+      "caption": "Review Git changes and verify receipts from OpenClaw."
+    },
+    {
       "id": "kujo-hermes",
       "title": "Kujo Hermes",
       "tagline": "Engineering checks. Human approvals. Inspectable receipts.",

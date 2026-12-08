@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00.620 --> 00:03.560
+Give your OpenClaw agent a way to prove its work.
+
+00:05.870 --> 00:08.980
+Install Kujo OpenClaw straight from ClawHub.
+
+00:08.980 --> 00:12.089
+Review the requested capabilities, then load the
+plugin.
+
+00:12.089 --> 00:14.810
+Kujo runs its checks on your machine.
+
+00:17.920 --> 00:19.543
+Ask the agent what changed.
+
+00:19.543 --> 00:25.059
+PatchBrief reads the Git diff and returns a concise
+summary, plus a receipt for that review.
+
+00:25.059 --> 00:27.980
+You can inspect the result before you move on.
+
+00:30.870 --> 00:35.764
+When a step needs approval, OpenClaw puts the
+choice in your hands.
+
+00:35.764 --> 00:41.410
+Here, Allow Once starts a Dispatch workflow that
+checks an artifact against its expected checksum.
+
+00:44.870 --> 00:47.678
+Open the receipt and recheck the retained evidence.
+
+00:47.678 --> 00:51.890
+You can see which run completed and whether its
+artifacts still match.
+
+00:54.870 --> 00:56.288
+Try Kujo OpenClaw.
+
+00:56.288 --> 01:01.250
+Install it from ClawHub, bind a checkout you trust,
+and ask what changed.
