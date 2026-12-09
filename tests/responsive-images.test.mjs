@@ -1,8 +1,11 @@
+import { execFile } from "node:child_process";
 import assert from "node:assert/strict";
-import { mkdtemp, readFile, rm } from "node:fs/promises";
+import { copyFile, mkdtemp, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { afterEach, test } from "node:test";
+import { fileURLToPath } from "node:url";
+import { promisify } from "node:util";
 import sharp from "sharp";
 import { generateResponsiveImages, responsivePathFor } from "../scripts/generate-responsive-images.mjs";
 
@@ -33,4 +36,17 @@ test("creates deterministic responsive WebP variants without enlarging small ima
   assert.equal(second.generated, 3);
   assert.deepEqual(await readFile(destination), firstBytes);
   await assert.rejects(readFile(responsivePathFor(small)), { code: "ENOENT" });
+});
+
+test("runs the generator when the checkout path contains spaces", async () => {
+  const directory = await mkdtemp(fileURLToPath(new URL("../.responsive images ", import.meta.url)));
+  temporaryDirectories.push(directory);
+  const script = path.join(directory, "generate-responsive-images.mjs");
+  await copyFile(new URL("../scripts/generate-responsive-images.mjs", import.meta.url), script);
+  const source = path.join(directory, "fixture.webp");
+  await sharp({ create: { width: 720, height: 240, channels: 3, background: "#111111" } }).webp().toFile(source);
+
+  const { stdout } = await promisify(execFile)(process.execPath, [script, directory]);
+  assert.match(stdout, /Generated 1 responsive image/);
+  assert.equal((await sharp(responsivePathFor(source)).metadata()).width, 640);
 });

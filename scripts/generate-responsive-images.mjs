@@ -3,6 +3,7 @@
 import { readdir, rename, stat, unlink } from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
+import { pathToFileURL } from "node:url";
 import sharp from "sharp";
 
 export const RESPONSIVE_WIDTHS = [640, 960, 1280];
@@ -62,7 +63,7 @@ export async function generateResponsiveImages(outputDirectory = "output") {
   return { generated, skipped, widths: RESPONSIVE_WIDTHS, root };
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const outputDirectory = process.argv[2] ?? "output";
   const result = await generateResponsiveImages(outputDirectory);
   process.stdout.write(`Generated ${result.generated} responsive images at ${result.widths.join("/")}px; skipped ${result.skipped}.\n`);

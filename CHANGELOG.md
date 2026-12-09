@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Run the responsive image generator from checkout paths containing spaces.
+
+- Reuse the ongoing onboarding prompt request when the dialog is reopened.
+
 - Add Kujo OpenClaw 0.11.0 to the integrations guide, with its ClawHub install command, GitHub release, and captioned walkthrough.
 
 - Add Kujo for Grok Build 0.1.0 to the tooling catalog and integration guide, with a captioned pricing review, a dither hero, and a Howl sharing card.
