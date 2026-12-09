@@ -173,6 +173,7 @@
     var agentModal = document.querySelector('[data-agent-prompt-modal]');
     if (!quickModal || !agentModal) return;
     var currentModal = null;
+    var promptLoading = false;
     var previousFocus = null;
 
     function closeDrawer() {
@@ -209,7 +210,8 @@
         event.preventDefault();
         var field = agentModal.querySelector('[data-agent-prompt-text]');
         openModal(agentModal, link);
-        if (!field || field.dataset.loaded === 'true') return;
+        if (!field || field.dataset.loaded === 'true' || promptLoading) return;
+        promptLoading = true;
         fetch(link.href).then(function (response) {
           if (!response.ok) throw new Error('Prompt request failed');
           return response.text();
@@ -220,6 +222,8 @@
           if (copyButton) copyButton.disabled = false;
         }).catch(function () {
           field.value = 'The onboarding prompt could not be loaded. Open ' + link.href + ' to view and copy it.';
+        }).finally(function () {
+          promptLoading = false;
         });
       });
     });
