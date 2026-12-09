@@ -9,13 +9,13 @@ order: 90
 install_command: "kennel add ai-sdk@1.2.0"
 github_url: "https://github.com/kujolang/ai-sdk"
 launch_story: "Call chat and embedding models through one Kujo response contract."
-scope_note: "Requires Kujo 1.6.0 or newer. Strict accounting is opt-in; memory state is process-local. Incremental chunk callbacks require a runtime with http_stream_collect and are unavailable in published Kujo 1.5/1.6. Provider credentials are needed for live calls when the endpoint requires them. The common setup for 35 integrations uses a newer pinned source checkout: https://docs.kujolang.ai/ecosystem/providers/#configure-a-provider"
+scope_note: "Requires Kujo 1.6.0 or newer. Strict accounting is opt-in; memory state is process-local. Incremental chunk callbacks require a runtime with http_stream_collect and are unavailable in published Kujo 1.5/1.6. Provider credentials are needed for live calls when the endpoint requires them. The common setup for 75 integrations uses a newer pinned source checkout: https://docs.kujolang.ai/ecosystem/providers/#configure-a-provider"
 keywords: "AI SDK, Kujo ecosystem, Primitive, AI"
 seo_title: "AI SDK — Kujo Ecosystem"
 version: "1.2.0"
 latest_release_url: "https://github.com/kujolang/ai-sdk/releases/tag/v1.2.0"
 release_status: "Version identifies the published release. The Kennel command pins AI SDK 1.2.0. The scope note links to the newer source setup."
-last_updated: "2026-11-20"
+last_updated: "2026-12-09"
 ---
 
 ## What it does
@@ -30,11 +30,11 @@ Use Kujo 1.6.0 or newer and Kennel 1.1.0 or newer. Run `kennel add ai-sdk@1.2.0`
 
 ## Configure a provider
 
-The AI SDK source checkout gives all 35 integrations a shared setup path.
-Ten built-in presets and 20 package-backed drivers use the SDK request
-contract. Five cloud and media integrations use their packages' native
-operations. The published Kennel package remains AI SDK 1.2.0. Follow the
-source setup instructions for the unified registry. [Provider setup guide](https://docs.kujolang.ai/ecosystem/providers/#configure-a-provider)
+The AI SDK source checkout gives all 75 integrations a shared setup path.
+The registry includes 34 built-in presets, 20 packaged SDK drivers, five
+packaged native clients, and 16 built-in native integrations. The published
+Kennel package remains AI SDK 1.2.0. Follow the source setup instructions
+for the unified registry. [Provider setup guide](https://docs.kujolang.ai/ecosystem/providers/#configure-a-provider)
 
 Compare providers and open their starters from the directory. [Provider directory](/providers/)
 

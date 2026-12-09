@@ -5,16 +5,19 @@ import { readFile } from 'node:fs/promises';
 const registry = JSON.parse(await readFile(new URL('../assets/data/providers.json', import.meta.url), 'utf8'));
 
 test('provider registry contains each requested integration exactly once', () => {
-  assert.equal(registry.length, 35);
-  assert.equal(new Set(registry.map((provider) => provider.id)).size, 35);
+  assert.equal(registry.length, 75);
+  assert.equal(new Set(registry.map((provider) => provider.id)).size, 75);
   for (const provider of registry) {
     assert.match(provider.repo, /^https:\/\/github\.com\/kujolang\//);
     assert.match(provider.logo, /^\/assets\/images\/providers\//);
     if (provider.package === 'ai-sdk') {
       assert.equal(provider.logo, `/assets/images/providers/${provider.id}.svg`);
-      assert.match(provider.logo_source, /^https:\/\/raw\.githubusercontent\.com\//);
+      assert.equal(new URL(provider.logo_source).protocol, 'https:');
     }
     assert.ok(provider.docs && provider.code && provider.install);
+    if (provider.protocol === 'Native API') {
+      assert.match(provider.code, / setup \| jq -r \.starter$/);
+    }
     assert.equal(provider.setup, 'https://docs.kujolang.ai/ecosystem/providers/#configure-a-provider');
     if (provider.package !== 'ai-sdk') {
       assert.match(provider.install, /kujo run "\$KENNEL_SCRIPT" -- add github:kujolang\//);
@@ -30,7 +33,10 @@ test('every registered local logo exists', async () => {
     const path = new URL(`..${provider.logo}`, import.meta.url);
     const logo = await readFile(path);
     assert.ok(logo.length > 32, provider.id);
-    if (provider.logo.endsWith('.svg')) assert.match(logo.toString(), /<svg\b/);
+    if (provider.logo.endsWith('.svg')) {
+      assert.match(logo.toString(), /<svg\b/);
+      assert.doesNotMatch(logo.toString(), /<(?:script|foreignObject)\b/i);
+    }
   }
 });
 
