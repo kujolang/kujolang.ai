@@ -44,5 +44,8 @@ test('public provider directory displays the registry count without verification
   const template = await readFile(new URL('../templates/page-providers.html', import.meta.url), 'utf8');
   assert.match(template, new RegExp(`data-provider-filter="all"[^>]*>All <span data-provider-total>${registry.length}</span>`));
   assert.match(template, new RegExp(`data-provider-count>${registry.length} integrations`));
+  const schema = JSON.parse(template.match(/data-provider-schema>([^<]+)<\/script>/)[1]);
+  assert.equal(schema.numberOfItems, registry.length);
+  assert.deepEqual(schema.itemListElement.map(item => item.url.split('#provider-')[1]), registry.map(provider => provider.id));
   assert.doesNotMatch(template, /data-provider-verification|live verification|(?:partly )?live verified|live testing pending/i);
 });

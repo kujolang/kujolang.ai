@@ -5168,7 +5168,11 @@ func build_site(settings) {
 
 				page_data := built_pages[built_page_idx]
 				built_page_idx := built_page_idx + 1
-				append_file(llms_path, "- [" + page_data["title"] + "](" + site_url + "/" + page_data["route"] + ")\n")
+				entry := "- [" + page_data["title"] + "](" + site_url + "/" + page_data["route"] + ")"
+				if page_data["template"] == "providers" {
+					entry = entry + " — " + page_data["description"]
+				}
+				append_file(llms_path, entry + "\n")
 			}
 			if path_exists(llms_collections_tmp) {
 				append_file(llms_path, read_file(llms_collections_tmp))
