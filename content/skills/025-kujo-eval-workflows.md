@@ -40,3 +40,4 @@ This page reflects the 0.7.1 technical preview on 2026-10-22. The skill provides
 
 - [Read the complete kujo-eval-workflows skill on GitHub](https://github.com/kujolang/kujo-skills/blob/v0.7.1/skills/kujo-eval-workflows/SKILL.md)
 - [Browse the released Kujo Skills Index](https://github.com/kujolang/kujo-skills/blob/v0.7.1/SKILLS_INDEX.md)
+- [Eval 2.0.0 release](https://github.com/kujolang/eval/releases/tag/v2.0.0) and [current Eval documentation](https://docs.kujolang.ai/tools/eval/)
