@@ -1,0 +1,12 @@
+{
+  "name": "kujo-ecosystem-flash",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "hyperframes check film --json",
+    "render": "hyperframes render film --fps 24 -w 1 -o Kujo.mp4",
+    "cards": "node cards.mjs"
+  },
+  "devDependencies": {"gsap": "3.13.0", "hyperframes": "0.8.150"}
+}

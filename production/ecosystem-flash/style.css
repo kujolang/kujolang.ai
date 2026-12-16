@@ -1,0 +1,22 @@
+@font-face{font-family:Departure;src:url(assets/fonts/DepartureMono-Regular.woff2)}
+*{box-sizing:border-box;margin:0}
+body,main,section{width:1080px;height:1080px;overflow:hidden;background:white;font:36px Departure,monospace;color:#080808}
+section,.art,.band,.cover,.paper,footer,header{position:absolute;left:0;width:100%}
+section{top:0}
+header{top:0;height:126px;padding:0 60px;display:flex;align-items:center;gap:18px}
+header img{width:48px}
+header span{color:#626262;font-size:30px}
+b{margin-left:auto;font-weight:400;font-size:32px}
+.art,.cover{object-fit:cover;object-position:85% center}
+.art{top:126px;height:844px;border-block:2px solid #111}
+.cover{height:100%}
+.band,.paper{background:#080808;color:white;display:flex;align-items:center;justify-content:center}
+.band{top:438px;height:204px;white-space:nowrap;letter-spacing:-.035em}
+footer{left:64px;width:952px;height:34px;bottom:40px;background:#ddd;mask:repeating-linear-gradient(90deg,black 0 10px,transparent 10px 14px)}
+footer div{height:100%;background:black}
+.paper{top:342px;height:396px;flex-direction:column;background:white;color:black;border-block:3px solid black;gap:40px}
+.lock{display:flex;align-items:center;gap:32px}
+.lock img{width:146px}
+.lock div{overflow:hidden}
+strong{font:140px/1.1 Departure;display:block;letter-spacing:-.055em}
+.caption{font-size:42px}

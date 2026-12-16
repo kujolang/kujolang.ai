@@ -1,0 +1,5 @@
+node_modules/
+film/
+cards/
+*.mp4
+*.zip
