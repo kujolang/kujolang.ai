@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Link the Kujo Language Tools Marketplace listing from Quick Install and the language guide.
+
 - Run the responsive image generator from checkout paths containing spaces.
 
 - Reuse the ongoing onboarding prompt request when the dialog is reopened.
