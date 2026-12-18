@@ -34,7 +34,7 @@ kujo --version</code></pre>
 <p>This second option also installs separately versioned ecosystem tools. The runtime version does not pin those tool snapshots. Review the official installer and release-manifest options when reproducibility matters.</p>
 </section>
 <section class="guide-section"><h2 id="step-2">Create hello.kujo</h2>
-<p>In VS Code, <a href="https://marketplace.visualstudio.com/items?itemName=kujolang.kujo-language-tools">Kujo Language Tools</a> highlights syntax and marks <code>.kujo</code> files with a K in Explorer and tabs. Follow the <a href="https://docs.kujolang.ai/learn/editor-support/">editor setup guide</a> to connect the language server.</p>
+<p>In VS Code, <a href="https://marketplace.visualstudio.com/items?itemName=kujolang.kujo-language-tools">Kujo Language Tools</a> highlights syntax and marks <code>.kujo</code> files with a K in Explorer and tabs. The <a href="https://docs.kujolang.ai/learn/editor-support/">editor setup guide</a> includes a VSIX for Cursor, Windsurf (now Devin Desktop) and VSCodium, plus a development extension for Zed.</p>
 <p>Open a text editor and save this code as <code>hello.kujo</code>:</p>
 <pre><code class="language-kujo">print("Hello, Kujo!")</code></pre>
 <p>In the same directory:</p>

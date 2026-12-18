@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add setup links for Cursor, Windsurf, VSCodium and Zed.
+
 - Link the Kujo Language Tools Marketplace listing from Quick Install and the language guide.
 
 - Run the responsive image generator from checkout paths containing spaces.
