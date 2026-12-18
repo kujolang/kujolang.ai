@@ -2,8 +2,6 @@
 
 ## Unreleased
 
-- Link Kujo Language Tools 0.1.2 from Quick Install and the first program guide.
-
 - Run the responsive image generator from checkout paths containing spaces.
 
 - Reuse the ongoing onboarding prompt request when the dialog is reopened.
