@@ -2,7 +2,7 @@
 
 Preview a proposed file edit and apply only the approved contents.
 
-Requires Kujo 1.10.0. Run inside this extracted directory.
+Requires Kujo 1.11.0. Run inside this extracted directory.
 
 ## Offline demo
 
