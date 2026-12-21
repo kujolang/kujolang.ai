@@ -23,12 +23,12 @@ social_image: /assets/images/social/language.jpg
 <nav class="guide-nav" aria-label="On this page"><a href="#step-1">Install the runtime <span aria-hidden="true">↗</span></a><a href="#step-2">Create hello.kujo <span aria-hidden="true">↗</span></a><a href="#step-3">Where to go next <span aria-hidden="true">↗</span></a><a href="#step-4">Troubleshooting <span aria-hidden="true">↗</span></a></nav>
 <div class="guide-sections kujo-content"><section class="guide-section"><h2 id="step-1">Install the runtime</h2>
 <p>Kujo is a programming language with a Rust-based runtime. Start with the runtime alone; independent ecosystem packages can come later.</p>
-<p>The runtime-only npm package supports macOS x64/arm64, Linux x64/arm64 and Windows x64. Use a Node.js version supported by the <a href="https://github.com/kujolang/kujo/blob/v1.10.0/npm/runtime/package.json">npm package manifest</a>.</p>
-<!--email_off--><pre><code class="language-sh">npm install --global @kujolang/kujo-runtime@1.10.0
+<p>The runtime-only npm package supports macOS x64/arm64, Linux x64/arm64 and Windows x64. Use a Node.js version supported by the <a href="https://github.com/kujolang/kujo/blob/v1.11.0/npm/runtime/package.json">npm package manifest</a>.</p>
+<!--email_off--><pre><code class="language-sh">npm install --global @kujolang/kujo-runtime@1.11.0
 kujo --version</code></pre><!--/email_off-->
-<p>Expected version: <code>kujo 1.10.0</code>. On Windows, use PowerShell or a terminal with Node.js on PATH. Native Windows archives and checksum instructions are in the <a href="https://docs.kujolang.ai/install/#npm-and-supported-platforms">official installation guide</a>.</p>
+<p>Expected version: <code>kujo 1.11.0</code>. On Windows, use PowerShell or a terminal with Node.js on PATH. Native Windows archives and checksum instructions are in the <a href="https://docs.kujolang.ai/install/#npm-and-supported-platforms">official installation guide</a>.</p>
 <p>For the runtime and core toolset on macOS/Linux:</p>
-<pre><code class="language-sh">curl -fsSL https://kujolang.ai/install.sh | KUJO_RELEASE_VERSION=v1.10.0 bash
+<pre><code class="language-sh">curl -fsSL https://kujolang.ai/install.sh | KUJO_RELEASE_VERSION=v1.11.0 bash
 export PATH="$HOME/.local/bin:$PATH"
 kujo --version</code></pre>
 <p>This second option also installs separately versioned ecosystem tools. The runtime version does not pin those tool snapshots. Review the official installer and release-manifest options when reproducibility matters.</p>
@@ -48,7 +48,7 @@ kujo run hello.kujo</code></pre>
 <li><a href="/examples/">Browse verified examples</a>: functions, collections, async and AI replay.</li>
 <li><a href="https://docs.kujolang.ai/learn/">Follow the language tutorial</a>.</li>
 <li><a href="https://docs.kujolang.ai/learn/packages/">Learn packages with Kennel</a>.</li>
-<li><a href="https://github.com/kujolang/kujo/tree/v1.10.0">Read the runtime source</a>.</li>
+<li><a href="https://github.com/kujolang/kujo/tree/v1.11.0">Read the runtime source</a>.</li>
 </ul>
 </section>
 <section class="guide-section"><h2 id="step-4">Troubleshooting</h2>
