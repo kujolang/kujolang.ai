@@ -76,13 +76,13 @@ Sources: https://boundaryml.com/, https://boundaryml.com/quickstart, https://git
 
 ### Vercel Zerolang
 
-What to investigate: Graph queries, checked semantic patches and readable source projections.
+What to investigate: Release 0.14.4 describes authoring and checking machine-code bytes.
 
-Cost or boundary: Experimental; our runtime review covers small macOS x64 fixtures, not production or cross-target readiness.
+Cost or boundary: Experimental; our graph-editing runtime review covers historical 0.3.4, not the current release.
 
-A useful first trial: Reject a stale patch, reject a type mismatch, and make a behavioral test fail.
+A useful first trial: Evaluate the current release's documented checks against your own target and failure cases.
 
-Sources: https://github.com/vercel-labs/zerolang/blob/5b3a90a7756e48ab449eb16e688044b8decec7a9/docs/articles/concepts/graph-architecture.md, https://github.com/vercel-labs/zerolang/blob/5b3a90a7756e48ab449eb16e688044b8decec7a9/native/zero-c/src/program_graph_patch.c, https://github.com/kujolang/kujolang.ai/tree/main/comparison/research/runtime-review-2026-10-19
+Sources: https://github.com/vercel-labs/zerolang/blob/v0.14.4/README.md, https://github.com/vercel-labs/zerolang/blob/5b3a90a7756e48ab449eb16e688044b8decec7a9/native/zero-c/src/program_graph_patch.c, https://github.com/kujolang/kujolang.ai/tree/main/comparison/research/runtime-review-2026-10-19
 
 ### Existing Python / TypeScript
 
@@ -172,7 +172,7 @@ Ask three questions separately: does the language help you build AI-powered appl
 
 ## A useful shortlist
 
-Kujo combines language execution with separate tools for task requirements, output checks and run records. Bend emphasizes laws, proofs and parallel computation. BAML emphasizes AI functions and application integration. Vercel Zerolang gives agents a graph-query and checked-patch interface. The direct comparisons identify the pinned versions, executed checks and remaining limits.
+Kujo combines language execution with separate tools for task requirements, output checks and run records. Bend emphasizes laws, proofs and parallel computation. BAML emphasizes AI functions and application integration. Our Zerolang graph-query review covers historical release 0.3.4; release 0.14.4 describes a machine-code toolchain. Check the direct comparisons for versions and limits.
 
 ## Keep established languages in the evaluation
 

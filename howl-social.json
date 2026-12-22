@@ -3267,7 +3267,7 @@
     {
       "id": "kujo-vs-zerolang",
       "title": "Kujo vs Zerolang",
-      "tagline": "Compare workflow evidence with checked graph edits.",
+      "tagline": "Compare Kujo with Zerolang 0.3.4's graph workflow.",
       "file": "social-card.txt",
       "variant": "social",
       "label": "comparison",

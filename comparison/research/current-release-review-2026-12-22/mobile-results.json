@@ -1,0 +1,154 @@
+[
+  {
+    "path": "",
+    "status": 200,
+    "innerWidth": 390,
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "h1": "Compare languages.",
+    "tables": [
+      {
+        "client": 348,
+        "scroll": 1040
+      }
+    ]
+  },
+  {
+    "path": "kujo-vs-bend/",
+    "status": 200,
+    "innerWidth": 390,
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "h1": "K█=# }\\ B█=#",
+    "tables": [
+      {
+        "client": 348,
+        "scroll": 740
+      },
+      {
+        "client": 348,
+        "scroll": 900
+      },
+      {
+        "client": 297,
+        "scroll": 900
+      }
+    ]
+  },
+  {
+    "path": "kujo-vs-baml/",
+    "status": 200,
+    "innerWidth": 390,
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "h1": "Kujo vs BAML",
+    "tables": [
+      {
+        "client": 348,
+        "scroll": 740
+      },
+      {
+        "client": 348,
+        "scroll": 900
+      },
+      {
+        "client": 297,
+        "scroll": 900
+      }
+    ]
+  },
+  {
+    "path": "kujo-vs-zero/",
+    "status": 200,
+    "innerWidth": 390,
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "h1": "Kujo vs Zerolan*",
+    "tables": [
+      {
+        "client": 348,
+        "scroll": 740
+      },
+      {
+        "client": 348,
+        "scroll": 900
+      },
+      {
+        "client": 297,
+        "scroll": 900
+      }
+    ]
+  },
+  {
+    "path": "ai-native-programming-languages/",
+    "status": 200,
+    "innerWidth": 390,
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "h1": "Choose a languag] █= ░0{/ +[ 1}\\ *]>",
+    "tables": [
+      {
+        "client": 348,
+        "scroll": 1000
+      },
+      {
+        "client": 348,
+        "scroll": 800
+      }
+    ]
+  },
+  {
+    "path": "programming-languages-for-ai-agents/",
+    "status": 200,
+    "innerWidth": 390,
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "h1": "Choose how your ag{/▓ [<1} ▒*] █=#░ {/▓+[<",
+    "tables": [
+      {
+        "client": 348,
+        "scroll": 1000
+      },
+      {
+        "client": 348,
+        "scroll": 800
+      }
+    ]
+  },
+  {
+    "path": "ai-code-verification-tools/",
+    "status": 200,
+    "innerWidth": 390,
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "h1": "Choose checks that cat▒* >█= ░0{/▓+[< }\\▒ ]>█= ░0{/▓+",
+    "tables": [
+      {
+        "client": 348,
+        "scroll": 1000
+      },
+      {
+        "client": 348,
+        "scroll": 800
+      }
+    ]
+  },
+  {
+    "path": "verify-agent-workflows/",
+    "status": 200,
+    "innerWidth": 390,
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "h1": "Check whether th\\ *]>█= ░0{/▓+[< }\\▒ ]>█=#",
+    "tables": [
+      {
+        "client": 348,
+        "scroll": 1000
+      },
+      {
+        "client": 348,
+        "scroll": 800
+      }
+    ]
+  }
+]

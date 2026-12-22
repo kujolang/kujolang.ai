@@ -1,0 +1,30 @@
+[
+  {
+    "name": "echo-valid",
+    "expression": "sdk.echo_sync(42)",
+    "exit": 0,
+    "stdout": "{\"kind\": \"return\", \"type\": \"int\", \"repr\": \"42\"}\n",
+    "stderr": ""
+  },
+  {
+    "name": "echo-invalid",
+    "expression": "sdk.echo_sync(\"wrong\")",
+    "exit": 0,
+    "stdout": "{\"kind\": \"error\", \"type\": \"TypeError\", \"message\": \"user.echo: argument `value`: expected int, found str \\\"wrong\\\"\"}\n",
+    "stderr": ""
+  },
+  {
+    "name": "plus-valid",
+    "expression": "sdk.plus_sync(41)",
+    "exit": 0,
+    "stdout": "{\"kind\": \"return\", \"type\": \"int\", \"repr\": \"42\"}\n",
+    "stderr": ""
+  },
+  {
+    "name": "plus-invalid",
+    "expression": "sdk.plus_sync(\"bad\")",
+    "exit": 0,
+    "stdout": "{\"kind\": \"error\", \"type\": \"TypeError\", \"message\": \"user.plus: argument `value`: expected int, found str \\\"bad\\\"\"}\n",
+    "stderr": ""
+  }
+]

@@ -178,31 +178,45 @@
     },
     "kujo-release": {
       "label": "Kujo stable release",
-      "url": "https://github.com/kujolang/kujo/releases/tag/v1.10.0",
+      "url": "https://github.com/kujolang/kujo/releases/tag/v1.11.0",
       "level": "official release metadata",
-      "version": "1.10.0; released 2026-11-20. The comparison fixtures remain pinned to 1.8.2.",
-      "verified": "2026-11-23"
+      "version": "1.11.0; released 2026-12-22. The public checker exercise remains pinned to 1.8.2; its producer also ran on 1.11.0.",
+      "verified": "2026-12-22"
     },
     "bend-release": {
       "label": "Bend stable release",
-      "url": "https://github.com/bendlang/bend/releases/tag/v2.0.40",
+      "url": "https://github.com/bendlang/bend/releases/tag/v2.0.41",
       "level": "official release metadata",
-      "version": "2.0.40; released 2026-11-06. The executed fixtures remain pinned to 2.0.37.",
-      "verified": "2026-11-23"
+      "version": "2.0.41; released 2026-12-10. Selected checking fixtures were rerun; the broader suite remains pinned to 2.0.37.",
+      "verified": "2026-12-22"
     },
     "baml-release": {
       "label": "BAML stable language toolchain",
-      "url": "https://github.com/BoundaryML/baml/releases/tag/baml-language-0.26.0",
+      "url": "https://github.com/BoundaryML/baml/releases/tag/baml-language-0.28.0",
       "level": "official release metadata",
-      "version": "0.26.0; released 2026-11-21. The executed Python-boundary fixtures remain pinned to 0.22.2.",
-      "verified": "2026-11-23"
+      "version": "0.28.0; released 2026-12-08. Selected source and Python-boundary controls were rerun; the earlier full boundary review used 0.22.2.",
+      "verified": "2026-12-22"
     },
     "baml-preview-release": {
       "label": "BAML latest nightly release",
-      "url": "https://github.com/BoundaryML/baml/releases/tag/baml-language-0.26.1-nightly.20261120.a",
+      "url": "https://github.com/BoundaryML/baml/releases/tag/baml-language-0.28.1-nightly.20261220.a",
       "level": "official nightly release metadata; not a stable release",
-      "version": "0.26.1-nightly.20261120.a; published 2026-11-21. Not executed in this review.",
-      "verified": "2026-11-23"
+      "version": "0.28.1-nightly.20261220.a; published 2026-12-21. Not executed in this review.",
+      "verified": "2026-12-22"
+    },
+    "zero-current": {
+      "label": "Zerolang 0.14.4 project overview",
+      "url": "https://github.com/vercel-labs/zerolang/blob/v0.14.4/README.md",
+      "level": "official release documentation; version and CLI inspected",
+      "version": "0.14.4; released 2026-12-22. The older graph workflow was tested only on 0.3.4.",
+      "verified": "2026-12-22"
+    },
+    "baml-current-boundary": {
+      "label": "BAML 0.28.0 Python boundary retest",
+      "url": "https://github.com/kujolang/kujolang.ai/tree/main/comparison/research/current-release-review-2026-12-22",
+      "level": "bounded local execution; synchronous and asynchronous Python controls",
+      "version": "BAML CLI and Python bridge 0.28.0; Python 3.10; Pydantic 2.14.1; macOS x86_64",
+      "verified": "2026-12-22"
     },
     "zero-patch": {
       "label": "Zerolang patch validation implementation",
@@ -305,9 +319,9 @@
     "baml-upstream-5332": {
       "label": "Follow upstream BAML issue #5332",
       "url": "https://github.com/BoundaryML/baml/issues/5332",
-      "level": "upstream bug report; follow the issue for maintainer updates and resolution",
-      "version": "Reported against CLI/bridge 0.22.2 and CLI 0.22.3-nightly.20261018.a / bridge 0.22.3.dev2026101800",
-      "verified": "2026-10-20"
+      "level": "upstream bug report; GitHub issue closed, without a current-release retest here",
+      "version": "Reported against CLI/bridge 0.22.2 and CLI 0.22.3-nightly.20261018.a / bridge 0.22.3.dev2026101800; issue closed 2026-10-20",
+      "verified": "2026-12-22"
     },
     "zero-contract-review": {
       "label": "Zerolang graph, projection and merge runtime review",
@@ -706,7 +720,7 @@
         },
         {
           "heading": "Honest limitations",
-          "body": "BAML’s type declarations, generated Python signatures, Pydantic models and model-response parser validate different parts of a call. In 0.22.2, an int identity function returned an invalid Python string unchanged, while an int-addition function given that string crashed an isolated Python process. Optional values and class decoding rejected other invalid fixtures. Use static checking and explicit validation for untrusted host inputs; the dedicated Python boundary review records which paths we tested. These results do not establish behavior in other releases, bridges or operating systems."
+          "body": "BAML’s declarations, Python bridge, Pydantic models and response parser validate different parts of a call. In 0.22.2, an int identity function returned an invalid string unchanged and an int-addition call crashed. In our 0.28.0 Python retest, both synchronous and asynchronous identity and addition calls rejected invalid strings with TypeError; valid integers returned 42. This does not establish validation for every type, bridge or platform. Domain correctness still needs its own checks."
         },
         {
           "heading": "Examples and benchmark evidence",
@@ -714,7 +728,7 @@
         },
         {
           "heading": "What this review tested",
-          "body": "The 20261019.a nightly and matching Python bridge reproduced all 32 prior boundary outcomes, including the invalid-integer arithmetic crash. Hosted model quality, cloud trace delivery and other language bridges remain outside these local fixtures. The upstream issue remains the place to follow maintainer status."
+          "body": "The 20261019.a nightly reproduced the earlier integer crash. In a 0.28.0 retest on the same operating-system architecture, the tested invalid integer argument raised TypeError in both synchronous and asynchronous calls instead. The upstream issue is closed; this bounded retest does not establish a general absence of crashes. Hosted model quality, cloud trace delivery and other bridges remain outside these fixtures."
         }
       ],
       "sources": [
@@ -728,6 +742,7 @@
         "eval",
         "runledger",
         "baml-release",
+        "baml-current-boundary",
         "baml-preview-release",
         "kujo-release",
         "runtime-review",
@@ -843,7 +858,7 @@
         ],
         [
           "Does the generated Python signature validate every runtime value?",
-          "No. In our 0.22.2 fixtures, static checking caught a wrong argument, but a direct Python identity call returned the wrong primitive type unchanged. Pydantic class decoding, optional values and model-response parsing had separate validation behavior. An invalid arithmetic input crashed the process. Validate untrusted host inputs explicitly and test the exact bridge version."
+          "Not for every possible value and version. In 0.22.2, a Python identity call returned an invalid string and an arithmetic call crashed. In our 0.28.0 retest, synchronous and asynchronous calls rejected those strings with TypeError. Test the exact bridge and input types you use; neither signatures nor these finite controls establish domain correctness."
         ]
       ],
       "related": [
@@ -988,11 +1003,12 @@
             "Invalid values used in arithmetic",
             "Call plus(value: int) -> int { value + 1 } with 41 and then \"bad\".",
             "41 returned 42. The string caused SIGSEGV in stable 0.22.2 and nightly 0.22.3-nightly.20261018.a with its matching Python bridge. The nightly reproduced all 32 boundary outcomes; separate runs without Python’s signal handler also crashed. The newer 0.22.3-nightly.20261019.a also reproduced this crash and all 32 boundary outcomes.",
-            "The tested nightly does not fix this failure. Source and crash reports support a missing type check before optimized integer arithmetic. Live debugger attachment was unavailable; the exact source-to-machine path remains inferred. Other platforms and bridges were not tested. We reported this as BAML issue #5332; follow the linked upstream issue for its current status.",
+            "The older nightly reproduced the failure. On 0.28.0, the same invalid string raised TypeError in both sync and async Python calls; valid 41 returned 42. Issue #5332 is closed. This retest covers macOS x86_64 and these inputs only; it does not establish behavior on other bridges or platforms.",
             [
               "baml-boundary-review",
               "baml-crash-nightly-review",
               "baml-upstream-5332",
+              "baml-current-boundary",
               "all-page-gap-review"
             ]
           ],
@@ -1011,17 +1027,17 @@
     },
     {
       "slug": "kujo-vs-zero",
-      "title": "Kujo vs Zerolang: workflow evidence and checked graph edits",
-      "description": "Compare Kujo with Vercel Zerolang: task evidence, graph patches, type checks, executable tests and source projections, with pinned runtime results.",
-      "summary": "Vercel Zerolang makes the program graph the normal compiler input and lets agents submit checked semantic edits. Kujo combines language execution with separate tools for task requirements, output checks and run records. Our release 0.3.4 review tested graph patches, source refresh, conflicting edits and three-way merges. These approaches address different parts of trusting agent-written software.",
+      "title": "Kujo vs Zerolang 0.3.4: historical graph workflow",
+      "description": "Compare Kujo workflow evidence with historical Zerolang 0.3.4 graph edits, and see why its current release needs a separate review.",
+      "summary": "This historical comparison tests Vercel Zerolang 0.3.4's checked graph edits and Kujo workflow evidence. Zerolang 0.14.4 has since changed to a machine-code toolchain: the graph workflow below should not be treated as current behavior.",
       "sections": [
         {
           "heading": "Which Zero is being compared?",
-          "body": "This page covers Vercel’s experimental Zerolang at zerolang.ai and vercel-labs/zerolang. The comparison is pinned to published Zerolang 0.3.4; behavior on the repository’s main branch may differ."
+          "body": "This page covers Vercel's experimental Zerolang, not the unrelated language at zero-lang.com. Its executed graph-editing review covers release 0.3.4. Release 0.14.4 instead describes authoring machine-code bytes; its CLI rejects the old init command. The historical results below do not establish current-release capabilities."
         },
         {
           "heading": "Technical architecture",
-          "body": "Zerolang stores declarations, types, calls and related facts in zero.graph. Agents query and patch that graph; humans can export readable .0 projections. In our 0.3.4 fixtures, source-only edits refreshed the graph before execution, graph-only edits ran from the graph, and conflicting edits stopped with RGP006. Kujo’s separate workflow tools check task contracts and observed outcomes; they do not provide this graph-editing model."
+          "body": "In Zerolang 0.3.4, zero.graph stored declarations, types, calls and related facts. Agents queried and patched that graph; humans could export readable .0 projections. Our fixtures exercised refresh and conflict handling. Release 0.14.4 uses a different machine-code workflow. Kujo's separate workflow tools check task contracts and observed outcomes."
         },
         {
           "heading": "When to choose Kujo",
@@ -1029,11 +1045,11 @@
         },
         {
           "heading": "When to choose Zerolang",
-          "body": "Evaluate Zerolang when compiler-aware agent edits, graph queries and reviewable source projections fit your development process. Its checked patch interface gives agents a narrower editing surface than unrestricted text replacement. Treat it as an experiment: validate the graph shapes, platform and dependencies your application needs before adopting it."
+          "body": "Evaluate current Zerolang if its experimental machine-code workflow fits your task, target and review process. The graph-query and source-projection workflow tested here belongs to 0.3.4; assess the current release separately."
         },
         {
           "heading": "Can you use both?",
-          "body": "A process or file boundary could connect a Zerolang component to external acceptance checks and run records. No direct Kujo integration was tested. Keep the graph hash, compiler version, test output and projection state together so a reviewer can connect a checked edit to the artifact that ran."
+          "body": "A process or file boundary could connect a Zerolang component to external acceptance checks and run records. No direct Kujo integration was tested. For the historical 0.3.4 workflow, keep the graph hash, compiler version, test output and projection state together. The current release requires its own evidence plan."
         },
         {
           "heading": "Honest limitations",
@@ -1054,6 +1070,7 @@
         "zero-patch",
         "zero-projection",
         "zero-release",
+        "zero-current",
         "runtime-review",
         "kujo",
         "types",
@@ -1076,18 +1093,19 @@
         "repository": "https://github.com/vercel-labs/zerolang",
         "repositoryNote": "Canonical repository linked by zerolang.ai and its installer.",
         "documentation": "https://zerolang.ai/getting-started",
-        "version": "0.3.4; latest published release checked 2026-10-20. Graph refresh, patch rollback and merge fixtures executed on macOS x86_64; 53 command observations repeated in a fresh run."
+        "version": "Historical tests: 0.3.4, macOS x86_64. Latest release checked 2026-12-22: 0.14.4; its CLI and documentation differ substantially."
       },
       "dimensions": [
         [
           "Primary purpose",
           "purpose",
           {
-            "text": "Graph-native programming for agent queries and checked semantic edits.",
+            "text": "Release 0.3.4 used graph-native programming for agent queries and checked semantic edits; current 0.14.4 uses a machine-code workflow.",
             "status": "verified-supported",
             "layer": "language",
             "sources": [
-              "zero"
+              "zero",
+              "zero-current"
             ]
           }
         ],
@@ -1122,7 +1140,7 @@
           "Formal proof",
           "proof",
           {
-            "text": "General theorem proving was not established. Graph validation and executable tests answer narrower questions.",
+            "text": "A general theorem prover was not established in the 0.3.4 review. Its graph validation and executable tests answer narrower questions. Later experimental proof features require separate review.",
             "status": "unknown",
             "layer": "language",
             "sources": [
@@ -1150,7 +1168,7 @@
       "faq": [
         [
           "Is Zerolang an AI-native language?",
-          "Vercel explicitly designs Zerolang for agents: they query a compiler-owned graph and submit checked edits. This design goal does not establish better productivity or correctness on every task."
+          "Vercel designs Zerolang for agents. Release 0.3.4 used graph queries and checked edits; release 0.14.4 describes authoring machine-code bytes. Neither design establishes better productivity or correctness on every task."
         ],
         [
           "Which Zerolang release does this comparison cover?",
@@ -1167,7 +1185,7 @@
         "verify-agent-workflows"
       ],
       "deepDive": {
-        "focus": "Compare compiler-checked graph edits with task checks and retained workflow evidence.",
+        "focus": "Compare historical Zerolang 0.3.4 graph edits with task checks and retained workflow evidence.",
         "question": "Do you need a safer editing interface, evidence of the outcome, or both?",
         "architecture": [
           [
@@ -1341,7 +1359,7 @@
         },
         {
           "heading": "A useful shortlist",
-          "body": "Kujo combines language execution with separate tools for task requirements, output checks and run records. Bend emphasizes laws, proofs and parallel computation. BAML emphasizes AI functions and application integration. Vercel Zerolang gives agents a graph-query and checked-patch interface. The direct comparisons identify the pinned versions, executed checks and remaining limits."
+          "body": "Kujo combines language execution with separate tools for task requirements, output checks and run records. Bend emphasizes laws, proofs and parallel computation. BAML emphasizes AI functions and application integration. Our Zerolang graph-query review covers historical release 0.3.4; release 0.14.4 describes a machine-code toolchain. Check the direct comparisons for versions and limits."
         },
         {
           "heading": "Keep established languages in the evaluation",
@@ -1485,11 +1503,11 @@
           ],
           [
             "Vercel Zerolang",
-            "Graph queries, checked semantic patches and readable source projections.",
-            "Experimental; our runtime review covers small macOS x64 fixtures, not production or cross-target readiness.",
-            "Reject a stale patch, reject a type mismatch, and make a behavioral test fail.",
+            "Release 0.14.4 describes authoring and checking machine-code bytes.",
+            "Experimental; our graph-editing runtime review covers historical 0.3.4, not the current release.",
+            "Evaluate the current release's documented checks against your own target and failure cases.",
             [
-              "zero",
+              "zero-current",
               "zero-patch",
               "runtime-review"
             ]
@@ -2359,11 +2377,11 @@
       {
         "name": "Zerolang",
         "slug": "kujo-vs-zero",
-        "category": "Graph-native language · experimental",
-        "summary": "Let agents query program facts and submit checked graph edits.",
-        "focus": "Validate semantic edits and keep readable source projections for human review.",
-        "tradeoff": "Experimental release; evaluate your graph shapes, dependencies and deployment target.",
-        "trial": "Reject stale and ill-typed patches, then verify a failing behavioral test.",
+        "category": "Machine-code toolchain · experimental",
+        "summary": "Evaluate the current machine-code toolchain; our graph-editing tests cover historical 0.3.4.",
+        "focus": "Inspect and check authored machine-code bytes.",
+        "tradeoff": "Experimental release; evaluate its checks, target and dependencies.",
+        "trial": "Test a current-release workflow with valid and deliberately invalid inputs.",
         "url": "/compare/kujo-vs-zero/"
       }
     ],
@@ -2391,7 +2409,7 @@
             ]
           },
           {
-            "summary": "Agent queries and checked graph edits",
+            "summary": "Machine-code editing and checks; graph tests cover historical 0.3.4",
             "refs": [
               "kujo-vs-zero:Primary purpose"
             ]
@@ -2422,7 +2440,7 @@
             ]
           },
           {
-            "summary": "Patch rejection and executable tests",
+            "summary": "Patch rejection and executable tests in 0.3.4",
             "refs": [
               "kujo-vs-zero:Static checks"
             ]
@@ -2452,7 +2470,7 @@
             ]
           },
           {
-            "summary": "General theorem proving not established",
+            "summary": "Not established in the 0.3.4 review; later features need review",
             "refs": [
               "kujo-vs-zero:Formal proof"
             ]
@@ -2482,7 +2500,7 @@
             ]
           },
           {
-            "summary": "Graph-backed macOS x64 execution tested",
+            "summary": "Graph-backed 0.3.4 execution tested on macOS x64",
             "refs": [
               "kujo-vs-zero:Execution"
             ]
@@ -2512,7 +2530,7 @@
             ]
           },
           {
-            "summary": "Graph hashes, patch results and projection checks",
+            "summary": "0.3.4 graph hashes, patch results and projection checks",
             "refs": [
               "kujo-vs-zero:Workflow evidence"
             ]

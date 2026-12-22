@@ -1,15 +1,15 @@
 ---
 template: "comparison-direct"
-title: "Kujo vs Zerolang: workflow evidence and checked graph edits"
-description: "Compare Kujo with Vercel Zerolang: task evidence, graph patches, type checks, executable tests and source projections, with pinned runtime results."
-seo_title: "Kujo vs Zerolang: workflow evidence and checked graph edits"
+title: "Kujo vs Zerolang 0.3.4: historical graph workflow"
+description: "Compare Kujo workflow evidence with historical Zerolang 0.3.4 graph edits, and see why its current release needs a separate review."
+seo_title: "Kujo vs Zerolang 0.3.4: historical graph workflow"
 custom_url: "kujo-vs-zero"
 date: "2026-10-20"
 author: "1"
 social_image: "/assets/images/social/kujo-vs-zerolang.jpg"
 ---
 
-Vercel Zerolang makes the program graph the normal compiler input and lets agents submit checked semantic edits. Kujo combines language execution with separate tools for task requirements, output checks and run records. Our release 0.3.4 review tested graph patches, source refresh, conflicting edits and three-way merges. These approaches address different parts of trusting agent-written software.
+This historical comparison tests Vercel Zerolang 0.3.4's checked graph edits and Kujo workflow evidence. Zerolang 0.14.4 has since changed to a machine-code toolchain: the graph workflow below should not be treated as current behavior.
 
 Last reviewed: 2026-10-20. Canonical page: https://kujolang.ai/compare/kujo-vs-zero/
 
@@ -19,7 +19,7 @@ Zerolang: https://zerolang.ai/
 
 Documentation: https://zerolang.ai/getting-started
 
-Version: 0.3.4; latest published release checked 2026-10-20. Graph refresh, patch rollback and merge fixtures executed on macOS x86_64; 53 command observations repeated in a fresh run.
+Version: Historical tests: 0.3.4, macOS x86_64. Latest release checked 2026-12-22: 0.14.4; its CLI and documentation differ substantially.
 
 Repository: https://github.com/vercel-labs/zerolang
 
@@ -31,9 +31,9 @@ Kujo — Verified supported (language and first-party ecosystem): Kujo provides 
 
 Sources: https://github.com/kujolang/kujo/blob/549bdb4d5aa8edc60a83c81bf3be4b1c688ad3e1/src/main.rs, https://github.com/kujolang/spec/blob/1211f37a09314be7150734bf15a55e9b2ea6504d/src/validate.kujo, https://github.com/kujolang/eval/blob/71e66dff780d6930bcbe093c046bf31aa26411df/src/checks.kujo
 
-Zerolang — Verified supported (language): Graph-native programming for agent queries and checked semantic edits.
+Zerolang — Verified supported (language): Release 0.3.4 used graph-native programming for agent queries and checked semantic edits; current 0.14.4 uses a machine-code workflow.
 
-Sources: https://github.com/vercel-labs/zerolang/blob/5b3a90a7756e48ab449eb16e688044b8decec7a9/docs/articles/concepts/graph-architecture.md
+Sources: https://github.com/vercel-labs/zerolang/blob/5b3a90a7756e48ab449eb16e688044b8decec7a9/docs/articles/concepts/graph-architecture.md, https://github.com/vercel-labs/zerolang/blob/v0.14.4/README.md
 
 ### Static checks
 
@@ -61,7 +61,7 @@ Kujo — Unknown / not verified (language): We did not establish a general depen
 
 Sources: https://github.com/kujolang/kujo/blob/549bdb4d5aa8edc60a83c81bf3be4b1c688ad3e1/src/type_checker.rs
 
-Zerolang — Unknown / not verified (language): General theorem proving was not established. Graph validation and executable tests answer narrower questions.
+Zerolang — Unknown / not verified (language): A general theorem prover was not established in the 0.3.4 review. Its graph validation and executable tests answer narrower questions. Later experimental proof features require separate review.
 
 Sources: https://github.com/vercel-labs/zerolang/blob/5b3a90a7756e48ab449eb16e688044b8decec7a9/docs/articles/concepts/graph-architecture.md, https://github.com/kujolang/kujolang.ai/tree/main/comparison/research/runtime-review-2026-10-19
 
@@ -77,7 +77,7 @@ Sources: https://github.com/vercel-labs/zerolang/blob/5b3a90a7756e48ab449eb16e68
 
 ## Technical deep dive
 
-Compare compiler-checked graph edits with task checks and retained workflow evidence.
+Compare historical Zerolang 0.3.4 graph edits with task checks and retained workflow evidence.
 
 Do you need a safer editing interface, evidence of the outcome, or both?
 
@@ -170,11 +170,11 @@ We tested these workflows on Zerolang 0.3.4 with the official macOS x86_64 binar
 
 ## Which Zero is being compared?
 
-This page covers Vercel’s experimental Zerolang at zerolang.ai and vercel-labs/zerolang. The comparison is pinned to published Zerolang 0.3.4; behavior on the repository’s main branch may differ.
+This page covers Vercel's experimental Zerolang, not the unrelated language at zero-lang.com. Its executed graph-editing review covers release 0.3.4. Release 0.14.4 instead describes authoring machine-code bytes; its CLI rejects the old init command. The historical results below do not establish current-release capabilities.
 
 ## Technical architecture
 
-Zerolang stores declarations, types, calls and related facts in zero.graph. Agents query and patch that graph; humans can export readable .0 projections. In our 0.3.4 fixtures, source-only edits refreshed the graph before execution, graph-only edits ran from the graph, and conflicting edits stopped with RGP006. Kujo’s separate workflow tools check task contracts and observed outcomes; they do not provide this graph-editing model.
+In Zerolang 0.3.4, zero.graph stored declarations, types, calls and related facts. Agents queried and patched that graph; humans could export readable .0 projections. Our fixtures exercised refresh and conflict handling. Release 0.14.4 uses a different machine-code workflow. Kujo's separate workflow tools check task contracts and observed outcomes.
 
 ## When to choose Kujo
 
@@ -182,11 +182,11 @@ Evaluate Kujo when your main need is to define acceptance criteria, check genera
 
 ## When to choose Zerolang
 
-Evaluate Zerolang when compiler-aware agent edits, graph queries and reviewable source projections fit your development process. Its checked patch interface gives agents a narrower editing surface than unrestricted text replacement. Treat it as an experiment: validate the graph shapes, platform and dependencies your application needs before adopting it.
+Evaluate current Zerolang if its experimental machine-code workflow fits your task, target and review process. The graph-query and source-projection workflow tested here belongs to 0.3.4; assess the current release separately.
 
 ## Can you use both?
 
-A process or file boundary could connect a Zerolang component to external acceptance checks and run records. No direct Kujo integration was tested. Keep the graph hash, compiler version, test output and projection state together so a reviewer can connect a checked edit to the artifact that ran.
+A process or file boundary could connect a Zerolang component to external acceptance checks and run records. No direct Kujo integration was tested. For the historical 0.3.4 workflow, keep the graph hash, compiler version, test output and projection state together. The current release requires its own evidence plan.
 
 ## Honest limitations
 
@@ -204,7 +204,7 @@ The extended merge test executed both independent edits: main printed the edited
 
 ### Is Zerolang an AI-native language?
 
-Vercel explicitly designs Zerolang for agents: they query a compiler-owned graph and submit checked edits. This design goal does not establish better productivity or correctness on every task.
+Vercel designs Zerolang for agents. Release 0.3.4 used graph queries and checked edits; release 0.14.4 describes authoring machine-code bytes. Neither design establishes better productivity or correctness on every task.
 
 ### Which Zerolang release does this comparison cover?
 
@@ -221,6 +221,7 @@ No. Our valid graph passed check while a deliberately wrong test expectation fai
 - [Zerolang patch validation implementation](https://github.com/vercel-labs/zerolang/blob/5b3a90a7756e48ab449eb16e688044b8decec7a9/native/zero-c/src/program_graph_patch.c) — implementation inspected; selected release cases executed; v0.3.4; 5b3a90a7756e48ab449eb16e688044b8decec7a9; reviewed 2026-10-19.
 - [Zerolang projection synchronization](https://github.com/vercel-labs/zerolang/blob/5b3a90a7756e48ab449eb16e688044b8decec7a9/docs/articles/concepts/projections.md) — documentation inspected; export and drift checks executed; v0.3.4; 5b3a90a7756e48ab449eb16e688044b8decec7a9; reviewed 2026-10-19.
 - [Zerolang published release](https://github.com/vercel-labs/zerolang/releases/tag/v0.3.4) — official release metadata; macOS x64 binary exercised; 0.3.4; released 2026-06-13; reviewed 2026-10-19.
+- [Zerolang 0.14.4 project overview](https://github.com/vercel-labs/zerolang/blob/v0.14.4/README.md) — official release documentation; version and CLI inspected; 0.14.4; released 2026-12-22. The older graph workflow was tested only on 0.3.4.; reviewed 2026-12-22.
 - [Competitor runtime fixtures and raw outcomes](https://github.com/kujolang/kujolang.ai/tree/main/comparison/research/runtime-review-2026-10-19) — local execution receipts; bounded fixtures; Bend 2.0.37; BAML 0.22.2; Zerolang 0.3.4; macOS x86_64; reviewed 2026-10-19.
 - [Kujo runtime and CLI source](https://github.com/kujolang/kujo/blob/549bdb4d5aa8edc60a83c81bf3be4b1c688ad3e1/src/main.rs) — implementation inspected; Kujo 1.8.2 source snapshot; reviewed 2026-10-19.
 - [Kujo type checker](https://github.com/kujolang/kujo/blob/549bdb4d5aa8edc60a83c81bf3be4b1c688ad3e1/src/type_checker.rs) — implementation inspected; 549bdb4d5aa8edc60a83c81bf3be4b1c688ad3e1; reviewed 2026-10-19.

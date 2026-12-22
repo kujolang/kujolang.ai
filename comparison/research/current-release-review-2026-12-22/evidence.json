@@ -1,0 +1,32 @@
+{
+  "scope": "Artifact verification exercise; not comparative performance or agent evaluation",
+  "version": "kujo 1.8.2",
+  "environment": {
+    "system": "Darwin",
+    "machine": "x86_64",
+    "release": "25.6.0",
+    "python": "3.10.5"
+  },
+  "command": [
+    "/tmp/kujo-comparison-audit-20261222/kujo-1.8.2",
+    "run",
+    "/private/tmp/kujo-comparison-audit-20261222/produce.kujo"
+  ],
+  "exitCode": 0,
+  "stdout": "{\"total\":42}\n",
+  "stderr": "",
+  "runtimeSha256": "e46ac33e49197cca6d30ef2f375e54022d1e1634623556acf4a147167f35c269",
+  "sourceSha256": "18a3876bf8ae121bf4cdbd886cb7b47f0b51a2250bdeba84ac180097a7fe6e01",
+  "artifactSha256": "248ebeb0b683f0d77a826b33eaba67543c4f4d89e9b3495565300dae105fb838",
+  "positiveVerifierExit": 0,
+  "wrongValueVerifierExit": 1,
+  "malformedControlsAccepted": {
+    "{}": false,
+    "not json": false,
+    "{\"total\":true}": false,
+    "{\"total\":\"42\"}": false,
+    "{\"total\":42.0}": false
+  },
+  "repetitions": 1,
+  "passed": true
+}

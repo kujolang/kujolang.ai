@@ -34,13 +34,13 @@ First trial: Reject a type mismatch in checked BAML source, fail an assertion, a
 
 ## Zerolang
 
-Let agents query program facts and submit checked graph edits.
+Evaluate the current machine-code toolchain; our graph-editing tests cover historical 0.3.4.
 
-Evaluate for: Validate semantic edits and keep readable source projections for human review.
+Evaluate for: Inspect and check authored machine-code bytes.
 
-Tradeoff: Experimental release; evaluate your graph shapes, dependencies and deployment target.
+Tradeoff: Experimental release; evaluate its checks, target and dependencies.
 
-First trial: Reject stale and ill-typed patches, then verify a failing behavioral test.
+First trial: Test a current-release workflow with valid and deliberately invalid inputs.
 
 ## Design focus
 
@@ -74,11 +74,12 @@ https://boundaryml.com/
 
 ### Zerolang
 
-Agent queries and checked graph edits
+Machine-code editing and checks; graph tests cover historical 0.3.4
 
-verified-supported · language: Graph-native programming for agent queries and checked semantic edits.
+verified-supported · language: Release 0.3.4 used graph-native programming for agent queries and checked semantic edits; current 0.14.4 uses a machine-code workflow.
 
 https://github.com/vercel-labs/zerolang/blob/5b3a90a7756e48ab449eb16e688044b8decec7a9/docs/articles/concepts/graph-architecture.md
+https://github.com/vercel-labs/zerolang/blob/v0.14.4/README.md
 
 ## Checks & tests
 
@@ -121,7 +122,7 @@ https://github.com/kujolang/kujolang.ai/tree/main/comparison/research/runtime-ga
 
 ### Zerolang
 
-Patch rejection and executable tests
+Patch rejection and executable tests in 0.3.4
 
 verified-supported · toolchain: Stale hashes, ill-typed patches and conflicting graph/source edits were rejected. The tested patch failures and merge conflicts preserved stored fixture files.
 
@@ -160,9 +161,9 @@ https://github.com/BoundaryML/baml/blob/01f5c412c73c213846ea8cb6ead89d303b053672
 
 ### Zerolang
 
-General theorem proving not established
+Not established in the 0.3.4 review; later features need review
 
-unknown · language: General theorem proving was not established. Graph validation and executable tests answer narrower questions.
+unknown · language: A general theorem prover was not established in the 0.3.4 review. Its graph validation and executable tests answer narrower questions. Later experimental proof features require separate review.
 
 https://github.com/vercel-labs/zerolang/blob/5b3a90a7756e48ab449eb16e688044b8decec7a9/docs/articles/concepts/graph-architecture.md
 https://github.com/kujolang/kujolang.ai/tree/main/comparison/research/runtime-review-2026-10-19
@@ -198,7 +199,7 @@ https://github.com/kujolang/kujolang.ai/tree/main/comparison/research/runtime-ga
 
 ### Zerolang
 
-Graph-backed macOS x64 execution tested
+Graph-backed 0.3.4 execution tested on macOS x64
 
 verified-supported · language: The graph-backed package ran a greeting and an arithmetic test on macOS x64. Other targets were not executed.
 
@@ -238,7 +239,7 @@ https://github.com/kujolang/kujolang.ai/tree/main/comparison/research/runtime-ga
 
 ### Zerolang
 
-Graph hashes, patch results and projection checks
+0.3.4 graph hashes, patch results and projection checks
 
 verified-supported · toolchain: Graph hashes, patch outcomes, no-write projection checks and explicit conflict diagnostics provide review evidence. Import/export and three-way merge behavior were exercised; a separate end-to-end run ledger was not assessed.
 
@@ -313,21 +314,21 @@ You could connect BAML application code to Kujo workflow tools through a process
 
 ### Honest limitations
 
-BAML’s type declarations, generated Python signatures, Pydantic models and model-response parser validate different parts of a call. In 0.22.2, an int identity function returned an invalid Python string unchanged, while an int-addition function given that string crashed an isolated Python process. Optional values and class decoding rejected other invalid fixtures. Use static checking and explicit validation for untrusted host inputs; the dedicated Python boundary review records which paths we tested. These results do not establish behavior in other releases, bridges or operating systems.
+BAML’s declarations, Python bridge, Pydantic models and response parser validate different parts of a call. In 0.22.2, an int identity function returned an invalid string unchanged and an int-addition call crashed. In our 0.28.0 Python retest, both synchronous and asynchronous identity and addition calls rejected invalid strings with TypeError; valid integers returned 42. This does not establish validation for every type, bridge or platform. Domain correctness still needs its own checks.
 
 ## Zerolang: technical brief
 
 ### Technical architecture
 
-Zerolang stores declarations, types, calls and related facts in zero.graph. Agents query and patch that graph; humans can export readable .0 projections. In our 0.3.4 fixtures, source-only edits refreshed the graph before execution, graph-only edits ran from the graph, and conflicting edits stopped with RGP006. Kujo’s separate workflow tools check task contracts and observed outcomes; they do not provide this graph-editing model.
+In Zerolang 0.3.4, zero.graph stored declarations, types, calls and related facts. Agents queried and patched that graph; humans could export readable .0 projections. Our fixtures exercised refresh and conflict handling. Release 0.14.4 uses a different machine-code workflow. Kujo's separate workflow tools check task contracts and observed outcomes.
 
 ### When to choose Zerolang
 
-Evaluate Zerolang when compiler-aware agent edits, graph queries and reviewable source projections fit your development process. Its checked patch interface gives agents a narrower editing surface than unrestricted text replacement. Treat it as an experiment: validate the graph shapes, platform and dependencies your application needs before adopting it.
+Evaluate current Zerolang if its experimental machine-code workflow fits your task, target and review process. The graph-query and source-projection workflow tested here belongs to 0.3.4; assess the current release separately.
 
 ### Can you use both?
 
-A process or file boundary could connect a Zerolang component to external acceptance checks and run records. No direct Kujo integration was tested. Keep the graph hash, compiler version, test output and projection state together so a reviewer can connect a checked edit to the artifact that ran.
+A process or file boundary could connect a Zerolang component to external acceptance checks and run records. No direct Kujo integration was tested. For the historical 0.3.4 workflow, keep the graph hash, compiler version, test output and projection state together. The current release requires its own evidence plan.
 
 ### Honest limitations
 
@@ -375,6 +376,6 @@ Kujo 1.8.2 computes 6 * 7; Python independently requires an integer total of 42.
 
 - [Kujo vs Bend: workflow evidence and language proofs](https://kujolang.ai/compare/kujo-vs-bend/)
 - [Kujo vs BAML: comparing agent development workflows](https://kujolang.ai/compare/kujo-vs-baml/)
-- [Kujo vs Zerolang: workflow evidence and checked graph edits](https://kujolang.ai/compare/kujo-vs-zero/)
+- [Kujo vs Zerolang 0.3.4: historical graph workflow](https://kujolang.ai/compare/kujo-vs-zero/)
 
 [Artifact exercise](https://kujolang.ai/compare/evidence/README.md) · [Editorial policy](https://kujolang.ai/compare/editorial-policy.md)
