@@ -49,3 +49,16 @@ test('public provider directory displays the registry count without verification
   assert.deepEqual(schema.itemListElement.map(item => item.url.split('#provider-')[1]), registry.map(provider => provider.id));
   assert.doesNotMatch(template, /data-provider-verification|live verification|(?:partly )?live verified|live testing pending/i);
 });
+
+test('offline install pins match the tested SDK and package revisions', async () => {
+  const pins = JSON.parse(await readFile(new URL('../assets/data/provider-releases.json', import.meta.url), 'utf8'));
+  assert.equal(pins.offline, true);
+  assert.equal(new Set(pins.rows.map(row => row.provider)).size, pins.rows.length);
+  for (const row of pins.rows) {
+    const entry = registry.find(item => item.repo === 'https://github.com/kujolang/' + row.provider);
+    assert.equal(entry.certificationRevision, pins.aiSDK);
+    assert.ok(entry.install.includes('github:kujolang/' + row.provider + '@' + row.tag + ' --alias '));
+    assert.match(row.commit, /^[a-f0-9]{40}$/);
+    assert.ok(row.passed > 0);
+  }
+});

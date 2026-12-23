@@ -1,0 +1,146 @@
+{
+  "kujo": "1.11.0",
+  "aiSDK": "d67d9d953dd186834a191df7979dab2d20e9b1cd",
+  "agentsSDK": "616e0c2f017354ffdc0fb00b680d057b3383b4cd",
+  "offline": true,
+  "rows": [
+    {
+      "provider": "openai",
+      "tag": "v0.2.0",
+      "commit": "9a519ef4c981824d1767754f555c4db05e47d7b0",
+      "passed": 15
+    },
+    {
+      "provider": "gemini",
+      "tag": "v0.2.0",
+      "commit": "c5c0a1cd90d57eca3199e5066de196d53caa5434",
+      "passed": 14
+    },
+    {
+      "provider": "deepseek",
+      "tag": "v0.2.0",
+      "commit": "e3f733d7f2da2976adc8dba44a192745a7d5a06d",
+      "passed": 15
+    },
+    {
+      "provider": "xai",
+      "tag": "v0.2.0",
+      "commit": "f0d40a65afea64d0f86720321c78886bf100f297",
+      "passed": 18
+    },
+    {
+      "provider": "mistral",
+      "tag": "v0.2.0",
+      "commit": "984ceab1b16d22f19cccb77aa8379f39de466d9e",
+      "passed": 16
+    },
+    {
+      "provider": "groq",
+      "tag": "v0.2.0",
+      "commit": "6d8f1c18a4a5c07344f18743922237d0c8e545d6",
+      "passed": 16
+    },
+    {
+      "provider": "cerebras",
+      "tag": "v0.2.0",
+      "commit": "17052dc4dcc48e958f94e40fed6baeb517448f73",
+      "passed": 13
+    },
+    {
+      "provider": "together",
+      "tag": "v0.2.0",
+      "commit": "5f27e5a1da833aa924ec0cb8dbcb66a8cdbae700",
+      "passed": 17
+    },
+    {
+      "provider": "fireworks",
+      "tag": "v0.2.0",
+      "commit": "d080574c9b48e51f2db4fc93cc52053f1165e605",
+      "passed": 16
+    },
+    {
+      "provider": "deepinfra",
+      "tag": "v0.2.0",
+      "commit": "783a7a3ca0e4d306637da7f007ccd688bd500ab0",
+      "passed": 17
+    },
+    {
+      "provider": "baseten",
+      "tag": "v0.2.0",
+      "commit": "6d2f0c1a4751d1ce0db28a7c8980b11c7edee049",
+      "passed": 12
+    },
+    {
+      "provider": "nvidia-nim",
+      "tag": "v0.2.0",
+      "commit": "959de6808a452b5c5df8d2df3646843a51eed01a",
+      "passed": 12
+    },
+    {
+      "provider": "openrouter",
+      "tag": "v0.2.0",
+      "commit": "431e9e3f8ed603bc5b875728562fedbeb4e085ea",
+      "passed": 14
+    },
+    {
+      "provider": "huggingface",
+      "tag": "v0.2.0",
+      "commit": "365a907013facc13217dad2097573a28c072d9bc",
+      "passed": 16
+    },
+    {
+      "provider": "cohere",
+      "tag": "v0.2.0",
+      "commit": "0048f4b2effe4c586e14b38abdf9a6674427b8de",
+      "passed": 15
+    },
+    {
+      "provider": "perplexity",
+      "tag": "v0.2.0",
+      "commit": "5be2f5c550b9729b6b5a4e84aa1097b57cb2ff9a",
+      "passed": 15
+    },
+    {
+      "provider": "zai",
+      "tag": "v0.2.0",
+      "commit": "5a98bfd7ee389bd274b648df4da6e760f4f02bf7",
+      "passed": 17
+    },
+    {
+      "provider": "cloudflare-ai",
+      "tag": "v0.2.0",
+      "commit": "0dca68aac0d5c37f721012bfad06e0b48a4d34ae",
+      "passed": 14
+    },
+    {
+      "provider": "azure-ai",
+      "tag": "v0.2.0",
+      "commit": "3c4042bc9dfe5c92bb05f7ee638023069d1d3b66",
+      "passed": 11
+    },
+    {
+      "provider": "bedrock",
+      "tag": "v0.2.0",
+      "commit": "8811c2253532281667bf8ab30be3653c05ef156f",
+      "passed": 12
+    },
+    {
+      "provider": "vertex-ai",
+      "tag": "v0.2.0",
+      "commit": "758fda2bfdffd9f0d007aebfb38e3fa34dbe8d8a",
+      "passed": 11
+    },
+    {
+      "provider": "fal",
+      "tag": "v0.2.0",
+      "commit": "9dc36b5b2aea2cc1a5c031eab54683ed9a6a619a",
+      "passed": 10
+    },
+    {
+      "provider": "replicate",
+      "tag": "v0.2.0",
+      "commit": "09647d96587c93f75719c25dc67c9edb10da14be",
+      "passed": 13
+    }
+  ]
+}

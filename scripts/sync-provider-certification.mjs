@@ -9,6 +9,18 @@ if (manifest.schema_version !== 1) throw Error('Unsupported provider certificati
 const target = 'assets/data/providers.json';
 const original = readFileSync(target, 'utf8');
 const existing = new Map(JSON.parse(original).filter(row => row.package !== 'ai-sdk').map(row => [row.id, row]));
+// Offline installation pins are independent of the SDK's live certification ratings.
+const releases = JSON.parse(readFileSync('assets/data/provider-releases.json', 'utf8'));
+if (releases.aiSDK !== revision) throw Error('Review provider install pins for this SDK revision');
+const pins = new Map(releases.rows.map(({provider, tag}) => ['github:kujolang/' + provider, tag]));
+function installSource(source) {
+  const name = source.split('@')[0];
+  const tag = pins.get(name);
+  if (!tag) return source;
+  if (!/^v\d+\.\d+\.\d+$/.test(tag)) throw Error('Invalid provider release tag');
+  pins.delete(name);
+  return name + '@' + tag;
+}
 const seen = new Set();
 const repo = 'https://github.com/kujolang/ai-sdk';
 const setupGuide = 'https://docs.kujolang.ai/ecosystem/providers/#configure-a-provider';
@@ -102,7 +114,7 @@ const records = manifest.providers.map(provider => {
     ...(prior ?? starter),
     setup: setupGuide,
     ...(prior && {
-      install: 'kujo run "$KENNEL_SCRIPT" -- add ' + provider.setup.source + ' --alias ' + provider.setup.alias +
+      install: 'kujo run "$KENNEL_SCRIPT" -- add ' + installSource(provider.setup.source) + ' --alias ' + provider.setup.alias +
         '\nkujo run "$KENNEL_SCRIPT" -- install',
     }),
     name: provider.name,
@@ -115,6 +127,7 @@ const records = manifest.providers.map(provider => {
     certificationRevision: revision,
   };
 });
+if (pins.size) throw Error("Unmatched provider release pins: " + [...pins.keys()].join(", "));
 for (const id of existing.keys()) {
   if (!seen.has(id)) throw Error('Provider absent from certification manifest ' + id);
 }
