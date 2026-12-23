@@ -1,26 +1,26 @@
 ---
 title: "Dispatch"
 custom_url: dispatch
-description: "Dispatch 1.4.1 orchestrates resumable, routed, approved, and auditable AI workflows with persisted evidence."
+description: "Dispatch 1.4.2 orchestrates resumable, routed, approved, and auditable AI workflows with persisted evidence."
 featured_image: "/assets/images/ecosystem/dispatch-workflow-orchestration.webp"
 section: "Primitives"
 tags: [Primitive, Orchestration]
 order: 60
 install_command: "kennel add dispatch"
 github_url: "https://github.com/kujolang/dispatch"
-launch_story: "Dispatch 1.4.1 routes bounded AI work through policy constraints, approvals, resumable state, and inspectable evidence."
-scope_note: "Dispatch 1.4.1 requires Kujo 1.8.1. Durable review, process-owned locks, policy-preserving resume and evidence inspection are included. Wave C beta assurance and Wave D alpha interoperability remain experimental and opt-in."
+launch_story: "Dispatch 1.4.2 routes bounded AI work through policy constraints, approvals, resumable state, and inspectable evidence."
+scope_note: "Dispatch 1.4.2 requires Kujo 1.11.0. Durable review, process-owned locks, policy-preserving resume and evidence inspection are included. Wave C beta assurance and Wave D alpha interoperability remain experimental and opt-in."
 keywords: "Dispatch, Kujo ecosystem, Primitive, Orchestration"
 seo_title: "Dispatch — Record and Recover AI Workflows | Kujo"
-version: "1.4.1"
+version: "1.4.2"
 last_updated: "2026-10-21"
-latest_release_url: "https://github.com/kujolang/dispatch/releases/tag/v1.4.1"
+latest_release_url: "https://github.com/kujolang/dispatch/releases/tag/v1.4.2"
 release_status: "Version identifies the published release. The Kennel command selects the latest stable registry package; see scope_note for release boundaries."
 ---
 
 ## What it does
 
-Dispatch 1.4.1 runs resumable multi-step workflows with templates, retries, approvals, persisted state, traces, reports, policy controls, signed bundles, and deterministic agent/provider/model routing.
+Dispatch 1.4.2 runs resumable multi-step workflows with templates, retries, approvals, persisted state, traces, reports, policy controls, signed bundles, and deterministic agent/provider/model routing.
 
 ## Why it belongs in Kujo
 
@@ -28,11 +28,11 @@ Auditable workflow orchestration for missions that must pause, resume, and prese
 
 ## Operating boundary
 
-Dispatch 1.4.1 requires Kujo 1.8.1. Durable review, process-owned locks, policy-preserving resume and evidence inspection are included. Wave C beta assurance and Wave D alpha interoperability remain experimental and opt-in.
+Dispatch 1.4.2 requires Kujo 1.11.0. Durable review, process-owned locks, policy-preserving resume and evidence inspection are included. Wave C beta assurance and Wave D alpha interoperability remain experimental and opt-in.
 
 ## Release
 
-Dispatch 1.4.1 is the current release. It retains durable review checkpoints, restart-safe control, persisted assurance negotiation, retrieval preferences, and bounded participant evidence correlation. Dispatch alone decides replay; a handoff or successful correlation does not authorize an effect. Install from the [v1.4.1 GitHub release](https://github.com/kujolang/dispatch/releases/tag/v1.4.1) or follow the repository's pinned release instructions.
+Dispatch 1.4.2 is the current release. It retains durable review checkpoints, restart-safe control, persisted assurance negotiation, retrieval preferences, and bounded participant evidence correlation. Dispatch alone decides replay; a handoff or successful correlation does not authorize an effect. Install from the [v1.4.2 GitHub release](https://github.com/kujolang/dispatch/releases/tag/v1.4.2) or follow the repository's pinned release instructions.
 
 ## Learn more
 
@@ -55,7 +55,7 @@ Dispatch 1.4.0 adds revision-bound approval recovery, graph settlement and retai
 
 ## Inspect the evidence
 
-Review the [published release](https://github.com/kujolang/dispatch/releases/tag/v1.4.1), [source and test instructions](https://github.com/kujolang/dispatch), and [agent accountability boundaries](/agent-accountability/). Run the documented checks in your own environment; release labels do not certify every provider, host or workload.
+Review the [published release](https://github.com/kujolang/dispatch/releases/tag/v1.4.2), [source and test instructions](https://github.com/kujolang/dispatch), and [agent accountability boundaries](/agent-accountability/). Run the documented checks in your own environment; release labels do not certify every provider, host or workload.
 
 
 ## In a factory
