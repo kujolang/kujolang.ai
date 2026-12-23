@@ -211,7 +211,7 @@ require_text "${output_dir}/ecosystem/presentations/index.html" 'https://present
 require_text "${output_dir}/ecosystem/presentations/index.html" '102 new decks'
 require_text "${output_dir}/ecosystem/presentations/index.html" '106 decks'
 require_text "${output_dir}/ecosystem/presentations/index.html" 'SiteKit 1.3.0'
-require_text "${output_dir}/ecosystem/presentations/index.html" 'https://github.com/kujolang/presentations/releases/download/v0.4.0/Presentations-0.4.0-source.zip'
+require_text "${output_dir}/ecosystem/presentations/index.html" 'https://github.com/kujolang/presentations/releases/download/v0.4.1/Presentations-0.4.1-source.zip'
 require_text "${output_dir}/ecosystem/presentations/index.html" 'https://github.com/kujolang/presentations/releases/download/v0.4.0/Kujo-Presentations-102.mp4'
 require_text "${output_dir}/ecosystem/presentations/index.html" 'https://docs.kujolang.ai/showcases/presentations/'
 require_text "${output_dir}/ecosystem/cms/index.html" 'Abilities API'
@@ -264,7 +264,7 @@ for publishing_tool in assetworks bluepencil dossier galleypack presswire reader
 	reject_text "$tool_page" '--branch=v0.1.0'
 done
 require_text "${output_dir}/ecosystem/readersignal/index.html" 'https://github.com/kujolang/readersignal/releases/tag/v0.3.0'
-require_text "${output_dir}/ecosystem/readersignal/index.html" 'kennel add readersignal@0.3.0'
+require_text "${output_dir}/ecosystem/readersignal/index.html" 'kennel add github:kujolang/readersignal@v0.3.1 --alias readersignal'
 require_text "${output_dir}/ecosystem/readersignal/index.html" 'd501c2c46c51718ee10c4434f6cf9750bbd81453'
 require_social_meta "${output_dir}/ethos/index.html" 'ethos'
 require_social_meta "${output_dir}/writing/index.html" 'writing'
