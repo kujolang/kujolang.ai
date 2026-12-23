@@ -594,7 +594,7 @@ require_text "${output_dir}/ecosystem/kujo-openclaw/index.html" 'class="sk-hero 
 require_text "${output_dir}/ecosystem/kujo-openclaw/index.html" '<figure id="walkthrough">'
 for openclaw_page in "${output_dir}/integrations/index.html" "${output_dir}/ecosystem/kujo-openclaw/index.html"; do
 	require_text "$openclaw_page" 'openclaw plugins install clawhub:kujo-openclaw@0.11.0 --accept-capabilities'
-	require_text "$openclaw_page" 'https://github.com/kujolang/kujo-openclaw/releases/tag/v0.11.0'
+	require_text "$openclaw_page" 'https://github.com/kujolang/kujo-openclaw/releases/tag/v0.11.1'
 done
 
 python3 "${repo_root}/scripts/verify-sitekit.py" "$output_dir" || fail 'SiteKit integrity check failed'
