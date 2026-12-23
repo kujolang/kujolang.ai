@@ -7,7 +7,7 @@ social_image: "/assets/images/social/videoops-factory.jpg"
 section: "Factories"
 template: factory
 order: 910
-install_command: "git clone --branch v0.1.1 https://github.com/kujolang/videoops-factory.git\ncd videoops-factory"
+install_command: "git clone https://github.com/kujolang/videoops-factory.git\ncd videoops-factory"
 github_url: "https://github.com/kujolang/videoops-factory"
 launch_story: "Developers and creative operators making bounded, screenshot-led launch clips."
 scope_note: "Local software. Inspect the setup guide and review boundaries before authorizing live model calls."

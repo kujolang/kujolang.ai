@@ -7,7 +7,7 @@ social_image: "/assets/images/social/product-launch-factory.jpg"
 section: "Factories"
 template: factory
 order: 940
-install_command: "git clone --branch v0.1.1 https://github.com/kujolang/product-launch-factory.git\ncd product-launch-factory"
+install_command: "git clone https://github.com/kujolang/product-launch-factory.git\ncd product-launch-factory"
 github_url: "https://github.com/kujolang/product-launch-factory"
 launch_story: "Product teams coordinating editorial, static-site and video candidates for a final human review."
 scope_note: "Local software. Inspect the setup guide and review boundaries before authorizing live model calls."

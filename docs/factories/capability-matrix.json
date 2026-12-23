@@ -602,10 +602,10 @@
       "default_branch": "main",
       "default_commit": "dcf2dc4fa7311f59ba3dd16f58a227439a155979",
       "source_commit": "dcf2dc4fa7311f59ba3dd16f58a227439a155979",
-      "release_tag": "v0.1.0",
-      "release_url": "https://github.com/kujolang/videoops-factory/releases/tag/v0.1.0",
+      "release_tag": "v0.1.1",
+      "release_url": "https://github.com/kujolang/videoops-factory/releases/tag/v0.1.1",
       "release_status": "Published GitHub release",
-      "package_version": "0.1.0",
+      "package_version": "0.1.1",
       "fields": {
         "audience": {
           "summary": "Small teams creating screenshot-led product launch clips from sourced facts and registered media.",
@@ -615,7 +615,7 @@
           ]
         },
         "input": {
-          "summary": "kujo.videoops.brief/v1 JSON: request, facts with sources, CTA, registered asset IDs; 1920\u00d71080 or 1080\u00d71920, 30fps, 3\u201360 seconds, silent. Operator registers trusted assets with provenance, rights and SHA-256.",
+          "summary": "kujo.videoops.brief/v1 JSON: request, facts with sources, CTA, registered asset IDs; 1920×1080 or 1080×1920, 30fps, 3–60 seconds, silent. Operator registers trusted assets with provenance, rights and SHA-256.",
           "evidence": [
             "https://github.com/kujolang/videoops-factory/blob/dcf2dc4fa7311f59ba3dd16f58a227439a155979/examples/launch-brief.json",
             "https://github.com/kujolang/videoops-factory/blob/dcf2dc4fa7311f59ba3dd16f58a227439a155979/examples/social-brief.json",
@@ -939,7 +939,9 @@
         "image_path": null,
         "image_note": "No standalone VideoOps floor image committed; extract authentic floor frame from canonical demo. assets/factory-floor.png belongs to Software Factory input.",
         "label": "Recorded narrated showcase; technical candidate, listening not attested"
-      }
+      },
+      "release_commit": "c979408eb817ab5dc69aca9f83d7f53f947648b4",
+      "release_checked": "2026-12-23"
     },
     {
       "id": "publishing-house-factory",
@@ -948,10 +950,10 @@
       "default_branch": "main",
       "default_commit": "38e7900a16f8482d12ad6b8b6a15f538d7ee3099",
       "source_commit": "38e7900a16f8482d12ad6b8b6a15f538d7ee3099",
-      "release_tag": "v0.1.0",
-      "release_url": "https://github.com/kujolang/publishing-house-factory/releases/tag/v0.1.0",
+      "release_tag": "v0.1.1",
+      "release_url": "https://github.com/kujolang/publishing-house-factory/releases/tag/v0.1.1",
       "release_status": "Published GitHub release",
-      "package_version": "0.1.0",
+      "package_version": "0.1.1",
       "fields": {
         "audience": {
           "summary": "Editorial teams producing a reviewable article and adaptations from supplied source material.",
@@ -961,7 +963,7 @@
           ]
         },
         "input": {
-          "summary": "Brief schema kujo.publishing-house-factory.brief/v1 with title/audience/objective/voice/constraints and 1\u201310 UTF-8 source files inside brief directory; each <=100 KB, brief <=64 KB; HTTPS URLs are provenance, not remote retrieval.",
+          "summary": "Brief schema kujo.publishing-house-factory.brief/v1 with title/audience/objective/voice/constraints and 1–10 UTF-8 source files inside brief directory; each <=100 KB, brief <=64 KB; HTTPS URLs are provenance, not remote retrieval.",
           "evidence": [
             "https://github.com/kujolang/publishing-house-factory/blob/38e7900a16f8482d12ad6b8b6a15f538d7ee3099/docs/AGENT-SETUP.md",
             "https://github.com/kujolang/publishing-house-factory/blob/38e7900a16f8482d12ad6b8b6a15f538d7ee3099/examples/videoops-launch.json",
@@ -1014,7 +1016,7 @@
           ]
         },
         "dependencies": {
-          "summary": "Kujo 1.9.0 and Codex 0.144.4; exact pinned canonical operator/roles and StoryDesk, Dossier, GalleyPack, BluePencil, VersionSeal. Dispatch and Agents SDK satisfy installed operator layout but do not run this adapter\u2019s workers. PressWire initialized for compatibility; no publication effects.",
+          "summary": "Kujo 1.9.0 and Codex 0.144.4; exact pinned canonical operator/roles and StoryDesk, Dossier, GalleyPack, BluePencil, VersionSeal. Dispatch and Agents SDK satisfy installed operator layout but do not run this adapter’s workers. PressWire initialized for compatibility; no publication effects.",
           "evidence": [
             "https://github.com/kujolang/publishing-house-factory/blob/38e7900a16f8482d12ad6b8b6a15f538d7ee3099/package.json",
             "https://github.com/kujolang/publishing-house-factory/blob/38e7900a16f8482d12ad6b8b6a15f538d7ee3099/sources.lock.json",
@@ -1327,7 +1329,9 @@
         "video_path": "docs/media/publishing-house-factory-demo.mp4",
         "image_path": "docs/factory-floor.png",
         "label": "Recorded live editorial campaign; package awaits human review"
-      }
+      },
+      "release_commit": "dd546b1fd0439f348708a39fd0ddd42475e4b9a5",
+      "release_checked": "2026-12-23"
     },
     {
       "id": "webops-factory",
@@ -1336,10 +1340,10 @@
       "default_branch": "main",
       "default_commit": "a2aba2c63777f37bf47d64dc93748949658b977b",
       "source_commit": "a2aba2c63777f37bf47d64dc93748949658b977b",
-      "release_tag": "v0.1.0",
-      "release_url": "https://github.com/kujolang/webops-factory/releases/tag/v0.1.0",
+      "release_tag": "v0.1.1",
+      "release_url": "https://github.com/kujolang/webops-factory/releases/tag/v0.1.1",
       "release_status": "Published GitHub release",
-      "package_version": "0.1.0",
+      "package_version": "0.1.1",
       "fields": {
         "audience": {
           "summary": "Owners of bounded static exports needing scoped metadata, image-alternative and internal-link fixes on a disposable copy.",
@@ -1606,7 +1610,9 @@
         "video_path": "docs/media/webops-factory-demo.mp4",
         "image_path": "docs/factory-floor.png",
         "label": "Recorded live repair evidence; narrated demo listening not attested"
-      }
+      },
+      "release_commit": "82eaa57036af4b5ac444704c3498e84587f8024c",
+      "release_checked": "2026-12-23"
     },
     {
       "id": "product-launch-factory",
@@ -1615,10 +1621,10 @@
       "default_branch": "main",
       "default_commit": "d61c7021b0469c45f909b8371205f0df3afbac8b",
       "source_commit": "d61c7021b0469c45f909b8371205f0df3afbac8b",
-      "release_tag": "v0.1.0",
-      "release_url": "https://github.com/kujolang/product-launch-factory/releases/tag/v0.1.0",
+      "release_tag": "v0.1.1",
+      "release_url": "https://github.com/kujolang/product-launch-factory/releases/tag/v0.1.1",
       "release_status": "Published GitHub release",
-      "package_version": "0.1.0",
+      "package_version": "0.1.1",
       "fields": {
         "audience": {
           "summary": "Product teams preparing consistent editorial, website and video deliverables from existing product evidence.",
@@ -1692,7 +1698,7 @@
           ]
         },
         "demo": {
-          "summary": "Approved v0.1.0 coordinator demo: releases/download/v0.1.0/launch.mp4; 31.6s, 1920\u00d71080, 30fps; SHA 60102b8d687173399387df3cd4bb1f4e37446538ef7705cabc524e94dc28fa45. Owner presentation approval recorded in release notes; raw technical ledger still REVIEW_INCOMPLETE and no independent listening attestation. Underlying example campaign remains unapproved.",
+          "summary": "Approved v0.1.0 coordinator demo: releases/download/v0.1.0/launch.mp4; 31.6s, 1920×1080, 30fps; SHA 60102b8d687173399387df3cd4bb1f4e37446538ef7705cabc524e94dc28fa45. Owner presentation approval recorded in release notes; raw technical ledger still REVIEW_INCOMPLETE and no independent listening attestation. Underlying example campaign remains unapproved.",
           "evidence": [
             "https://github.com/kujolang/product-launch-factory/blob/d61c7021b0469c45f909b8371205f0df3afbac8b/docs/releases/v0.1.0.md",
             "https://github.com/kujolang/product-launch-factory/blob/d61c7021b0469c45f909b8371205f0df3afbac8b/docs/demo/README.md",
@@ -1966,7 +1972,9 @@
         "ci_url": "https://github.com/kujolang/product-launch-factory/actions/runs/43479881789",
         "evidence": "https://github.com/kujolang/product-launch-factory/blob/d61c7021b0469c45f909b8371205f0df3afbac8b/docs/onboarding/receipt.json",
         "scope": "Observed retained pre-release commit; not a universal installation guarantee or fresh live qualification of release HEAD."
-      }
+      },
+      "release_commit": "0bdc5b3ffdd4f83f1424ecda981b5f0a2ad62e3f",
+      "release_checked": "2026-12-23"
     }
   ],
   "research_verification": "research-verification.json"

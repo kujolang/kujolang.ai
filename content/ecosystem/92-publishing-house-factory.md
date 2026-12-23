@@ -7,7 +7,7 @@ social_image: "/assets/images/social/publishing-house-factory.jpg"
 section: "Factories"
 template: factory
 order: 920
-install_command: "git clone --branch v0.1.1 https://github.com/kujolang/publishing-house-factory.git\ncd publishing-house-factory"
+install_command: "git clone https://github.com/kujolang/publishing-house-factory.git\ncd publishing-house-factory"
 github_url: "https://github.com/kujolang/publishing-house-factory"
 launch_story: "Technical writers and product teams preparing a sourced campaign for human editorial review."
 scope_note: "Local software. Inspect the setup guide and review boundaries before authorizing live model calls."

@@ -7,7 +7,7 @@ social_image: "/assets/images/social/webops-factory.jpg"
 section: "Factories"
 template: factory
 order: 930
-install_command: "git clone --branch v0.1.1 https://github.com/kujolang/webops-factory.git\ncd webops-factory"
+install_command: "git clone https://github.com/kujolang/webops-factory.git\ncd webops-factory"
 github_url: "https://github.com/kujolang/webops-factory"
 launch_story: "Site maintainers with a static export who want to inspect a patch before applying it themselves."
 scope_note: "Local software. Inspect the setup guide and review boundaries before authorizing live model calls."
