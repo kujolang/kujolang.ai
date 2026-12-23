@@ -10,13 +10,15 @@ install_command: "kennel add searchbridge"
 github_url: "https://github.com/kujolang/searchbridge"
 launch_story: "Bring optional provider measurements into Kujo WebOps through scoped capabilities, normalized evidence, and explicit effect boundaries."
 scope_note: "SearchBridge 1.0.2 fixes replay and budget handling; recollect cached evidence after upgrading. Google search, analytics, PageSpeed, and CrUX remain stable-live. Cloudflare and IndexNow remain fixture-only pending the v1.1 review."
-version: "1.0.2"
-last_updated: "2026-10-22"
+version: "1.0.4"
+last_updated: "2026-12-23"
 keywords: "SearchBridge, Kujo ecosystem, search data, analytics, PageSpeed, CrUX, backlinks, IndexNow"
 seo_title: "SearchBridge — Kujo Ecosystem"
-latest_release_url: "https://github.com/kujolang/searchbridge/releases/tag/v1.0.2"
+latest_release_url: "https://github.com/kujolang/searchbridge/releases/tag/v1.0.4"
 release_status: "Version identifies the published release. The Kennel command selects the latest stable registry package; see scope_note for release boundaries."
 ---
+
+[Current GitHub release v1.0.4](https://github.com/kujolang/searchbridge/releases/tag/v1.0.4)
 
 ## Upgrade to 1.0.2
 

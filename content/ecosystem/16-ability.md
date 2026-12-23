@@ -12,11 +12,13 @@ launch_story: "Define an operation once, then project the same meaning into appl
 scope_note: "Ability adds application-owned assurance and controlled HTTP evidence. Wave C beta is opt-in, required/deny and single-effect; HTTP handoffs remain alpha. Applications own identity and authorization; Dispatch owns replay. Ability is not a hosted gateway or workflow engine."
 keywords: "Kujo Ability, operation contracts, MCP tools, agent tools, typed schemas, policy gates, execution receipts"
 seo_title: "Kujo Ability — Portable Operation Contracts"
-last_updated: "2026-10-21"
-version: "1.3.0"
-latest_release_url: "https://github.com/kujolang/ability/releases/tag/v1.3.0"
+last_updated: "2026-12-23"
+version: "1.3.1"
+latest_release_url: "https://github.com/kujolang/ability/releases/tag/v1.3.1"
 release_status: "Version identifies the published release. The Kennel command selects the latest stable registry package; see scope_note for release boundaries."
 ---
+
+[Current GitHub release v1.3.1](https://github.com/kujolang/ability/releases/tag/v1.3.1)
 
 ## What it does
 

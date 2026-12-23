@@ -12,10 +12,10 @@ launch_story: "Bind a named human approval to an exact package version and verif
 scope_note: "VersionSeal records explicit local approvals and revocations; checksum integrity does not prove identity, custody, legal authority, or external publication."
 keywords: "VersionSeal, Kujo ecosystem, human approval, exact version, revocation, checksum verification, publishing authority"
 seo_title: "VersionSeal — Kujo Ecosystem"
-version: "0.2.0"
-latest_release_url: "https://github.com/kujolang/versionseal/releases/tag/v0.2.0"
+version: "0.3.1"
+latest_release_url: "https://github.com/kujolang/versionseal/releases/tag/v0.3.1"
 release_status: "Version identifies the published release. The Kennel command selects the latest stable registry package; see scope_note for release boundaries."
-last_updated: "2026-09-09"
+last_updated: "2026-12-23"
 ---
 
 ## What it does

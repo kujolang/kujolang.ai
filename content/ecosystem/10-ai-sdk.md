@@ -6,35 +6,33 @@ featured_image: "/assets/images/ecosystem/ai-sdk-provider-network.webp"
 section: "Primitives"
 tags: [Primitive, AI]
 order: 90
-install_command: "kennel add ai-sdk@1.2.0"
+install_command: "kennel add github:kujolang/ai-sdk@v1.3.0 --alias ai-sdk"
 github_url: "https://github.com/kujolang/ai-sdk"
 launch_story: "Call chat and embedding models through one Kujo response contract."
-scope_note: "Requires Kujo 1.6.0 or newer. Strict accounting is opt-in; memory state is process-local. Incremental chunk callbacks require a runtime with http_stream_collect and are unavailable in published Kujo 1.5/1.6. Provider credentials are needed for live calls when the endpoint requires them. The common setup for 75 integrations uses a newer pinned source checkout: https://docs.kujolang.ai/ecosystem/providers/#configure-a-provider"
+scope_note: "Requires Kujo 1.6.0 or newer. Strict accounting is opt-in; memory state is process-local. Incremental chunk callbacks require a runtime with http_stream_collect and are unavailable in published Kujo 1.5/1.6. Provider credentials are needed for live calls when the endpoint requires them. The common setup for 75 integrations uses the published v1.3.0 tag: https://docs.kujolang.ai/ecosystem/providers/#configure-a-provider"
 keywords: "AI SDK, Kujo ecosystem, Primitive, AI"
 seo_title: "AI SDK — Kujo Ecosystem"
-version: "1.2.0"
-latest_release_url: "https://github.com/kujolang/ai-sdk/releases/tag/v1.2.0"
-release_status: "Version identifies the published release. The Kennel command pins AI SDK 1.2.0. The scope note links to the newer source setup."
-last_updated: "2026-12-09"
+version: "1.3.0"
+latest_release_url: "https://github.com/kujolang/ai-sdk/releases/tag/v1.3.0"
+release_status: "The install command pins the published GitHub release."
+last_updated: "2026-12-23"
 ---
 
 ## What it does
 
-AI SDK 1.2.0 gives Kujo applications one chat and embedding response contract across provider presets, custom OpenAI-compatible endpoints, and native drivers. It handles retries, timeouts, redaction, usage budgets, and offline fixtures.
+AI SDK 1.3.0 gives Kujo applications one chat and embedding response contract across provider presets, custom OpenAI-compatible endpoints, and native drivers. It handles retries, timeouts, redaction, usage budgets, and offline fixtures.
 
 This release keeps client counters across calls, charges completed usage before rejecting a budget overrun, and adds state inspection and cleanup. Optional strict accounting holds backend ownership through each request and rejects uncertain writes. Fallback options cannot bypass that guard.
 
 ## Install
 
-Use Kujo 1.6.0 or newer and Kennel 1.1.0 or newer. Run `kennel add ai-sdk@1.2.0`, then `kennel install`. Response, driver, and model-catalog contracts remain at 1.0.0.
+Use Kujo 1.6.0 or newer and Kennel 1.1.0 or newer. Run `kennel add github:kujolang/ai-sdk@v1.3.0 --alias ai-sdk`, then `kennel install`. Response, driver, and model-catalog contracts remain at 1.0.0.
 
 ## Configure a provider
 
 The AI SDK source checkout gives all 75 integrations a shared setup path.
 The registry includes 34 built-in presets, 20 packaged SDK drivers, five
-packaged native clients, and 16 built-in native integrations. The published
-Kennel package remains AI SDK 1.2.0. Follow the source setup instructions
-for the unified registry. [Provider setup guide](https://docs.kujolang.ai/ecosystem/providers/#configure-a-provider)
+packaged native clients, and 16 built-in native integrations. Use the tagged SDK for the unified registry. [Provider setup guide](https://docs.kujolang.ai/ecosystem/providers/#configure-a-provider)
 
 Compare providers and open their starters from the directory. [Provider directory](/providers/)
 
@@ -46,11 +44,11 @@ Memory state lasts for the process lifetime or until explicit cleanup. Shared bu
 
 ## Verification
 
-The full local gate passes 185 Kujo tests on both published 1.5.0 and 1.6.0, plus HTTP, wrapper, schema, example, and benchmark checks. Offline fixtures need no secrets. Check the release notes for the separate live-provider evidence status.
+Kujo 1.11.0 passed 211 SDK tests and 329 offline checks across 23 provider packages. Live provider tests were waived only for v1.3.0.
 
 ## Learn more
 
-Read the [1.2.0 release notes](https://github.com/kujolang/ai-sdk/blob/v1.2.0/docs/RELEASE_1_2_0.md), [SDK documentation](https://docs.kujolang.ai/tools/ai-sdk/), or [source repository](https://github.com/kujolang/ai-sdk).
+Read the [1.3.0 release notes](https://github.com/kujolang/ai-sdk/blob/v1.3.0/docs/RELEASE_1_3_0.md), [SDK documentation](https://docs.kujolang.ai/tools/ai-sdk/), or [source repository](https://github.com/kujolang/ai-sdk).
 
 ### Runtime for incremental HTTP collection
 

@@ -6,17 +6,19 @@ featured_image: "/assets/images/ecosystem/agents-sdk-human-handoff.webp"
 section: "Primitives"
 tags: [Primitive, Agents]
 order: 100
-install_command: "kennel add agents-sdk@1.1.3"
+install_command: "kennel add github:kujolang/agents-sdk@v1.1.4 --alias agents-sdk"
 github_url: "https://github.com/kujolang/agents-sdk"
 launch_story: "Build local agents with explicit tools, approvals, state, and run evidence."
 scope_note: "Version 1.1.3 hardens approvals, state recovery, storage, retries, and token accounting while preserving public contracts. Use Kujo 1.6.0+ and Kennel 1.1.0+. Controlled Ability handoffs remain experimental; the host owns provider permissions and cost governance."
 keywords: "Agents SDK, Kujo ecosystem, Primitive, Agents"
 seo_title: "Agents SDK — Build Inspectable Agent Runtimes | Kujo"
-version: "1.1.3"
-latest_release_url: "https://github.com/kujolang/agents-sdk/releases/tag/v1.1.3"
-release_status: "Version identifies the published release. The Kennel command selects the latest stable registry package; see scope_note for release boundaries."
-last_updated: "2026-10-13"
+version: "1.1.4"
+latest_release_url: "https://github.com/kujolang/agents-sdk/releases/tag/v1.1.4"
+release_status: "The install command pins the published GitHub release."
+last_updated: "2026-12-23"
 ---
+
+[Current GitHub release v1.1.4](https://github.com/kujolang/agents-sdk/releases/tag/v1.1.4)
 
 ## What it does
 
@@ -38,7 +40,7 @@ attempts. Memory, artifact, and trace queries materialize only the requested pag
 Retries no longer consume another call frame per attempt.
 
 ```bash
-kennel add agents-sdk@1.1.3
+kennel add github:kujolang/agents-sdk@v1.1.4 --alias agents-sdk
 kennel install
 ```
 

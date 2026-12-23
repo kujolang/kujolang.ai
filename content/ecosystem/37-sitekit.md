@@ -12,11 +12,13 @@ launch_story: "Give people and agents a stable set of tokens, schemas, semantic 
 scope_note: "SiteKit provides tested source components and distribution assets, not accessibility certification for arbitrary downstream pages or a hosted component service."
 keywords: "SiteKit, Kujo ecosystem, design system, accessible components, static websites"
 seo_title: "SiteKit — Kujo Ecosystem"
-version: "1.2.0"
-latest_release_url: "https://github.com/kujolang/site-kit/releases/tag/v1.2.0"
+version: "1.3.1"
+latest_release_url: "https://github.com/kujolang/site-kit/releases/tag/v1.3.1"
 release_status: "Version identifies the published release. The Kennel command selects the latest stable registry package; see scope_note for release boundaries."
-last_updated: "2026-11-12"
+last_updated: "2026-12-23"
 ---
+
+[Current GitHub release v1.3.1](https://github.com/kujolang/site-kit/releases/tag/v1.3.1)
 
 ## What it does
 

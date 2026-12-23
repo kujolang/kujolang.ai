@@ -12,10 +12,10 @@ launch_story: "Give an agent the smallest useful, inspectable context for the jo
 scope_note: "Context selection and redaction remain reviewable decisions; a pack should not be treated as complete by default."
 keywords: "Scent, Kujo ecosystem, Tool, Context"
 seo_title: "Scent — Kujo Ecosystem"
-version: "1.1.0"
-latest_release_url: "https://github.com/kujolang/scent/releases/tag/v1.1.0"
+version: "1.1.1"
+latest_release_url: "https://github.com/kujolang/scent/releases/tag/v1.1.1"
 release_status: "Version identifies the published release. The Kennel command selects the latest stable registry package; see scope_note for release boundaries."
-last_updated: "2026-10-14"
+last_updated: "2026-12-23"
 ---
 
 ## What it does

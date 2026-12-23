@@ -12,11 +12,13 @@ launch_story: "Keep agent context focused while retaining the complete operation
 scope_note: "Muzzle controls output shape and workflow contracts; commands retain the authority of the environment running them."
 keywords: "Muzzle, Kujo ecosystem, Tool, Execution"
 seo_title: "Muzzle — Kujo Ecosystem"
-version: "1.1.3"
-latest_release_url: "https://github.com/kujolang/muzzle/releases/tag/v1.1.3"
+version: "1.2.0"
+latest_release_url: "https://github.com/kujolang/muzzle/releases/tag/v1.2.0"
 release_status: "Version identifies the published release. The Kennel command selects the latest stable registry package; see scope_note for release boundaries."
-last_updated: "2026-10-21"
+last_updated: "2026-12-23"
 ---
+
+[Current GitHub release v1.2.0](https://github.com/kujolang/muzzle/releases/tag/v1.2.0)
 
 ## What it does
 

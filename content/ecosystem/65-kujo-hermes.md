@@ -11,10 +11,10 @@ install_command: "hermes plugins install kujolang/kujo-hermes"
 github_url: "https://github.com/kujolang/kujo-hermes"
 launch_story: "Check agent-written changes against requirements, find regressions, and keep the evidence inside your Hermes workflow."
 scope_note: "Standalone native Hermes plugin. Requires Hermes 0.22.7+, Git and a separately installed official Kujo runtime. Approvals and receipts do not provide a global release gate or a sandbox."
-version: "0.1.0"
-latest_release_url: "https://github.com/kujolang/kujo-hermes/releases/tag/v0.1.0"
+version: "0.1.1"
+latest_release_url: "https://github.com/kujolang/kujo-hermes/releases/tag/v0.1.1"
 release_status: "Released on GitHub; native workflows verified on Hermes 0.22.7 and 0.23.0. Optional services and tools have separate prerequisites."
-last_updated: "2026-11-10"
+last_updated: "2026-12-23"
 seo_title: "Kujo Hermes — Engineering Tools and Execution Evidence for Hermes"
 seo_description: "Install Kujo Hermes for native Spec, Eval, PackWrite and ShipCheck workflows with workspace trust, human approvals and inspectable execution receipts."
 ---
@@ -56,7 +56,7 @@ Run `hermes kujo doctor` for dependency and configuration guidance. The setup co
 
 ## Sources and next steps
 
-- [Kujo Hermes 0.1.0 release](https://github.com/kujolang/kujo-hermes/releases/tag/v0.1.0)
+- [Kujo Hermes 0.1.1 release](https://github.com/kujolang/kujo-hermes/releases/tag/v0.1.1)
 - [Source, configuration and manual installation](https://github.com/kujolang/kujo-hermes)
 - [Tested Ability inventory and limitations](https://github.com/kujolang/kujo-hermes/blob/main/docs/abilities.md)
 - [Readiness evidence](https://github.com/kujolang/kujo-hermes/blob/main/docs/readiness.md)

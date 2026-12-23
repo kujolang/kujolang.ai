@@ -12,8 +12,9 @@ launch_story: "Track model requests, tool calls, and agent steps in one local da
 scope_note: "Telemetry is stored locally in SQLite; optional JSONL and OTLP exports can send it elsewhere. Costs are estimates of direct API usage, not invoices."
 keywords: "Watchdog, AI observability, token usage, API costs, local telemetry"
 seo_title: "Watchdog — AI Usage and Cost Dashboard"
-latest_release_url: "https://github.com/kujolang/watchdog/releases/latest"
-last_updated: "2026-10-27"
+version: "2.0.1"
+latest_release_url: "https://github.com/kujolang/watchdog/releases/tag/v2.0.1"
+last_updated: "2026-12-23"
 ---
 
 ## Know where your tokens go

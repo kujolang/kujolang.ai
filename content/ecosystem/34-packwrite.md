@@ -12,11 +12,13 @@ launch_story: "Turn one large project brief into a reviewable operating manual t
 scope_note: "PackWrite compiles planning artifacts locally; it does not implement the project, host models, deploy code, or replace review."
 keywords: "PackWrite, Kujo ecosystem, Tool, Execution Packs"
 seo_title: "PackWrite — Kujo Ecosystem"
-version: "1.1.1"
-last_updated: "2026-10-13"
-latest_release_url: "https://github.com/kujolang/packwrite/releases/tag/v1.1.1"
+version: "1.2.0"
+last_updated: "2026-12-23"
+latest_release_url: "https://github.com/kujolang/packwrite/releases/tag/v1.2.0"
 release_status: "Version identifies the published release. The Kennel command selects the latest stable registry package; see scope_note for release boundaries."
 ---
+
+[Current GitHub release v1.2.0](https://github.com/kujolang/packwrite/releases/tag/v1.2.0)
 
 ## What it does
 

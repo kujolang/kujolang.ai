@@ -12,11 +12,13 @@ launch_story: "Turn verified examples into reusable launch and proof assets."
 scope_note: "Howl renders source material; claims remain limited by the examples and evidence supplied to it."
 keywords: "Howl, Kujo ecosystem, Tool, Assets"
 seo_title: "Howl — Kujo Ecosystem"
-version: "1.2.0"
-latest_release_url: "https://github.com/kujolang/howl/releases/tag/v1.2.0"
+version: "1.2.1"
+latest_release_url: "https://github.com/kujolang/howl/releases/tag/v1.2.1"
 release_status: "Version identifies the published release. The Kennel command selects the latest stable registry package; see scope_note for release boundaries."
-last_updated: "2026-10-16"
+last_updated: "2026-12-23"
 ---
+
+[Current GitHub release v1.2.1](https://github.com/kujolang/howl/releases/tag/v1.2.1)
 
 ## What it does
 

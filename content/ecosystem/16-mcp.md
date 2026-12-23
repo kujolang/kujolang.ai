@@ -12,11 +12,13 @@ launch_story: "A guarded gateway for exposing useful capabilities to agents thro
 scope_note: "MCP 1.3.3 targets Kujo 1.7.0 and retains the first-class generator, standard MCP JSON-RPC methods, hardened generated servers, and the portable Ability host package. Controlled handoffs remain alpha; Dispatch owns replay. Review server authority, authentication and deployment boundaries. Historical host certificates retain their exact tested scope."
 keywords: "MCP, Kujo ecosystem, Primitive, Gateway"
 seo_title: "MCP — Kujo Ecosystem"
-last_updated: "2026-10-22"
-version: "1.3.3"
-latest_release_url: "https://github.com/kujolang/mcp/releases/tag/v1.3.3"
+last_updated: "2026-12-23"
+version: "1.3.4"
+latest_release_url: "https://github.com/kujolang/mcp/releases/tag/v1.3.4"
 release_status: "Version identifies the published release. The Kennel command selects the latest stable registry package; see scope_note for release boundaries."
 ---
+
+[Current GitHub release v1.3.4](https://github.com/kujolang/mcp/releases/tag/v1.3.4)
 
 ## What it does
 

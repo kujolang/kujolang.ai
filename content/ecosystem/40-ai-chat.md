@@ -12,11 +12,13 @@ launch_story: "Run and supervise multiple coding and content agents with reviewa
 scope_note: "AI Chat 1.3.1 adds live per-pane diffs, checkpoints, plans and steering, managed Git worktrees, attachments, execution artifacts, scoped MCP connections, an attention inbox, a command palette, and persistent chat tabs. Use Node 22.23.4+, 24.22.1+, or 26.12.1+, npm ci, and matching database/encryption backups. The historical eight-hour soak remains incomplete; browser execution requires supported OS containment."
 keywords: "AI Chat, Kujo ecosystem, Showcase, AI"
 seo_title: "AI Chat — Kujo Ecosystem"
-version: "1.3.1"
-latest_release_url: "https://github.com/kujolang/ai-chat/releases/tag/v1.3.1"
+version: "1.3.2"
+latest_release_url: "https://github.com/kujolang/ai-chat/releases/tag/v1.3.2"
 release_status: "Version identifies the latest published GitHub Release. Unpinned clone commands select default-branch source; see scope_note for release boundaries."
-last_updated: "2026-10-21"
+last_updated: "2026-12-23"
 ---
+
+[Current GitHub release v1.3.2](https://github.com/kujolang/ai-chat/releases/tag/v1.3.2)
 
 ## What it does
 

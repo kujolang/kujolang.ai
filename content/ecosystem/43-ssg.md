@@ -12,11 +12,13 @@ launch_story: "An agent-inspectable publishing pipeline where content and genera
 scope_note: "SSG 1.2.1 hardens publication boundaries and requires esbuild 0.28.2 for minified builds. Experimental public read-only WebMCP remains enabled by default with ten local Ability workflows. The independently versioned Ability pack is 1.0.0; builds require approval and keyed idempotency. No hosted deployment service or deploy Ability is included."
 keywords: "SSG, Kujo ecosystem, Showcase, Publishing"
 seo_title: "SSG — Kujo Ecosystem"
-version: "1.2.1"
-latest_release_url: "https://github.com/kujolang/ssg/releases/tag/v1.2.1"
+version: "1.2.2"
+latest_release_url: "https://github.com/kujolang/ssg/releases/tag/v1.2.2"
 release_status: "Version identifies the published release. The Kennel command selects the latest stable registry package; see scope_note for release boundaries."
-last_updated: "2026-10-21"
+last_updated: "2026-12-23"
 ---
+
+[Current GitHub release v1.2.2](https://github.com/kujolang/ssg/releases/tag/v1.2.2)
 
 ## What it does
 

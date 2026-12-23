@@ -12,11 +12,13 @@ launch_story: "Produce browser-backed proof that a UI behaves as intended."
 scope_note: "Lens is beta and stabilizing; automated evidence complements rather than replaces representative human review."
 keywords: "Lens, Kujo ecosystem, Tool, Browser QA"
 seo_title: "Lens — Browser Checks and Visual Evidence | Kujo"
-version: "1.1.1"
-latest_release_url: "https://github.com/kujolang/lens/releases/tag/v1.1.1"
+version: "1.2.0"
+latest_release_url: "https://github.com/kujolang/lens/releases/tag/v1.2.0"
 release_status: "Version identifies the published release. The Kennel command selects the latest stable registry package; see scope_note for release boundaries."
-last_updated: "2026-10-22"
+last_updated: "2026-12-23"
 ---
+
+[Current GitHub release v1.2.0](https://github.com/kujolang/lens/releases/tag/v1.2.0)
 
 ## What it does
 

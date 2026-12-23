@@ -6,17 +6,19 @@ featured_image: "/assets/images/ecosystem/scout-codebase-map.webp"
 section: "Primitives"
 tags: [Primitive, Intelligence]
 order: 50
-install_command: "kennel add scout@1.1.0"
+install_command: "kennel add github:kujolang/scout@v1.1.1 --alias scout"
 github_url: "https://github.com/kujolang/scout"
 launch_story: "Shorten codebase orientation without turning discovery into an opaque hosted index."
 scope_note: "Scout accelerates onboarding; project-specific architecture and security judgment still matter."
 keywords: "Scout, Kujo ecosystem, Tool, Intelligence"
 seo_title: "Scout — Kujo Ecosystem"
-version: "1.1.0"
-latest_release_url: "https://github.com/kujolang/scout/releases/tag/v1.1.0"
-release_status: "Version identifies the published release. The Kennel command pins that registry release; see scope_note for release boundaries."
-last_updated: "2026-10-14"
+version: "1.1.1"
+latest_release_url: "https://github.com/kujolang/scout/releases/tag/v1.1.1"
+release_status: "The install command pins the published GitHub release."
+last_updated: "2026-12-23"
 ---
+
+[Current GitHub release v1.1.1](https://github.com/kujolang/scout/releases/tag/v1.1.1)
 
 ## What it does
 

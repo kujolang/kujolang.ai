@@ -12,10 +12,10 @@ launch_story: "Preflight an exact approved package, perform a bounded publicatio
 scope_note: "PressWire performs only explicitly authorized publication effects; optional external destinations require configured adapters and valid approval scope."
 keywords: "PressWire, Kujo ecosystem, approval-gated publishing, publication receipts, corrections, idempotent delivery"
 seo_title: "PressWire — Kujo Ecosystem"
-version: "0.2.0"
-latest_release_url: "https://github.com/kujolang/presswire/releases/tag/v0.2.0"
+version: "0.3.0"
+latest_release_url: "https://github.com/kujolang/presswire/releases/tag/v0.3.0"
 release_status: "Version identifies the published release. The Kennel command selects the latest stable registry package; see scope_note for release boundaries."
-last_updated: "2026-09-09"
+last_updated: "2026-12-23"
 ---
 
 ## What it does

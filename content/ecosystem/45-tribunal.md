@@ -6,17 +6,19 @@ featured_image: "/assets/images/ecosystem/tribunal-adversarial-hearing.webp"
 section: "Showcase"
 tags: [Showcase, Decisions]
 order: 450
-install_command: "git clone --branch v1.0.2 --depth 1 https://github.com/kujolang/tribunal.git"
+install_command: "git clone --branch v1.0.3 --depth 1 https://github.com/kujolang/tribunal.git"
 github_url: "https://github.com/kujolang/tribunal"
 launch_story: "Replace a disposable model answer with independent testimony, cross-examination, a fatal-flaw pass, an explicit ruling, and a sealed decision packet."
 scope_note: "Tribunal 1.0.2 is stable for local or operator-controlled decision evidence; shared, regulated, or hosted deployments require environment-specific identity, custody, storage, network, and independent security certification."
 keywords: "Tribunal, Kujo ecosystem, decision review, adversarial hearing, sealed evidence"
 seo_title: "Tribunal — Kujo Ecosystem"
-version: "1.0.2"
-latest_release_url: "https://github.com/kujolang/tribunal/releases/tag/v1.0.2"
+version: "1.0.3"
+latest_release_url: "https://github.com/kujolang/tribunal/releases/tag/v1.0.3"
 release_status: "Version and clone command identify the published GitHub release. Kennel registry package versions are independent; see scope_note for release boundaries."
-last_updated: "2026-10-07"
+last_updated: "2026-12-23"
 ---
+
+[Current GitHub release v1.0.3](https://github.com/kujolang/tribunal/releases/tag/v1.0.3)
 
 ## What it does
 
