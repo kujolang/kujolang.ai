@@ -263,7 +263,7 @@ for publishing_tool in assetworks bluepencil dossier galleypack presswire reader
 	reject_text "$tool_page" '--branch v0.1.0'
 	reject_text "$tool_page" '--branch=v0.1.0'
 done
-require_text "${output_dir}/ecosystem/readersignal/index.html" 'https://github.com/kujolang/readersignal/releases/tag/v0.3.0'
+require_text "${output_dir}/ecosystem/readersignal/index.html" 'https://github.com/kujolang/readersignal/releases/tag/v0.3.1'
 require_text "${output_dir}/ecosystem/readersignal/index.html" 'kennel add github:kujolang/readersignal@v0.3.1 --alias readersignal'
 require_text "${output_dir}/ecosystem/readersignal/index.html" 'd501c2c46c51718ee10c4434f6cf9750bbd81453'
 require_social_meta "${output_dir}/ethos/index.html" 'ethos'
@@ -530,11 +530,11 @@ require_text "${output_dir}/ecosystem/kujo/index.html" "Windows x64"
 require_text "${output_dir}/ecosystem/kujo/index.html" "<!--email_off-->"
 
 # Keep SSG release setup and catalog discovery aligned.
-require_text "${output_dir}/ecosystem/ssg/index.html" "https://github.com/kujolang/ssg/releases/tag/v1.2.1"
+require_text "${output_dir}/ecosystem/ssg/index.html" "https://github.com/kujolang/ssg/releases/tag/v1.2.2"
 require_text "${output_dir}/ecosystem/ssg/index.html" "npm ci --ignore-scripts"
 require_text "${output_dir}/ecosystem/ssg/index.html" "esbuild 0.28.2"
 
-require_text "${output_dir}/ecosystem/intake/index.html" "https://github.com/kujolang/intake/releases/tag/v0.3.0"
+require_text "${output_dir}/ecosystem/intake/index.html" "https://github.com/kujolang/intake/releases/tag/v0.4.0"
 require_text "${output_dir}/ecosystem/intake/index.html" "Node.js 22.23.4"
 
 # Source uses Git/npm; its public release and images must remain discoverable.
