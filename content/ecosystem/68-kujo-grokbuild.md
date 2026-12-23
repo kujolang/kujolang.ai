@@ -11,15 +11,17 @@ install_command: "./bin/kujo-grokbuild plan"
 github_url: "https://github.com/kujolang/kujo-grokbuild"
 launch_story: "Summarize a diff with PatchBrief, measure its scope with ChangeBucket, and inspect the checks behind the review."
 scope_note: "Use macOS or Linux, Node.js 22 or later, Git, curl, tar, and a trusted local checkout. Grok Build manages model access."
-version: "0.1.0"
-latest_release_url: "https://github.com/kujolang/kujo-grokbuild/releases/tag/v0.1.0"
-release_status: "Released on GitHub. Local MCP tests covered 80 standalone Abilities. A signed-in Desktop recording shows one project review and receipt lookup."
-last_updated: "2026-12-08"
+version: "0.1.1"
+latest_release_url: "https://github.com/kujolang/kujo-grokbuild/releases/tag/v0.1.1"
+release_status: "Developer source release v0.1.1 requires repository access. The archive instructions and host evidence below apply to v0.1.0 only."
+last_updated: "2026-12-23"
 seo_title: "Kujo for Grok Build — Local Git Review and Receipts"
 seo_description: "Install Kujo for Grok Build 0.1.0 to review local Git changes with PatchBrief and ChangeBucket and check the receipt."
 ---
 
-## Install in a trusted checkout
+Developer source release v0.1.1 requires repository access. The archive instructions and host evidence below apply to v0.1.0 only.
+
+## Install the earlier v0.1.0 archive in a trusted checkout
 
 Download the [archive](https://github.com/kujolang/kujo-grokbuild/releases/download/v0.1.0/kujo-grokbuild-0.1.0.tar.gz), [provenance.json](https://github.com/kujolang/kujo-grokbuild/releases/download/v0.1.0/provenance.json), and [SHA256SUMS](https://github.com/kujolang/kujo-grokbuild/releases/download/v0.1.0/SHA256SUMS) into a new folder. Run the commands from that folder. On Linux, use `sha256sum -c SHA256SUMS` if `shasum` is unavailable.
 

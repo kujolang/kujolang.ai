@@ -9,18 +9,20 @@ order: 460
 install_command: "kennel add relay"
 github_url: "https://github.com/kujolang/relay"
 launch_story: "Compose a bounded mission, run it in a repository or detached worktree, control its lifecycle, and retain evidence that can be inspected and verified."
-scope_note: "Relay 1.0 is stable for local or operator-controlled use; it is not hosted orchestration, a multi-tenant service, hostile-code isolation, or enterprise certification."
+scope_note: "Relay is stable for local or operator-controlled use; it is not hosted orchestration, a multi-tenant service, hostile-code isolation, or enterprise certification."
 keywords: "Relay, Kujo ecosystem, agent missions, local orchestration, verifiable evidence"
 seo_title: "Relay — Kujo Ecosystem"
-version: "1.1.0"
-latest_release_url: "https://github.com/kujolang/relay/releases/tag/v1.1.0"
-release_status: "Version identifies the published release. The Kennel command selects the latest stable registry package; see scope_note for release boundaries."
-last_updated: "2026-09-09"
+version: "1.1.1"
+latest_release_url: "https://github.com/kujolang/relay/releases/tag/v1.1.1"
+release_status: "GitHub v1.1.1 is a developer source release. Live model and Watchdog checks remain pending. The Kennel command selects the registry package separately."
+last_updated: "2026-12-23"
 ---
+
+GitHub v1.1.1 is a developer source release. Live model and Watchdog checks remain pending. The Kennel command selects the registry package separately.
 
 ## What it does
 
-Relay 1.0 composes and executes bounded agent missions through a Kujo-native CLI. It supports deterministic fixture chat and model probes, environment and agent validation, and mission runs in an existing repository or an isolated Git worktree. Operators can create, run, inspect, pause, resume, repair, cancel, clean up, and report on a mission without granting unrestricted shell access.
+Relay composes and executes bounded agent missions through a Kujo-native CLI. It supports deterministic fixture chat and model probes, environment and agent validation, and mission runs in an existing repository or an isolated Git worktree. Operators can create, run, inspect, pause, resume, repair, cancel, clean up, and report on a mission without granting unrestricted shell access.
 
 ## Policy-bound execution
 

@@ -11,14 +11,16 @@ install_command: "npm install --global @kujolang/kujo-opencode@0.2.1"
 github_url: "https://github.com/kujolang/kujo-opencode"
 launch_story: "Understand a repository, build and test Kujo programs, review changes, and prepare release evidence without leaving OpenCode."
 scope_note: "Version 0.2.1 supports OpenCode 2 from 2.0.31. Setup installs pinned Kujo sources and a runtime; optional browsers and services require explicit setup. OpenCode owns the model connection and human approval decisions. Live specialist tests used an explicitly configured local Hermes connection with free Beam on macOS; other providers need their own working account connection."
-version: "0.2.1"
-latest_release_url: "https://github.com/kujolang/kujo-opencode/releases/tag/v0.2.1"
-release_status: "Published on npm and GitHub. Registry installation, upgrades, signatures, provenance, and release asset digests are verified."
-last_updated: "2026-10-21"
+version: "0.2.2"
+latest_release_url: "https://github.com/kujolang/kujo-opencode/releases/tag/v0.2.2"
+release_status: "GitHub v0.2.2 is a developer source release. Live specialist acceptance remains pending. The npm installation and walkthrough below use v0.2.1."
+last_updated: "2026-12-23"
 keywords: "Kujo OpenCode, OpenCode 2 plugin, Kujo tools, local agents, approvals, receipts"
 seo_title: "Kujo OpenCode — Kujo Tools Inside OpenCode"
 seo_description: "Install Kujo OpenCode 0.2.1 for six specialists, 62 scoped capabilities, native approvals, source tools, browser checks, and workflow receipts."
 ---
+
+GitHub v0.2.2 is a developer source release. Live specialist acceptance remains pending. The npm installation and walkthrough below use v0.2.1.
 
 ## Start with one project
 
