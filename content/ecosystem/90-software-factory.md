@@ -7,15 +7,15 @@ social_image: "/assets/images/social/software-factory.jpg"
 section: "Factories"
 template: factory
 order: 900
-install_command: "git clone --branch 0.2.0 https://github.com/kujolang/software-factory.git && cd software-factory && npm ci && npm run setup"
+install_command: "git clone --branch 0.2.1 https://github.com/kujolang/software-factory.git && cd software-factory && npm ci && npm run setup"
 github_url: "https://github.com/kujolang/software-factory"
 launch_story: "Give a team of agents a brief, review what they built, and see exactly which checks passed before sharing a candidate."
 scope_note: "Run locally with a configured provider and rootless Workcell for live checks. Release evidence supports a human delivery decision."
 last_updated: "2026-11-20"
 seo_title: "Software Factory — Kujo Factories"
-release_status: "Published 0.2.0"
-version: "0.2.0"
-latest_release_url: "https://github.com/kujolang/software-factory/releases/tag/0.2.0"
+release_status: "Published 0.2.1"
+version: "0.2.1"
+latest_release_url: "https://github.com/kujolang/software-factory/releases/tag/0.2.1"
 tags: ["agents", "software", "testing", "workcell", "verification", "releases"]
 ---
 
@@ -41,18 +41,18 @@ FACTORY_MEDIA
 Use Git and Node 26.12.1 or later 26.x. Live checks need a local rootless Docker engine with seccomp. Model-backed work uses a separately configured provider.
 
 ```sh
-git clone --branch 0.2.0 https://github.com/kujolang/software-factory.git
+git clone --branch 0.2.1 https://github.com/kujolang/software-factory.git
 cd software-factory
 npm ci
 npm run setup
 npm run doctor -- --offline
 ```
 
-Follow the [setup guide](https://github.com/kujolang/software-factory/blob/0.2.0/docs/AGENT-SETUP.md) to configure the engine and provider. Start with the bundled converter or notes contract. Open the loopback Factory Floor with `npm start`, or connect a compatible local MCP host using `node bin/software-factory.mjs mcp`.
+Follow the [setup guide](https://github.com/kujolang/software-factory/blob/0.2.1/docs/AGENT-SETUP.md) to configure the engine and provider. Start with the bundled converter or notes contract. Open the loopback Factory Floor with `npm start`, or connect a compatible local MCP host using `node bin/software-factory.mjs mcp`.
 
 ## Release verification and delivery limits
 
-Independent approval binds the local candidate to the tested source. Pull request publication, merge, deployment, and production migrations require separate authorization. The 0.2.0 profiles cover documented project shapes, and provider support depends on the qualified path. See the [release notes](https://github.com/kujolang/software-factory/releases/tag/0.2.0), [evidence guide](https://github.com/kujolang/software-factory/blob/0.2.0/docs/EVIDENCE.md), the [hardening audit](https://github.com/kujolang/software-factory/blob/08f261ea9d6f48182dd929b4e27fa902534a0aaa/docs/audits/repository-hardening.md), and [known limitations](https://github.com/kujolang/software-factory/blob/0.2.0/docs/KNOWN-LIMITATIONS.md).
+Independent approval binds the local candidate to the tested source. Pull request publication, merge, deployment, and production migrations require separate authorization. The 0.2.1 profiles cover documented project shapes, and provider support depends on the qualified path. See the [release notes](https://github.com/kujolang/software-factory/releases/tag/0.2.1), [evidence guide](https://github.com/kujolang/software-factory/blob/0.2.1/docs/EVIDENCE.md), the [hardening audit](https://github.com/kujolang/software-factory/blob/08f261ea9d6f48182dd929b4e27fa902534a0aaa/docs/audits/repository-hardening.md), and [known limitations](https://github.com/kujolang/software-factory/blob/0.2.1/docs/KNOWN-LIMITATIONS.md).
 
 ## Related tools and factories
 

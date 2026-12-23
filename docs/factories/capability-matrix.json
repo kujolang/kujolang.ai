@@ -20,10 +20,10 @@
       "default_branch": "main",
       "default_commit": "aaf5c672b7fdce514d692ae3eab6dab9d7392f7f",
       "source_commit": "aaf5c672b7fdce514d692ae3eab6dab9d7392f7f",
-      "release_tag": "0.2.0",
-      "release_url": "https://github.com/kujolang/software-factory/releases/tag/0.2.0",
+      "release_tag": "0.2.1",
+      "release_url": "https://github.com/kujolang/software-factory/releases/tag/0.2.1",
       "release_status": "Published GitHub release",
-      "package_version": "0.2.0",
+      "package_version": "0.2.1",
       "fields": {
         "audience": {
           "summary": "Developers preparing independently checked local software candidates and portable review evidence.",
@@ -593,7 +593,9 @@
         "video_path": "docs/media/software-factory-demo.mp4",
         "image_path": "docs/media/software-factory-demo.png",
         "label": "Historical recorded demonstration; predates software packs"
-      }
+      },
+      "release_commit": "d12f1a4728699f461d279e9b19a437ebfac8a96c",
+      "release_checked": "2026-12-23"
     },
     {
       "id": "videoops-factory",
