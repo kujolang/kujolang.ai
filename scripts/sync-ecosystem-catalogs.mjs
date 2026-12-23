@@ -8,7 +8,7 @@ const reposRoot = process.env.KUJO_REPOS
   : path.resolve(siteRoot, '..');
 const skillsOnly = process.argv.includes('--skills-only');
 const skillsRef = process.env.KUJO_SKILLS_REF || 'v0.7.1';
-const workflowsRef = process.env.KUJO_WORKFLOWS_REF || 'v0.6.2';
+const workflowsRef = process.env.KUJO_WORKFLOWS_REF || 'v0.6.3';
 const workflowsLinkRef = workflowsRef.replace(/^origin\//, '');
 const skillsLinkRef = skillsRef.replace(/^origin\//, '');
 const skillsRepo = path.join(reposRoot, 'kujo-skills');

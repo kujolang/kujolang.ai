@@ -1243,7 +1243,7 @@
       "kind": "workflow",
       "name": "Owned Agent Project",
       "slug": "owned-agent-project",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/owned-agent-project",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/owned-agent-project",
       "object_description": "repository-owned agent project workbench with scaffold frame locked dependency boxes diagnostic instruments and evidence trays",
       "hero_path": "assets/images/ecosystem/workflow-owned-agent-project.webp",
       "social_path": "assets/images/social/owned-agent-project.jpg"
@@ -1252,7 +1252,7 @@
       "kind": "workflow",
       "name": "Agency Runner",
       "slug": "agency-runner",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/agency-runner",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/agency-runner",
       "object_description": "agency mission desk with resumable client task packets and proof trays",
       "hero_path": "assets/images/ecosystem/workflow-agency-runner.webp",
       "social_path": "assets/images/social/agency-runner.jpg"
@@ -1261,7 +1261,7 @@
       "kind": "workflow",
       "name": "Agency Verified Fix Loop",
       "slug": "agency-verified-fix-loop",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/agency-verified-fix-loop",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/agency-verified-fix-loop",
       "object_description": "verified repair loop bench with browser proof and handoff folders",
       "hero_path": "assets/images/ecosystem/workflow-agency-verified-fix-loop.webp",
       "social_path": "assets/images/social/agency-verified-fix-loop.jpg"
@@ -1270,7 +1270,7 @@
       "kind": "workflow",
       "name": "AI SDK Muzzle Benchmark",
       "slug": "ai-sdk-muzzle-benchmark",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/ai-sdk-muzzle-benchmark",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/ai-sdk-muzzle-benchmark",
       "object_description": "dual-lane AI benchmark rig comparing raw and filtered output meters",
       "hero_path": "assets/images/ecosystem/workflow-ai-sdk-muzzle-benchmark.webp",
       "social_path": "assets/images/social/ai-sdk-muzzle-benchmark.jpg"
@@ -1279,7 +1279,7 @@
       "kind": "workflow",
       "name": "AI SDK Watchdog Showcase",
       "slug": "ai-sdk-watchdog-showcase",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/ai-sdk-watchdog-showcase",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/ai-sdk-watchdog-showcase",
       "object_description": "AI traffic proxy station with telemetry gauges and export reels",
       "hero_path": "assets/images/ecosystem/workflow-ai-sdk-watchdog-showcase.webp",
       "social_path": "assets/images/social/ai-sdk-watchdog-showcase.jpg"
@@ -1288,7 +1288,7 @@
       "kind": "workflow",
       "name": "Casefile Incident Evidence Packet",
       "slug": "casefile-incident-evidence-packet",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/casefile-incident-evidence-packet",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/casefile-incident-evidence-packet",
       "object_description": "incident capture desk with sealed redacted evidence packet",
       "hero_path": "assets/images/ecosystem/workflow-casefile-incident-evidence-packet.webp",
       "social_path": "assets/images/social/casefile-incident-evidence-packet.jpg"
@@ -1297,7 +1297,7 @@
       "kind": "workflow",
       "name": "Codebase Cleanup",
       "slug": "codebase-cleanup",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/codebase-cleanup",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/codebase-cleanup",
       "hero_path": "assets/images/ecosystem/workflow-codebase-cleanup.webp",
       "social_path": "assets/images/social/codebase-cleanup.jpg"
     },
@@ -1305,7 +1305,7 @@
       "kind": "workflow",
       "name": "Docsgen Repo Contract Runner",
       "slug": "docsgen-repo-contract-runner",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/docsgen-repo-contract-runner",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/docsgen-repo-contract-runner",
       "object_description": "repository documentation press producing contract pages and review packets",
       "hero_path": "assets/images/ecosystem/workflow-docsgen-repo-contract-runner.webp",
       "social_path": "assets/images/social/docsgen-repo-contract-runner.jpg"
@@ -1314,7 +1314,7 @@
       "kind": "workflow",
       "name": "Enterprise Dispatch Approval Router",
       "slug": "enterprise-dispatch-approval-router",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/enterprise-dispatch-approval-router",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/enterprise-dispatch-approval-router",
       "object_description": "enterprise dispatch switchboard with a guarded human approval gate",
       "hero_path": "assets/images/ecosystem/workflow-enterprise-dispatch-approval-router.webp",
       "social_path": "assets/images/social/enterprise-dispatch-approval-router.jpg"
@@ -1323,7 +1323,7 @@
       "kind": "workflow",
       "name": "Feature Card Workflow",
       "slug": "feature-card-workflow",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/feature-card-workflow",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/feature-card-workflow",
       "object_description": "feature task card moving through implementation proof and reviewer handoff stations",
       "hero_path": "assets/images/ecosystem/workflow-feature-card-workflow.webp",
       "social_path": "assets/images/social/feature-card-workflow.jpg"
@@ -1332,7 +1332,7 @@
       "kind": "workflow",
       "name": "Howl Content Factory",
       "slug": "howl-content-factory",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/howl-content-factory",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/howl-content-factory",
       "object_description": "content print factory rendering cards galleries and caption sheets",
       "hero_path": "assets/images/ecosystem/workflow-howl-content-factory.webp",
       "social_path": "assets/images/social/howl-content-factory.jpg"
@@ -1341,7 +1341,7 @@
       "kind": "workflow",
       "name": "Loop Engineering",
       "slug": "loop-engineering",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/loop-engineering",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/loop-engineering",
       "object_description": "bounded engineering loop console with context evaluation and stop gates",
       "hero_path": "assets/images/ecosystem/workflow-loop-engineering.webp",
       "social_path": "assets/images/social/loop-engineering.jpg"
@@ -1350,7 +1350,7 @@
       "kind": "workflow",
       "name": "MCP Agent Gateway Review",
       "slug": "mcp-agent-gateway-review",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/mcp-agent-gateway-review",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/mcp-agent-gateway-review",
       "object_description": "constrained agent gateway checkpoint with tool manifests and safety inspection",
       "hero_path": "assets/images/ecosystem/workflow-mcp-agent-gateway-review.webp",
       "social_path": "assets/images/social/mcp-agent-gateway-review.jpg"
@@ -1359,7 +1359,7 @@
       "kind": "workflow",
       "name": "Publishing House Adaptation",
       "slug": "publishing-house-adaptation",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/publishing-house-adaptation",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/publishing-house-adaptation",
       "object_description": "versioned adaptation drafting bench with source-lineage spool and format trays",
       "hero_path": "assets/images/ecosystem/workflow-publishing-house-adaptation.webp",
       "social_path": "assets/images/social/publishing-house-adaptation.jpg"
@@ -1368,7 +1368,7 @@
       "kind": "workflow",
       "name": "Publishing House Approval Publication",
       "slug": "publishing-house-approval-publication",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/publishing-house-approval-publication",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/publishing-house-approval-publication",
       "hero_path": "assets/images/ecosystem/workflow-publishing-house-approval-publication.webp",
       "social_path": "assets/images/social/publishing-house-approval-publication.jpg"
     },
@@ -1376,7 +1376,7 @@
       "kind": "workflow",
       "name": "Publishing House Asset Production",
       "slug": "publishing-house-asset-production",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/publishing-house-asset-production",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/publishing-house-asset-production",
       "hero_path": "assets/images/ecosystem/workflow-publishing-house-asset-production.webp",
       "social_path": "assets/images/social/publishing-house-asset-production.jpg"
     },
@@ -1384,7 +1384,7 @@
       "kind": "workflow",
       "name": "Publishing House Commissioning",
       "slug": "publishing-house-commissioning",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/publishing-house-commissioning",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/publishing-house-commissioning",
       "hero_path": "assets/images/ecosystem/workflow-publishing-house-commissioning.webp",
       "social_path": "assets/images/social/publishing-house-commissioning.jpg"
     },
@@ -1392,7 +1392,7 @@
       "kind": "workflow",
       "name": "Publishing House Daily Desk",
       "slug": "publishing-house-daily-desk",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/publishing-house-daily-desk",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/publishing-house-daily-desk",
       "hero_path": "assets/images/ecosystem/workflow-publishing-house-daily-desk.webp",
       "social_path": "assets/images/social/publishing-house-daily-desk.jpg"
     },
@@ -1400,7 +1400,7 @@
       "kind": "workflow",
       "name": "Publishing House Editorial Review",
       "slug": "publishing-house-editorial-review",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/publishing-house-editorial-review",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/publishing-house-editorial-review",
       "hero_path": "assets/images/ecosystem/workflow-publishing-house-editorial-review.webp",
       "social_path": "assets/images/social/publishing-house-editorial-review.jpg"
     },
@@ -1408,7 +1408,7 @@
       "kind": "workflow",
       "name": "Publishing House Evidence Dossier",
       "slug": "publishing-house-evidence-dossier",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/publishing-house-evidence-dossier",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/publishing-house-evidence-dossier",
       "hero_path": "assets/images/ecosystem/workflow-publishing-house-evidence-dossier.webp",
       "social_path": "assets/images/social/publishing-house-evidence-dossier.jpg"
     },
@@ -1416,7 +1416,7 @@
       "kind": "workflow",
       "name": "Publishing House Format Production",
       "slug": "publishing-house-format-production",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/publishing-house-format-production",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/publishing-house-format-production",
       "object_description": "multi-format production press feeding newsletter social case-study and media trays",
       "hero_path": "assets/images/ecosystem/workflow-publishing-house-format-production.webp",
       "social_path": "assets/images/social/publishing-house-format-production.jpg"
@@ -1425,7 +1425,7 @@
       "kind": "workflow",
       "name": "Publishing House Governance",
       "slug": "publishing-house-governance",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/publishing-house-governance",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/publishing-house-governance",
       "object_description": "portfolio decision table with mandate folder priority tokens and accountable handoff trays",
       "hero_path": "assets/images/ecosystem/workflow-publishing-house-governance.webp",
       "social_path": "assets/images/social/publishing-house-governance.jpg"
@@ -1434,7 +1434,7 @@
       "kind": "workflow",
       "name": "Publishing House Post Publication",
       "slug": "publishing-house-post-publication",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/publishing-house-post-publication",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/publishing-house-post-publication",
       "hero_path": "assets/images/ecosystem/workflow-publishing-house-post-publication.webp",
       "social_path": "assets/images/social/publishing-house-post-publication.jpg"
     },
@@ -1442,7 +1442,7 @@
       "kind": "workflow",
       "name": "Publishing House Primary Piece",
       "slug": "publishing-house-primary-piece",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/publishing-house-primary-piece",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/publishing-house-primary-piece",
       "hero_path": "assets/images/ecosystem/workflow-publishing-house-primary-piece.webp",
       "social_path": "assets/images/social/publishing-house-primary-piece.jpg"
     },
@@ -1450,7 +1450,7 @@
       "kind": "workflow",
       "name": "RAG Enterprise Knowledge Gate",
       "slug": "rag-enterprise-knowledge-gate",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/rag-enterprise-knowledge-gate",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/rag-enterprise-knowledge-gate",
       "object_description": "enterprise knowledge archive with namespace gate and citation drawers",
       "hero_path": "assets/images/ecosystem/workflow-rag-enterprise-knowledge-gate.webp",
       "social_path": "assets/images/social/rag-enterprise-knowledge-gate.jpg"
@@ -1459,7 +1459,7 @@
       "kind": "workflow",
       "name": "Relay Lifecycle Handoff",
       "slug": "relay-lifecycle-handoff",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/relay-lifecycle-handoff",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/relay-lifecycle-handoff",
       "object_description": "mission relay station with pause resume export and delivery receipts",
       "hero_path": "assets/images/ecosystem/workflow-relay-lifecycle-handoff.webp",
       "social_path": "assets/images/social/relay-lifecycle-handoff.jpg"
@@ -1468,7 +1468,7 @@
       "kind": "workflow",
       "name": "Tribunal Decision Gate",
       "slug": "tribunal-decision-gate",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/tribunal-decision-gate",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/tribunal-decision-gate",
       "object_description": "adversarial decision chamber with review evidence and verified receipt seal",
       "hero_path": "assets/images/ecosystem/workflow-tribunal-decision-gate.webp",
       "social_path": "assets/images/social/tribunal-decision-gate.jpg"
@@ -1477,7 +1477,7 @@
       "kind": "workflow",
       "name": "WebOps AI Visibility Benchmark",
       "slug": "webops-ai-visibility-benchmark",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/webops-ai-visibility-benchmark",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/webops-ai-visibility-benchmark",
       "object_description": "AI search observatory running fixed queries across citation surfaces",
       "hero_path": "assets/images/ecosystem/workflow-webops-ai-visibility-benchmark.webp",
       "social_path": "assets/images/social/webops-ai-visibility-benchmark.jpg"
@@ -1486,7 +1486,7 @@
       "kind": "workflow",
       "name": "WebOps Content Refresh",
       "slug": "webops-content-refresh",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/webops-content-refresh",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/webops-content-refresh",
       "object_description": "content restoration desk with decay evidence approval gate and updated pages",
       "hero_path": "assets/images/ecosystem/workflow-webops-content-refresh.webp",
       "social_path": "assets/images/social/webops-content-refresh.jpg"
@@ -1495,7 +1495,7 @@
       "kind": "workflow",
       "name": "WebOps Finding To Fix",
       "slug": "webops-finding-to-fix",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/webops-finding-to-fix",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/webops-finding-to-fix",
       "object_description": "website finding moving through proposal approval repair and verification gates",
       "hero_path": "assets/images/ecosystem/workflow-webops-finding-to-fix.webp",
       "social_path": "assets/images/social/webops-finding-to-fix.jpg"
@@ -1504,7 +1504,7 @@
       "kind": "workflow",
       "name": "WebOps Monthly SEO Review",
       "slug": "webops-monthly-seo-review",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/webops-monthly-seo-review",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/webops-monthly-seo-review",
       "object_description": "monthly search review table consolidating specialist evidence packets",
       "hero_path": "assets/images/ecosystem/workflow-webops-monthly-seo-review.webp",
       "social_path": "assets/images/social/webops-monthly-seo-review.jpg"
@@ -1513,7 +1513,7 @@
       "kind": "workflow",
       "name": "WebOps Post Publish",
       "slug": "webops-post-publish",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/webops-post-publish",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/webops-post-publish",
       "object_description": "post-publication control desk checking pages links submissions and receipts",
       "hero_path": "assets/images/ecosystem/workflow-webops-post-publish.webp",
       "social_path": "assets/images/social/webops-post-publish.jpg"
@@ -1522,7 +1522,7 @@
       "kind": "workflow",
       "name": "WebOps Quarterly Content Portfolio",
       "slug": "webops-quarterly-content-portfolio",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/webops-quarterly-content-portfolio",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/webops-quarterly-content-portfolio",
       "object_description": "quarterly content portfolio board with evidence folders and disposition bins",
       "hero_path": "assets/images/ecosystem/workflow-webops-quarterly-content-portfolio.webp",
       "social_path": "assets/images/social/webops-quarterly-content-portfolio.jpg"
@@ -1531,7 +1531,7 @@
       "kind": "workflow",
       "name": "WebOps Site Bootstrap",
       "slug": "webops-site-bootstrap",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/webops-site-bootstrap",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/webops-site-bootstrap",
       "object_description": "website baseline survey station with crawler browser and graph instruments",
       "hero_path": "assets/images/ecosystem/workflow-webops-site-bootstrap.webp",
       "social_path": "assets/images/social/webops-site-bootstrap.jpg"
@@ -1540,7 +1540,7 @@
       "kind": "workflow",
       "name": "WebOps Weekly Content Intelligence",
       "slug": "webops-weekly-content-intelligence",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/webops-weekly-content-intelligence",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/webops-weekly-content-intelligence",
       "object_description": "weekly content intelligence desk connecting trends gaps accuracy and links",
       "hero_path": "assets/images/ecosystem/workflow-webops-weekly-content-intelligence.webp",
       "social_path": "assets/images/social/webops-weekly-content-intelligence.jpg"
@@ -1549,7 +1549,7 @@
       "kind": "workflow",
       "name": "WebOps Weekly Search Intelligence",
       "slug": "webops-weekly-search-intelligence",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/webops-weekly-search-intelligence",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/webops-weekly-search-intelligence",
       "object_description": "weekly search measurement console comparing queries trends and decay signals",
       "hero_path": "assets/images/ecosystem/workflow-webops-weekly-search-intelligence.webp",
       "social_path": "assets/images/social/webops-weekly-search-intelligence.jpg"
@@ -1558,7 +1558,7 @@
       "kind": "workflow",
       "name": "WebOps Weekly Site Health",
       "slug": "webops-weekly-site-health",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/webops-weekly-site-health",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/webops-weekly-site-health",
       "object_description": "weekly website health inspection rig with crawl performance and accessibility gauges",
       "hero_path": "assets/images/ecosystem/workflow-webops-weekly-site-health.webp",
       "social_path": "assets/images/social/webops-weekly-site-health.jpg"
@@ -1567,7 +1567,7 @@
       "kind": "workflow",
       "name": "Workcell Execution Gate",
       "slug": "workcell-execution-gate",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/workcell-execution-gate",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/workcell-execution-gate",
       "object_description": "sealed container execution gate with validation console and completion receipt tray",
       "hero_path": "assets/images/ecosystem/workflow-workcell-execution-gate.webp",
       "social_path": "assets/images/social/workcell-execution-gate.jpg"
@@ -1576,7 +1576,7 @@
       "kind": "workflow",
       "name": "VideoOps Production",
       "slug": "videoops-production",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/videoops-production",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/videoops-production",
       "hero_path": "assets/images/ecosystem/workflows-evidence-routing-bench.webp",
       "social_path": "assets/images/social/videoops-production.jpg"
     },
@@ -1584,7 +1584,7 @@
       "kind": "workflow",
       "name": "VideoOps Creative Planning",
       "slug": "videoops-creative-planning",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/videoops-creative-planning",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/videoops-creative-planning",
       "hero_path": "assets/images/ecosystem/workflows-evidence-routing-bench.webp",
       "social_path": "assets/images/social/videoops-creative-planning.jpg"
     },
@@ -1592,7 +1592,7 @@
       "kind": "workflow",
       "name": "VideoOps Asset Resolution",
       "slug": "videoops-asset-resolution",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/videoops-asset-resolution",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/videoops-asset-resolution",
       "hero_path": "assets/images/ecosystem/workflows-evidence-routing-bench.webp",
       "social_path": "assets/images/social/videoops-asset-resolution.jpg"
     },
@@ -1600,7 +1600,7 @@
       "kind": "workflow",
       "name": "VideoOps Media Generation",
       "slug": "videoops-media-generation",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/videoops-media-generation",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/videoops-media-generation",
       "hero_path": "assets/images/ecosystem/workflows-evidence-routing-bench.webp",
       "social_path": "assets/images/social/videoops-media-generation.jpg"
     },
@@ -1608,7 +1608,7 @@
       "kind": "workflow",
       "name": "VideoOps HyperFrames Edit",
       "slug": "videoops-hyperframes-edit",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/videoops-hyperframes-edit",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/videoops-hyperframes-edit",
       "hero_path": "assets/images/ecosystem/workflows-evidence-routing-bench.webp",
       "social_path": "assets/images/social/videoops-hyperframes-edit.jpg"
     },
@@ -1616,7 +1616,7 @@
       "kind": "workflow",
       "name": "VideoOps Quality Review",
       "slug": "videoops-quality-review",
-      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.2/videoops-quality-review",
+      "source_evidence": "https://github.com/kujolang/kujo-workflows/tree/v0.6.3/videoops-quality-review",
       "hero_path": "assets/images/ecosystem/workflows-evidence-routing-bench.webp",
       "social_path": "assets/images/social/videoops-quality-review.jpg"
     }
