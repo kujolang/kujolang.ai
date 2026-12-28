@@ -301,10 +301,10 @@ ecosystem_outputs=$(find "${output_dir}/ecosystem" -mindepth 1 -maxdepth 1 -type
 primitive_count=$(grep -l '^section: "Primitives"$' "${repo_root}"/content/ecosystem/*.md | wc -l | tr -d ' ')
 tooling_count=$(grep -l '^section: "Tooling"$' "${repo_root}"/content/ecosystem/*.md | wc -l | tr -d ' ')
 showcase_count=$(grep -l '^section: "Showcase"$' "${repo_root}"/content/ecosystem/*.md | wc -l | tr -d ' ')
-[[ "$ecosystem_sources" == 68 ]] || fail "expected 68 ecosystem sources, found ${ecosystem_sources}"
-[[ "$ecosystem_outputs" == 72 ]] || fail "expected 68 project and 4 catalog output routes, found ${ecosystem_outputs}"
+[[ "$ecosystem_sources" == 69 ]] || fail "expected 69 ecosystem sources, found ${ecosystem_sources}"
+[[ "$ecosystem_outputs" == 73 ]] || fail "expected 69 project and 4 catalog output routes, found ${ecosystem_outputs}"
 [[ "$primitive_count" == 16 ]] || fail "expected 16 primitive cards, found ${primitive_count}"
-[[ "$tooling_count" == 36 ]] || fail "expected 36 tooling cards, found ${tooling_count}"
+[[ "$tooling_count" == 37 ]] || fail "expected 37 tooling cards, found ${tooling_count}"
 [[ "$showcase_count" == 11 ]] || fail "expected 11 showcase cards, found ${showcase_count}"
 
 for source_file in "${repo_root}"/content/ecosystem/*.md; do

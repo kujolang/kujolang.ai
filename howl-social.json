@@ -3161,6 +3161,19 @@
       "show_url": false
     },
     {
+      "id": "email",
+      "title": "Kujo Email",
+      "tagline": "Retry a receipt and inspect the local queue without sending Internet mail.",
+      "file": "social-card.txt",
+      "variant": "social",
+      "label": "tooling",
+      "url": "kujolang.ai/ecosystem/email/",
+      "background_image": "assets/images/ecosystem/email-sorting-tray.webp",
+      "font_file": "assets/css/fonts/DepartureMono-Regular.woff2",
+      "show_border": false,
+      "show_url": false
+    },
+    {
       "id": "kujo-pi",
       "title": "Kujo Pi",
       "tagline": "An opt-in bridge from Pi to Kujo tools, workflows, and evidence.",
