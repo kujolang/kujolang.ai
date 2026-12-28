@@ -76,10 +76,10 @@ https://boundaryml.com/
 
 Machine-code editing and checks; graph tests cover historical 0.3.4
 
-verified-supported · language: Release 0.3.4 used graph-native programming for agent queries and checked semantic edits; current 0.14.4 uses a machine-code workflow.
+verified-supported · language: Release 0.3.4 used graph-native programming for agent queries and checked semantic edits; current 0.20.0 uses a machine-code workflow.
 
 https://github.com/vercel-labs/zerolang/blob/5b3a90a7756e48ab449eb16e688044b8decec7a9/docs/articles/concepts/graph-architecture.md
-https://github.com/vercel-labs/zerolang/blob/v0.14.4/README.md
+https://github.com/vercel-labs/zerolang/blob/v0.20.0/README.md
 
 ## Checks & tests
 
@@ -320,7 +320,7 @@ BAML’s declarations, Python bridge, Pydantic models and response parser valida
 
 ### Technical architecture
 
-In Zerolang 0.3.4, zero.graph stored declarations, types, calls and related facts. Agents queried and patched that graph; humans could export readable .0 projections. Our fixtures exercised refresh and conflict handling. Release 0.14.4 uses a different machine-code workflow. Kujo's separate workflow tools check task contracts and observed outcomes.
+In Zerolang 0.3.4, zero.graph stored declarations, types, calls and related facts. Agents queried and patched that graph; humans could export readable .0 projections. Our fixtures exercised refresh and conflict handling. Release 0.20.0 uses a different machine-code workflow. Kujo's separate workflow tools check task contracts and observed outcomes.
 
 ### When to choose Zerolang
 

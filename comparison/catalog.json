@@ -205,11 +205,11 @@
       "verified": "2026-12-22"
     },
     "zero-current": {
-      "label": "Zerolang 0.14.4 project overview",
-      "url": "https://github.com/vercel-labs/zerolang/blob/v0.14.4/README.md",
+      "label": "Zerolang 0.20.0 project overview",
+      "url": "https://github.com/vercel-labs/zerolang/blob/v0.20.0/README.md",
       "level": "official release documentation; version and CLI inspected",
-      "version": "0.14.4; released 2026-12-22. The older graph workflow was tested only on 0.3.4.",
-      "verified": "2026-12-22"
+      "version": "0.20.0; released 2026-12-28. The older graph workflow was tested only on 0.3.4.",
+      "verified": "2026-12-28"
     },
     "baml-current-boundary": {
       "label": "BAML 0.28.0 Python boundary retest",
@@ -1029,15 +1029,15 @@
       "slug": "kujo-vs-zero",
       "title": "Kujo vs Zerolang 0.3.4: historical graph workflow",
       "description": "Compare Kujo workflow evidence with historical Zerolang 0.3.4 graph edits, and see why its current release needs a separate review.",
-      "summary": "This historical comparison tests Vercel Zerolang 0.3.4's checked graph edits and Kujo workflow evidence. Zerolang 0.14.4 has since changed to a machine-code toolchain: the graph workflow below should not be treated as current behavior.",
+      "summary": "This historical comparison tests Vercel Zerolang 0.3.4's checked graph edits and Kujo workflow evidence. Zerolang 0.20.0 is a machine-code toolchain: the graph workflow below should not be treated as current behavior.",
       "sections": [
         {
           "heading": "Which Zero is being compared?",
-          "body": "This page covers Vercel's experimental Zerolang, not the unrelated language at zero-lang.com. Its executed graph-editing review covers release 0.3.4. Release 0.14.4 instead describes authoring machine-code bytes; its CLI rejects the old init command. The historical results below do not establish current-release capabilities."
+          "body": "This page covers Vercel's experimental Zerolang, not the unrelated language at zero-lang.com. Its executed graph-editing review covers release 0.3.4. Release 0.20.0 instead describes authoring machine-code bytes; its CLI rejects the old init command. The historical results below do not establish current-release capabilities."
         },
         {
           "heading": "Technical architecture",
-          "body": "In Zerolang 0.3.4, zero.graph stored declarations, types, calls and related facts. Agents queried and patched that graph; humans could export readable .0 projections. Our fixtures exercised refresh and conflict handling. Release 0.14.4 uses a different machine-code workflow. Kujo's separate workflow tools check task contracts and observed outcomes."
+          "body": "In Zerolang 0.3.4, zero.graph stored declarations, types, calls and related facts. Agents queried and patched that graph; humans could export readable .0 projections. Our fixtures exercised refresh and conflict handling. Release 0.20.0 uses a different machine-code workflow. Kujo's separate workflow tools check task contracts and observed outcomes."
         },
         {
           "heading": "When to choose Kujo",
@@ -1093,14 +1093,14 @@
         "repository": "https://github.com/vercel-labs/zerolang",
         "repositoryNote": "Canonical repository linked by zerolang.ai and its installer.",
         "documentation": "https://zerolang.ai/getting-started",
-        "version": "Historical tests: 0.3.4, macOS x86_64. Latest release checked 2026-12-22: 0.14.4; its CLI and documentation differ substantially."
+        "version": "Historical graph tests: 0.3.4, macOS x86_64. Latest release checked 2026-12-28: 0.20.0; selected CLI controls ran on macOS x86_64."
       },
       "dimensions": [
         [
           "Primary purpose",
           "purpose",
           {
-            "text": "Release 0.3.4 used graph-native programming for agent queries and checked semantic edits; current 0.14.4 uses a machine-code workflow.",
+            "text": "Release 0.3.4 used graph-native programming for agent queries and checked semantic edits; current 0.20.0 uses a machine-code workflow.",
             "status": "verified-supported",
             "layer": "language",
             "sources": [
@@ -1168,7 +1168,7 @@
       "faq": [
         [
           "Is Zerolang an AI-native language?",
-          "Vercel designs Zerolang for agents. Release 0.3.4 used graph queries and checked edits; release 0.14.4 describes authoring machine-code bytes. Neither design establishes better productivity or correctness on every task."
+          "Vercel designs Zerolang for agents. Release 0.3.4 used graph queries and checked edits; release 0.20.0 describes authoring machine-code bytes. Neither design establishes better productivity or correctness on every task."
         ],
         [
           "Which Zerolang release does this comparison cover?",
@@ -1359,7 +1359,7 @@
         },
         {
           "heading": "A useful shortlist",
-          "body": "Kujo combines language execution with separate tools for task requirements, output checks and run records. Bend emphasizes laws, proofs and parallel computation. BAML emphasizes AI functions and application integration. Our Zerolang graph-query review covers historical release 0.3.4; release 0.14.4 describes a machine-code toolchain. Check the direct comparisons for versions and limits."
+          "body": "Kujo combines language execution with separate tools for task requirements, output checks and run records. Bend emphasizes laws, proofs and parallel computation. BAML emphasizes AI functions and application integration. Our Zerolang graph-query review covers historical release 0.3.4; release 0.20.0 describes a machine-code toolchain. Check the direct comparisons for versions and limits."
         },
         {
           "heading": "Keep established languages in the evaluation",
@@ -1503,7 +1503,7 @@
           ],
           [
             "Vercel Zerolang",
-            "Release 0.14.4 describes authoring and checking machine-code bytes.",
+            "Release 0.20.0 describes authoring and checking machine-code bytes.",
             "Experimental; our graph-editing runtime review covers historical 0.3.4, not the current release.",
             "Evaluate the current release's documented checks against your own target and failure cases.",
             [

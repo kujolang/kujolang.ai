@@ -1,0 +1,68 @@
+{
+  "platform": "macOS-26.6.2-x86_64-i386-64bit",
+  "machine": "x86_64",
+  "binary_sha256": "06560675279fec8124b28ebbcc2139c925809cf825db11beb4afbbe9c3c8318c",
+  "isolation": "macOS sandbox denies network and /Users reads; /private/tmp reads and writes restricted to task directory; clean environment",
+  "results": [
+    {
+      "name": "version",
+      "command": [
+        "/tmp/kujo-comparison-audit-20261228/zero",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "zero 0.20.0 (darwin-x86_64)\n",
+      "stderr": ""
+    },
+    {
+      "name": "old-init",
+      "command": [
+        "/tmp/kujo-comparison-audit-20261228/zero",
+        "init",
+        "--json"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "{\"ok\":false,\"code\":\"usage\",\"message\":\"a project needs a directory: zero new <dir>, or zero create <dir> --range id:offset:capacity --leaf <hex>\"}\n"
+    },
+    {
+      "name": "new",
+      "command": [
+        "/tmp/kujo-comparison-audit-20261228/zero",
+        "new",
+        "/tmp/kujo-comparison-audit-20261228/project"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"project\": \"/tmp/kujo-comparison-audit-20261228/project\",\n  \"revision\": \"sha256:76767865719cf072eef54d4c1c5b6beeec3a78464cedd227feb26bd3e7d34c1e\",\n  \"ranges\": 1,\n  \"bytes\": 8192,\n  \"template\": \"elf64-pie\",\n  \"range_id\": \"leaf_main\",\n  \"range_offset\": 4352,\n  \"range_capacity\": 128,\n  \"used_length\": 4,\n  \"starter_hex\": \"48 89 f0 c3\",\n  \"next\": \"zero write --project /tmp/kujo-comparison-audit-20261228/project --range leaf_main --leaf-file leaf.hex --intent-file intent.md --tests-file tests.json\",\n  \"next_argv\": [\n    \"zero\",\n    \"write\",\n    \"--project\",\n    \"/tmp/kujo-comparison-audit-20261228/project\",\n    \"--range\",\n    \"leaf_main\",\n    \"--leaf-file\",\n    \"leaf.hex\",\n    \"--intent-file\",\n    \"intent.md\",\n    \"--tests-file\",\n    \"tests.json\"\n  ],\n  \"cases\": []\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "verify",
+      "command": [
+        "/tmp/kujo-comparison-audit-20261228/zero",
+        "verify",
+        "--project",
+        "/tmp/kujo-comparison-audit-20261228/project"
+      ],
+      "exit": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"code\": \"verified\",\n  \"verdict\": \"verified\",\n  \"message\": \"project verified (1 verified, 0 cached, 0 exception(s))\",\n  \"project\": \"/tmp/kujo-comparison-audit-20261228/project\",\n  \"target\": \"linux-x86_64\",\n  \"abi\": \"zerolang-leaf-v1\",\n  \"elf\": {\n    \"ok\": true,\n    \"code\": \"verified\",\n    \"message\": \"ELF64 image verified\",\n    \"offset\": null,\n    \"bytesHex\": null,\n    \"violatedInvariant\": null,\n    \"elf\": {\n      \"bytes\": 8192,\n      \"sha256\": \"sha256:76767865719cf072eef54d4c1c5b6beeec3a78464cedd227feb26bd3e7d34c1e\",\n      \"type\": 3,\n      \"machine\": 62,\n      \"entry\": 4096,\n      \"segments\": [\n        {\n          \"index\": 0,\n          \"type\": 1,\n          \"flags\": 4,\n          \"perms\": \"r\",\n          \"file_offset\": 0,\n          \"vaddr\": 0,\n          \"file_size\": 288,\n          \"memory_size\": 288,\n          \"align\": 4096\n        },\n        {\n          \"index\": 1,\n          \"type\": 1,\n          \"flags\": 5,\n          \"perms\": \"rx\",\n          \"file_offset\": 4096,\n          \"vaddr\": 4096,\n          \"file_size\": 1024,\n          \"memory_size\": 1024,\n          \"align\": 4096\n        },\n        {\n          \"index\": 2,\n          \"type\": 1,\n          \"flags\": 6,\n          \"perms\": \"rw\",\n          \"file_offset\": 8192,\n          \"vaddr\": 8192,\n          \"file_size\": 0,\n          \"memory_size\": 8192,\n          \"align\": 4096\n        },\n        {\n          \"index\": 3,\n          \"type\": 1685382481,\n          \"flags\": 6,\n          \"perms\": \"rw\",\n          \"file_offset\": 0,\n          \"vaddr\": 0,\n          \"file_size\": 0,\n          \"memory_size\": 0,\n          \"align\": 16\n        }\n      ],\n      \"regions\": [\n        {\n          \"range_id\": \"envelope\",\n          \"kind\": \"envelope\",\n          \"file_offset\": 4096,\n          \"vaddr\": 4096,\n          \"capacity\": 147,\n          \"used_length\": 147,\n          \"bytes\": 147,\n          \"sha256\": \"sha256:01c35801f39129af106085f2ad2340621e7f78ba070e221ddf9e021ac34d018e\",\n          \"audited\": true\n        },\n        {\n          \"range_id\": \"padding_0\",\n          \"kind\": \"padding\",\n          \"file_offset\": 4243,\n          \"vaddr\": 4243,\n          \"capacity\": 109,\n          \"used_length\": 0,\n          \"bytes\": 109,\n          \"sha256\": \"sha256:fad8add3d9f75fcee25b1eb0a0fdb4c742eac87d150d3c9c32f2b05753682799\",\n          \"audited\": false\n        },\n        {\n          \"range_id\": \"leaf_main\",\n          \"kind\": \"authored\",\n          \"file_offset\": 4352,\n          \"vaddr\": 4352,\n          \"capacity\": 128,\n          \"used_length\": 4,\n          \"bytes\": 4,\n          \"sha256\": \"sha256:297ef56d5224205f2134280209526809023f7b23c5b97c6f0f85e9b2ac171036\",\n          \"audited\": false\n        },\n        {\n          \"range_id\": \"padding_1\",\n          \"kind\": \"padding\",\n          \"file_offset\": 4480,\n          \"vaddr\": 4480,\n          \"capacity\": 640,\n          \"used_length\": 0,\n          \"bytes\": 640,\n          \"sha256\": \"sha256:d19706cc8901c416705edc16f014dea2df7ebb88c8681fe2228452b5d234c5ba\",\n          \"audited\": false\n        }\n      ],\n      \"envelope\": {\n        \"vaddr\": 4096,\n        \"file_offset\": 4096,\n        \"bytes\": 147,\n        \"sha256\": \"sha256:01c35801f39129af106085f2ad2340621e7f78ba070e221ddf9e021ac34d018e\"\n      },\n      \"hardening\": {\n        \"wx\": true,\n        \"nx_stack\": true,\n        \"guard_gaps\": false,\n        \"cet_ibt\": false,\n        \"cet_shstk\": false,\n        \"cet_marker_present\": false,\n        \"cet_runtime_enforced\": \"unverified\",\n        \"entry_endbr64\": false\n      }\n    },\n    \"syscalls\": [\n      {\n        \"span_id\": \"envelope\",\n        \"span_kind\": \"envelope\",\n        \"file_offset\": 4112,\n        \"bytes_hex\": \"0f 05\",\n        \"encoding\": \"syscall\",\n        \"allowed\": true,\n        \"side_effect_class\": null,\n        \"syscall_number\": 0,\n        \"syscall_name\": \"read\"\n      },\n      {\n        \"span_id\": \"envelope\",\n        \"span_kind\": \"envelope\",\n        \"file_offset\": 4232,\n        \"bytes_hex\": \"0f 05\",\n        \"encoding\": \"syscall\",\n        \"allowed\": true,\n        \"side_effect_class\": null,\n        \"syscall_number\": 1,\n        \"syscall_name\": \"write\"\n      },\n      {\n        \"span_id\": \"envelope\",\n        \"span_kind\": \"envelope\",\n        \"file_offset\": 4241,\n        \"bytes_hex\": \"0f 05\",\n        \"encoding\": \"syscall\",\n        \"allowed\": true,\n        \"side_effect_class\": null,\n        \"syscall_number\": 231,\n        \"syscall_name\": \"exit_group\"\n      }\n    ]\n  },\n  \"derived_syscalls\": [\n    \"read\",\n    \"write\",\n    \"exit_group\",\n    \"rt_sigreturn\"\n  ],\n  \"proved_syscalls\": [\n    \"exit_group\",\n    \"read\",\n    \"write\"\n  ],\n  \"required_grants\": [],\n  \"memory_proof\": {\n    \"exit_group\": \"no_mem\",\n    \"read\": \"write_buf_len\",\n    \"write\": \"read_buf_len\"\n  },\n  \"ranges\": [\n    {\n      \"range_id\": \"leaf_main\",\n      \"kind\": \"authored\",\n      \"ok\": true,\n      \"code\": \"verified\",\n      \"message\": \"leaf verified\",\n      \"cached\": false,\n      \"waived_by\": null,\n      \"bytes\": 4,\n      \"offset\": null\n    }\n  ],\n  \"cached_ranges\": 0,\n  \"verified_ranges\": 1,\n  \"waived_ranges\": 0,\n  \"audit\": {\n    \"ok\": true,\n    \"code\": \"audited\",\n    \"message\": \"0 exceptions active\",\n    \"project\": \"/tmp/kujo-comparison-audit-20261228/project\",\n    \"exceptions_sha256\": null,\n    \"total_exceptions\": 0,\n    \"max_exceptions\": 0,\n    \"by_kind\": {\n      \"mem-bounds\": 0,\n      \"indirect-cf\": 0,\n      \"loop-termination\": 0,\n      \"recursion\": 0,\n      \"raw-syscall\": 0,\n      \"opcode-ext\": 0,\n      \"stack-frame\": 0\n    },\n    \"unsafe_bytes\": 0,\n    \"total_code_bytes\": 4,\n    \"unsafe_byte_pct\": 0,\n    \"exceptions\": [],\n    \"problems\": []\n  },\n  \"lint\": {\n    \"checked\": false,\n    \"ok\": true,\n    \"problems\": []\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "invalid-range",
+      "command": [
+        "/tmp/kujo-comparison-audit-20261228/zero",
+        "write",
+        "--project",
+        "/tmp/kujo-comparison-audit-20261228/project",
+        "--range",
+        "nonexistent",
+        "--leaf-hex",
+        "c3"
+      ],
+      "exit": 1,
+      "stdout": "{\n  \"ok\": false,\n  \"code\": \"range-unknown\",\n  \"message\": \"no range named nonexistent\"\n}\n",
+      "stderr": ""
+    }
+  ]
+}
