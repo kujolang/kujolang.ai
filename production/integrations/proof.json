@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Pi",
+    "slug": "kujo-pi",
+    "tool": "ChangeBucket",
+    "lines": [
+      "/kujo demo",
+      "One file changed.",
+      "cart.js   +1   -1"
+    ],
+    "type": "Pi handler run",
+    "description": "An isolated harness invoked the actual Pi demo handler on a one-line Git edit using the repository ChangeBucket launcher. The demo requires a trusted project.",
+    "start": 4,
+    "source": "https://kujolang.ai/ecosystem/kujo-pi/",
+    "evidence": {
+      "file": "cart.js",
+      "files": 1,
+      "additions": 1,
+      "deletions": 1
+    }
+  },
+  {
+    "name": "OpenCode",
+    "slug": "kujo-opencode",
+    "tool": "ShipCheck",
+    "lines": [
+      "kujo-opencode demo",
+      "16 checks. Gate failed.",
+      "4 errors   11 warnings"
+    ],
+    "type": "CLI run",
+    "description": "The scan produced a receipt on the same checkout. Its successful execution still returned a failed release gate. No model or live editor session was used.",
+    "start": 8,
+    "source": "https://kujolang.ai/ecosystem/kujo-opencode/",
+    "evidence": {
+      "ability": "kujo.shipcheck.repository.scan",
+      "status": "succeeded",
+      "receipt": "receipt-7632832a-29f6-4a58-a63a-ca7a9f5d680f",
+      "failed_errors": 4,
+      "gate_passed": 0,
+      "passed": 1,
+      "total_checks": 16,
+      "warnings": 11
+    }
+  },
+  {
+    "name": "Hermes",
+    "slug": "kujo-hermes",
+    "tool": "Kujo Eval",
+    "lines": [
+      "Coupon regression",
+      "2 passed / 1 failed",
+      "3 passed / 0 failed"
+    ],
+    "type": "Recorded example",
+    "description": "The checkout demo checks that applying a coupon preserves free shipping. The same three tests ran before and after the fix.",
+    "start": 12,
+    "source": "https://github.com/kujolang/kujo-hermes/blob/main/demo/checkout-video/evidence/VERIFICATION.md",
+    "evidence": {
+      "before": "2 passed / 1 failed",
+      "after": "3 passed / 0 failed"
+    }
+  },
+  {
+    "name": "Kiro CLI",
+    "slug": "kujo-kiro",
+    "tool": "Acceptance checks",
+    "lines": [
+      "kujo_spec_verify",
+      "verified",
+      "verification_stale"
+    ],
+    "type": "Recorded example",
+    "description": "The pricing demo shows a verified requirement becoming stale after its artifact changed. Kiro IDE hooks require separate qualification.",
+    "start": 16,
+    "source": "https://github.com/kujolang/kujo-kiro/blob/main/demo/walkthrough/evidence/pricing-demo-run.json",
+    "evidence": {
+      "passed": "verified",
+      "changed": "verification_stale"
+    }
+  },
+  {
+    "name": "Gemini CLI",
+    "slug": "kujo-gemini-cli",
+    "tool": "File verification",
+    "lines": [
+      "/kujo:verify",
+      "Approve a checksum.",
+      "Check the file."
+    ],
+    "type": "Workflow",
+    "description": "Compare the selected file with an approved SHA-256 checksum. Run regression tests separately to verify behavior.",
+    "start": 20,
+    "source": "https://kujolang.ai/ecosystem/kujo-gemini-cli/"
+  },
+  {
+    "name": "Grok Build",
+    "slug": "kujo-grokbuild",
+    "tool": "Git review",
+    "lines": [
+      "/kujo-review",
+      "PatchBrief",
+      "ChangeBucket"
+    ],
+    "type": "Workflow",
+    "description": "Review the local diff and its size. Use /kujo-evidence to inspect the saved result.",
+    "start": 24,
+    "source": "https://kujolang.ai/ecosystem/kujo-grokbuild/"
+  },
+  {
+    "name": "OpenClaw",
+    "slug": "kujo-openclaw",
+    "tool": "PatchBrief",
+    "lines": [
+      "Review the diff.",
+      "Get the receipt.",
+      "Verify the checksum."
+    ],
+    "type": "Workflow",
+    "description": "Ask for a review in a bound checkout, then inspect the invocation ID and evidence checksum. OpenClaw controls approvals.",
+    "start": 28,
+    "source": "https://kujolang.ai/ecosystem/kujo-openclaw/"
+  },
+  {
+    "name": "Command Code",
+    "slug": "kujo-cmd",
+    "tool": "Kujo CMD",
+    "lines": [
+      "kujo-cmd profiles",
+      "One local MCP server",
+      "Tools + Agent Skills"
+    ],
+    "type": "Workflow",
+    "description": "Choose a profile and inspect the exposed tools before enabling a workflow.",
+    "start": 32,
+    "source": "https://kujolang.ai/ecosystem/kujo-cmd/"
+  },
+  {
+    "name": "Paperclip",
+    "slug": "paperclip",
+    "tool": "Run or test Kujo",
+    "lines": [
+      "Preview the command.",
+      "Get human approval.",
+      "Inspect the result."
+    ],
+    "type": "Workflow",
+    "description": "Review the fixed test command and request approval before execution. Check the result in the issue.",
+    "start": 36,
+    "source": "https://github.com/kujolang/paperclip#run-or-test-kujo"
+  },
+  {
+    "name": "MCP hosts",
+    "slug": "mcp",
+    "tool": "Portable bridge",
+    "lines": [
+      "Codex",
+      "Cursor",
+      "VS Code"
+    ],
+    "type": "Bridge targets",
+    "description": "Use the portable Ability bridge with a compatible MCP client. Each host needs its own configuration and permissions. These targets have different levels of verification.",
+    "start": 40,
+    "source": "https://kujolang.ai/ecosystem/mcp/"
+  },
+  {
+    "name": "Kujo OpenAI",
+    "slug": "kujo-openai",
+    "tool": "Experimental host",
+    "lines": [
+      "Local preview",
+      "Profile a project.",
+      "Validate a manifest."
+    ],
+    "type": "Development only",
+    "description": "The experimental native host requires a local Kujo runtime. The public native plugin is blocked and no end-to-end public installation is claimed.",
+    "start": 44,
+    "source": "https://github.com/kujolang/kujo-openai"
+  },
+  {
+    "name": "Slack",
+    "slug": "slack-agent-templates",
+    "tool": "Agent templates",
+    "lines": [
+      "Ask in a thread.",
+      "Get a reply there.",
+      "Cloudflare Workers"
+    ],
+    "type": "Team tools",
+    "description": "Deploy an advisory bot on your own Cloudflare account. Replies stay in the Slack thread.",
+    "start": 48,
+    "source": "https://github.com/kujolang/slack-agent-templates"
+  },
+  {
+    "name": "Zed + BB",
+    "slug": "bb-kujo",
+    "tool": "Editor extras",
+    "lines": [
+      "Zed   /   Kujo syntax",
+      "Zed   /   File icons",
+      "BB    /   Themes"
+    ],
+    "type": "Editor extras",
+    "description": "Kujo for Zed adds language support. Kujo Icons adds file icons separately. BB Kujo is a theme only.",
+    "start": 52,
+    "source": "https://kujolang.ai/ecosystem/bb-kujo/",
+    "links": {
+      "Kujo for Zed": "https://github.com/kujolang/kujo-zed",
+      "Kujo Icons": "https://github.com/kujolang/kujo-icons"
+    }
+  }
+]

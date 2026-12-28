@@ -1,0 +1,26 @@
+{
+  "Pi": {
+    "file": "cart.js",
+    "files": 1,
+    "additions": 1,
+    "deletions": 1
+  },
+  "OpenCode": {
+    "ability": "kujo.shipcheck.repository.scan",
+    "status": "succeeded",
+    "receipt": "receipt-7632832a-29f6-4a58-a63a-ca7a9f5d680f",
+    "failed_errors": 4,
+    "gate_passed": 0,
+    "passed": 1,
+    "total_checks": 16,
+    "warnings": 11
+  },
+  "Hermes": {
+    "before": "2 passed / 1 failed",
+    "after": "3 passed / 0 failed"
+  },
+  "Kiro": {
+    "passed": "verified",
+    "changed": "verification_stale"
+  }
+}
