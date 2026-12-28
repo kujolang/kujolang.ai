@@ -1,0 +1,90 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.08,
+      "end": 3.98,
+      "text": "Keep your coding agent. See what it changed."
+    },
+    {
+      "start": 4.08,
+      "end": 7.98,
+      "text": "In Pi, measure the edit. One file changed.",
+      "spoken": "In pie, measure the edit. One file changed."
+    },
+    {
+      "start": 8.08,
+      "end": 11.98,
+      "text": "OpenCode runs ShipCheck and returns a receipt."
+    },
+    {
+      "start": 12.08,
+      "end": 15.98,
+      "text": "In Hermes, catch a regression and retest the fix."
+    },
+    {
+      "start": 16.08,
+      "end": 19.98,
+      "text": "Kiro links requirements to acceptance checks."
+    },
+    {
+      "start": 20.08,
+      "end": 23.98,
+      "text": "Gemini CLI checks a file against your approved checksum."
+    },
+    {
+      "start": 24.08,
+      "end": 27.98,
+      "text": "Grok Build shows what changed and how much."
+    },
+    {
+      "start": 28.08,
+      "end": 31.98,
+      "text": "In OpenClaw, review the diff and verify the receipt."
+    },
+    {
+      "start": 32.08,
+      "end": 35.98,
+      "text": "Command Code connects to Kujo tools and skills."
+    },
+    {
+      "start": 36.08,
+      "end": 39.98,
+      "text": "In Paperclip, approve the test run and inspect the evidence."
+    },
+    {
+      "start": 40.08,
+      "end": 43.98,
+      "text": "Use the MCP bridge with compatible editors, too."
+    },
+    {
+      "text": "The experimental OpenAI adapter can validate a manifest.",
+      "start": 44.08,
+      "end": 47.98
+    },
+    {
+      "text": "In Slack, keep agent advice in the thread.",
+      "start": 48.08,
+      "end": 51.98
+    },
+    {
+      "text": "Add Kujo icons in Zed, or themes in BB.",
+      "start": 52.08,
+      "end": 55.98
+    },
+    {
+      "start": 56.08,
+      "end": 59.98,
+      "text": "Find your integration at kujolang.ai.",
+      "spoken": "Find your integration at Kujo Lang dot A I."
+    }
+  ]
+}

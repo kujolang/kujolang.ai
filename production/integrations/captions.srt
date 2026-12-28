@@ -1,0 +1,70 @@
+1
+00:00:00,080 --> 00:00:02,724
+Keep your coding agent.
+See what it changed.
+
+2
+00:00:04,080 --> 00:00:07,795
+In Pi, measure the edit. One file changed.
+
+3
+00:00:08,080 --> 00:00:11,186
+OpenCode runs ShipCheck
+and returns a receipt.
+
+4
+00:00:12,080 --> 00:00:15,565
+In Hermes, catch a regression
+and retest the fix.
+
+5
+00:00:16,080 --> 00:00:18,925
+Kiro links requirements
+to acceptance checks.
+
+6
+00:00:20,080 --> 00:00:23,948
+Gemini CLI checks a file
+against your approved checksum.
+
+7
+00:00:24,080 --> 00:00:27,342
+Grok Build shows what
+changed and how much.
+
+8
+00:00:28,080 --> 00:00:31,778
+In OpenClaw, review the diff
+and verify the receipt.
+
+9
+00:00:32,080 --> 00:00:35,191
+Command Code connects to
+Kujo tools and skills.
+
+10
+00:00:36,080 --> 00:00:39,958
+In Paperclip, approve the test
+run and inspect the evidence.
+
+11
+00:00:40,080 --> 00:00:43,178
+Use the MCP bridge with
+compatible editors, too.
+
+12
+00:00:44,080 --> 00:00:47,959
+The experimental OpenAI adapter
+can validate a manifest.
+
+13
+00:00:48,080 --> 00:00:51,003
+In Slack, keep agent advice in the thread.
+
+14
+00:00:52,080 --> 00:00:55,698
+Add Kujo icons in Zed, or themes in BB.
+
+15
+00:00:56,080 --> 00:00:59,264
+Find your integration at kujolang.ai.
