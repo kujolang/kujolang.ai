@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.15,
+      "text": "Your customer clicks Explore our services. Dead end.",
+      "spoken": "Your customer clicks Explore our services. Dead end."
+    },
+    {
+      "start": 4.25,
+      "end": 8.22,
+      "text": "Catch that broken link before your customers do.",
+      "spoken": "Catch that broken link before your customers do."
+    },
+    {
+      "start": 8.3,
+      "end": 12.35,
+      "text": "Kujo WebOps Factory checks a copy of your static site.",
+      "spoken": "Koojo WebOps Factory checks a copy of your static site."
+    },
+    {
+      "start": 12.45,
+      "end": 16.4,
+      "text": "This recorded run found five issues across three pages.",
+      "spoken": "This recorded run found five issues across three pages."
+    },
+    {
+      "start": 16.5,
+      "end": 20.85,
+      "text": "Agents fixed the link, filled in metadata, and added alt text.",
+      "spoken": "Agents fixed the link, filled in metadata, and added alt text."
+    },
+    {
+      "start": 20.95,
+      "end": 24.45,
+      "text": "Now the same click opens the services page.",
+      "spoken": "Now the same click opens the services page."
+    },
+    {
+      "start": 24.55,
+      "end": 28.28,
+      "text": "All five findings cleared. The original stayed untouched.",
+      "spoken": "All five findings cleared. The original stayed untouched."
+    },
+    {
+      "start": 28.38,
+      "end": 31.96,
+      "text": "You review the patch. You decide what ships.",
+      "spoken": "You review the patch. You decide what ships."
+    }
+  ]
+}

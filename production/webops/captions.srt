@@ -1,0 +1,39 @@
+1
+00:00:00,050 --> 00:00:04,123
+Your customer clicks Explore our services.
+Dead end.
+
+2
+00:00:04,250 --> 00:00:07,155
+Catch that broken link
+before your customers do.
+
+3
+00:00:08,300 --> 00:00:11,808
+Kujo WebOps Factory checks
+a copy of your static site.
+
+4
+00:00:12,450 --> 00:00:16,279
+This recorded run found five
+issues across three pages.
+
+5
+00:00:16,500 --> 00:00:20,614
+Agents fixed the link, filled in
+metadata, and added alt text.
+
+6
+00:00:20,950 --> 00:00:23,753
+Now the same click opens
+the services page.
+
+7
+00:00:24,550 --> 00:00:28,255
+All five findings cleared.
+The original stayed untouched.
+
+8
+00:00:28,380 --> 00:00:31,214
+You review the patch.
+You decide what ships.

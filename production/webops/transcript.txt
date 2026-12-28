@@ -1,0 +1,15 @@
+Your customer clicks Explore our services. Dead end.
+
+Catch that broken link before your customers do.
+
+Kujo WebOps Factory checks a copy of your static site.
+
+This recorded run found five issues across three pages.
+
+Agents fixed the link, filled in metadata, and added alt text.
+
+Now the same click opens the services page.
+
+All five findings cleared. The original stayed untouched.
+
+You review the patch. You decide what ships.

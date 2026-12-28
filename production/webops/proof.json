@@ -1,0 +1,68 @@
+{
+  "recordedRun": {
+    "id": "20261113T131253Z-6e15286b",
+    "status": "approval_required",
+    "counts": {
+      "before": 5,
+      "after": 0,
+      "pages": 3,
+      "repaired": 5
+    },
+    "providerCalls": 4,
+    "durationSeconds": 43.443
+  },
+  "verification": {
+    "ok": true,
+    "files": 75,
+    "packageSha256": "1e4676ba50bcab12753eb8b9ae7b4270ebec7948504e29b958afa779587cb2c3"
+  },
+  "findings": [
+    {
+      "file": "index.html",
+      "kind": "title",
+      "value": "Practical design and build | Northline Studio"
+    },
+    {
+      "file": "index.html",
+      "kind": "description",
+      "value": "Northline Studio is an example Detroit team that designs and builds practical spaces for small businesses, from planning through installation."
+    },
+    {
+      "file": "index.html",
+      "kind": "broken_link",
+      "value": "services.html"
+    },
+    {
+      "file": "index.html",
+      "kind": "image_alt",
+      "value": "Illustration of a workshop interior with a workbench, window, and shelves."
+    },
+    {
+      "file": "services.html",
+      "kind": "description",
+      "value": "Explore space planning, custom fixtures and installation for practical small-business interiors from Northline Studio."
+    }
+  ],
+  "clicks": {
+    "before": {
+      "href": "services-old.html",
+      "status": 404,
+      "bounds": {
+        "x": 86.390625,
+        "y": 558.5,
+        "width": 246.53125,
+        "height": 61.59375
+      }
+    },
+    "candidate": {
+      "href": "services.html",
+      "status": 200,
+      "bounds": {
+        "x": 86.390625,
+        "y": 558.5,
+        "width": 246.53125,
+        "height": 61.59375
+      }
+    }
+  }
+}
