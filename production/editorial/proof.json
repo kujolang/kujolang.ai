@@ -1,0 +1,11 @@
+{
+  "run": "20261113-065550-16f495f8",
+  "status": "AWAITING_HUMAN_REVIEW",
+  "claims": 17,
+  "sources": 2,
+  "quote": "| Bare Ubuntu to verified readiness | 4m 49.765s | 5m 27.524s |",
+  "changed": "| Bare Ubuntu to verified readiness | 4m 49.766s | 5m 27.524s |",
+  "rejected": "Claim support must be an exact source excerpt",
+  "restored": true,
+  "review": "pass"
+}

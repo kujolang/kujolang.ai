@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.15,
+      "text": "One wrong number can spread across your whole campaign.",
+      "spoken": "One wrong number can spread across your whole campaign."
+    },
+    {
+      "start": 4.25,
+      "end": 8.25,
+      "text": "Kujo Publishing House Factory checks quotes against your sources.",
+      "spoken": "Koojo Publishing House Factory checks quotes against your sources."
+    },
+    {
+      "start": 8.35,
+      "end": 12.4,
+      "text": "Give your agent a brief and the original documents.",
+      "spoken": "Give your agent a brief and the original documents."
+    },
+    {
+      "start": 12.5,
+      "end": 16.4,
+      "text": "This campaign links seventeen claims to exact excerpts.",
+      "spoken": "This campaign links seventeen claims to exact excerpts."
+    },
+    {
+      "start": 16.5,
+      "end": 20.4,
+      "text": "Watch what happens when we change one digit in a quote.",
+      "spoken": "Watch what happens when we change one digit in a quote."
+    },
+    {
+      "start": 20.5,
+      "end": 23.7,
+      "text": "Rejected. Restore it, and the check passes.",
+      "spoken": "Rejected. Restore it, and the check passes."
+    },
+    {
+      "start": 23.8,
+      "end": 28.15,
+      "text": "A separate editor reviews the copy. You get six drafts.",
+      "spoken": "A separate editor reviews the copy. You get six drafts."
+    },
+    {
+      "start": 28.25,
+      "end": 31.94,
+      "text": "Trace the claims. Decide what gets published.",
+      "spoken": "Trace the claims. Decide what gets published."
+    }
+  ]
+}
