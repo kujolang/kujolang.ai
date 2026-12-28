@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.04,
+      "end": 4.35,
+      "text": "One brief. Seven launch assets. You approve them.",
+      "spoken": "One brief. Seven launch assets. You approve them."
+    },
+    {
+      "start": 4.46,
+      "end": 8.18,
+      "text": "Kujo Product Launch Factory keeps them tied to the same evidence.",
+      "spoken": "Koojo Product Launch Factory keeps them tied to the same evidence."
+    },
+    {
+      "start": 8.26,
+      "end": 11.8,
+      "text": "Give your agent the brief and your product sources.",
+      "spoken": "Give your agent the brief and your product sources."
+    },
+    {
+      "start": 11.88,
+      "end": 16.42,
+      "text": "Publishing House drafts the article, a newsletter, and three social posts.",
+      "spoken": "Publishing House drafts the article, a newsletter, and three social posts."
+    },
+    {
+      "start": 16.52,
+      "end": 19.73,
+      "text": "WebOps checks the landing page.",
+      "spoken": "WebOps checks the landing page."
+    },
+    {
+      "start": 19.83,
+      "end": 23.38,
+      "text": "VideoOps renders the launch video.",
+      "spoken": "VideoOps renders the launch video."
+    },
+    {
+      "start": 23.48,
+      "end": 27.89,
+      "text": "In this recorded run, the agent verifies two hundred files.",
+      "spoken": "In this recorded run, the agent verifies two hundred files."
+    },
+    {
+      "start": 27.99,
+      "end": 31.86,
+      "text": "The package checks out. Publishing stays in your hands.",
+      "spoken": "The package checks out. Publishing stays in your hands."
+    }
+  ]
+}

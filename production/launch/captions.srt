@@ -1,0 +1,37 @@
+1
+00:00:00,040 --> 00:00:04,024
+One brief. Seven launch assets.
+You approve them.
+
+2
+00:00:04,460 --> 00:00:08,162
+Kujo Product Launch Factory keeps
+them tied to the same evidence.
+
+3
+00:00:08,260 --> 00:00:11,308
+Give your agent the brief
+and your product sources.
+
+4
+00:00:11,880 --> 00:00:16,383
+Publishing House drafts the article,
+a newsletter, and three social posts.
+
+5
+00:00:16,520 --> 00:00:18,568
+WebOps checks the landing page.
+
+6
+00:00:19,830 --> 00:00:22,071
+VideoOps renders the launch video.
+
+7
+00:00:23,480 --> 00:00:27,619
+In this recorded run, the agent
+verifies two hundred files.
+
+8
+00:00:27,990 --> 00:00:31,446
+The package checks out.
+Publishing stays in your hands.

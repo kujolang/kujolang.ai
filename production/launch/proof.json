@@ -1,0 +1,20 @@
+{
+  "demo": {
+    "ok": true,
+    "run": "20261113-165918-b8a6af61",
+    "mode": "recorded",
+    "providerCalls": 0
+  },
+  "verification": {
+    "ok": true,
+    "packageSha256": "a92b94a045a1e916ea97a7e392405aafd9448d952e2b87290959e6efaa69d8c7",
+    "files": 200,
+    "approvalValid": false,
+    "deploymentAuthorized": false
+  },
+  "posts": [
+    "From Finding to Reviewable Repair",
+    "Focused Repairs, Visible Boundaries",
+    "Evidence Reviewers Can Inspect"
+  ]
+}
