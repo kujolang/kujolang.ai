@@ -1,70 +1,58 @@
 1
-00:00:00,080 --> 00:00:02,724
-Keep your coding agent.
-See what it changed.
+00:00:00,120 --> 00:00:04,588
+Your team uses different coding agents.
+Can you review changes the same way?
 
 2
-00:00:04,080 --> 00:00:07,795
-In Pi, measure the edit. One file changed.
+00:00:05,350 --> 00:00:08,618
+With Kujo, you can.
+Take this checkout fix.
 
 3
-00:00:08,080 --> 00:00:11,186
-OpenCode runs ShipCheck
-and returns a receipt.
+00:00:08,700 --> 00:00:13,371
+A coupon brings back a shipping charge.
+That costs the customer five ninety-nine.
 
 4
-00:00:12,080 --> 00:00:15,565
-In Hermes, catch a regression
-and retest the fix.
+00:00:13,450 --> 00:00:17,746
+Ask your agent to review the diff,
+run checks, and show the results.
 
 5
-00:00:16,080 --> 00:00:18,925
-Kiro links requirements
-to acceptance checks.
+00:00:18,400 --> 00:00:22,712
+Stay in Pi for all three.
+Or do all three in OpenCode.
 
 6
-00:00:20,080 --> 00:00:23,948
-Gemini CLI checks a file
-against your approved checksum.
+00:00:23,000 --> 00:00:27,133
+Both support PatchBrief for review
+and ShipCheck for release checks.
 
 7
-00:00:24,080 --> 00:00:27,342
-Grok Build shows what
-changed and how much.
+00:00:27,200 --> 00:00:32,015
+In Pi, enable receipts.
+In OpenCode, open Evidence history.
 
 8
-00:00:28,080 --> 00:00:31,778
-In OpenClaw, review the diff
-and verify the receipt.
+00:00:32,100 --> 00:00:34,933
+Either way, you can see
+what actually passed.
 
 9
-00:00:32,080 --> 00:00:35,191
-Command Code connects to
-Kujo tools and skills.
+00:00:35,000 --> 00:00:38,672
+Here's a real checkout test in Hermes.
+One failure.
 
 10
-00:00:36,080 --> 00:00:39,958
-In Paperclip, approve the test
-run and inspect the evidence.
+00:00:38,850 --> 00:00:41,929
+Fix the code. Run it again.
+All three pass.
 
 11
-00:00:40,080 --> 00:00:43,178
-Use the MCP bridge with
-compatible editors, too.
+00:00:42,000 --> 00:00:44,483
+Choose the integration
+that fits your team.
 
 12
-00:00:44,080 --> 00:00:47,959
-The experimental OpenAI adapter
-can validate a manifest.
-
-13
-00:00:48,080 --> 00:00:51,003
-In Slack, keep agent advice in the thread.
-
-14
-00:00:52,080 --> 00:00:55,698
-Add Kujo icons in Zed, or themes in BB.
-
-15
-00:00:56,080 --> 00:00:59,264
-Find your integration at kujolang.ai.
+00:00:44,850 --> 00:00:47,238
+Explore kujolang.ai.

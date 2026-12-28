@@ -3,7 +3,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { execFileSync as run } from "node:child_process";
 import { createHash } from "node:crypto";
 const json = (f) => JSON.parse(readFileSync(f, "utf8"));
-const seconds = 60;
+const seconds = 48;
 const planning = process.argv.includes("--plan");
 const config = json(
   planning && !existsSync("voice.json") ? "script.json" : "voice.json",

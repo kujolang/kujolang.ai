@@ -1,29 +1,23 @@
-Keep your coding agent. See what it changed.
+Your team uses different coding agents. Can you review changes the same way?
 
-In Pi, measure the edit. One file changed.
+With Kujo, you can. Take this checkout fix.
 
-OpenCode runs ShipCheck and returns a receipt.
+A coupon brings back a shipping charge. That costs the customer five ninety-nine.
 
-In Hermes, catch a regression and retest the fix.
+Ask your agent to review the diff, run checks, and show the results.
 
-Kiro links requirements to acceptance checks.
+Stay in Pi for all three. Or do all three in OpenCode.
 
-Gemini CLI checks a file against your approved checksum.
+Both support PatchBrief for review and ShipCheck for release checks.
 
-Grok Build shows what changed and how much.
+In Pi, enable receipts. In OpenCode, open Evidence history.
 
-In OpenClaw, review the diff and verify the receipt.
+Either way, you can see what actually passed.
 
-Command Code connects to Kujo tools and skills.
+Here's a real checkout test in Hermes. One failure.
 
-In Paperclip, approve the test run and inspect the evidence.
+Fix the code. Run it again. All three pass.
 
-Use the MCP bridge with compatible editors, too.
+Choose the integration that fits your team.
 
-The experimental OpenAI adapter can validate a manifest.
-
-In Slack, keep agent advice in the thread.
-
-Add Kujo icons in Zed, or themes in BB.
-
-Find your integration at kujolang.ai.
+Explore kujolang.ai.

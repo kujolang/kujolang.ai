@@ -16,7 +16,7 @@ assert.deepEqual(
     a.channels,
     c.codec_name,
   ],
-  [1920, 1080, "24/1", 1440, 60, 2, "mov_text"],
+  [1920, 1080, "24/1", 1152, 48, 2, "mov_text"],
 );
 const clean = (s) => s.toString().replace(/\s+/g, " ").trim();
 const captions = exec("ffmpeg", [
@@ -36,3 +36,14 @@ assert.equal(
   clean(readFileSync("transcript.txt")),
 );
 console.log("Verified export, captions and transcript");
+const hosts = JSON.parse(readFileSync("proof.json"));
+const byName = (name) => hosts.find((host) => host.name === name);
+assert.equal(byName("Pi").start, byName("OpenCode").start);
+for (const host of hosts) {
+  assert.ok(host.start >= 0 && host.start + 0.35 < +v.duration, host.name);
+}
+for (const name of ["Pi", "OpenCode"]) {
+  for (const term of ["PatchBrief", "ShipCheck", "receipts"]) {
+    assert.ok(byName(name).description.includes(term), name + " " + term);
+  }
+}

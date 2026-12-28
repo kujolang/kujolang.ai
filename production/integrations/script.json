@@ -10,81 +10,76 @@
   "release_ms": 350,
   "cues": [
     {
-      "start": 0.08,
-      "end": 3.98,
-      "text": "Keep your coding agent. See what it changed."
+      "text": "Your team uses different coding agents. Can you review changes the same way?",
+      "start": 0.12,
+      "end": 5.25,
+      "spoken": "Your team uses different coding agents. Can you review changes the same way?"
     },
     {
-      "start": 4.08,
-      "end": 7.98,
-      "text": "In Pi, measure the edit. One file changed.",
-      "spoken": "In pie, measure the edit. One file changed."
+      "text": "With Kujo, you can. Take this checkout fix.",
+      "start": 5.35,
+      "end": 8.65,
+      "spoken": "With Koojo, you can. Take this checkout fix."
     },
     {
-      "start": 8.08,
-      "end": 11.98,
-      "text": "OpenCode runs ShipCheck and returns a receipt."
+      "text": "A coupon brings back a shipping charge. That costs the customer five ninety-nine.",
+      "start": 8.7,
+      "end": 13.4,
+      "spoken": "A coupon brings back a shipping charge. That costs the customer five ninety-nine."
     },
     {
-      "start": 12.08,
-      "end": 15.98,
-      "text": "In Hermes, catch a regression and retest the fix."
+      "text": "Ask your agent to review the diff, run checks, and show the results.",
+      "start": 13.45,
+      "end": 18.35,
+      "spoken": "Ask your agent to review the diff, run checks, and show the results."
     },
     {
-      "start": 16.08,
-      "end": 19.98,
-      "text": "Kiro links requirements to acceptance checks."
+      "text": "Stay in Pi for all three. Or do all three in OpenCode.",
+      "start": 18.4,
+      "end": 22.95,
+      "spoken": "Stay in Pie for all three. Or do all three in OpenCode."
     },
     {
-      "start": 20.08,
-      "end": 23.98,
-      "text": "Gemini CLI checks a file against your approved checksum."
+      "text": "Both support PatchBrief for review and ShipCheck for release checks.",
+      "start": 23,
+      "end": 27.15,
+      "spoken": "Both support PatchBrief for review and ShipCheck for release checks."
     },
     {
-      "start": 24.08,
-      "end": 27.98,
-      "text": "Grok Build shows what changed and how much."
+      "text": "In Pi, enable receipts. In OpenCode, open Evidence history.",
+      "start": 27.2,
+      "end": 32.05,
+      "spoken": "In Pie, enable receipts. In OpenCode, open Evidence history."
     },
     {
-      "start": 28.08,
-      "end": 31.98,
-      "text": "In OpenClaw, review the diff and verify the receipt."
+      "text": "Either way, you can see what actually passed.",
+      "start": 32.1,
+      "end": 34.95,
+      "spoken": "Either way, you can see what actually passed."
     },
     {
-      "start": 32.08,
-      "end": 35.98,
-      "text": "Command Code connects to Kujo tools and skills."
+      "text": "Here's a real checkout test in Hermes. One failure.",
+      "start": 35,
+      "end": 38.8,
+      "spoken": "Here's a real checkout test in Hermes. One failure."
     },
     {
-      "start": 36.08,
-      "end": 39.98,
-      "text": "In Paperclip, approve the test run and inspect the evidence."
+      "text": "Fix the code. Run it again. All three pass.",
+      "start": 38.85,
+      "end": 41.95,
+      "spoken": "Fix the code. Run it again. All three pass."
     },
     {
-      "start": 40.08,
-      "end": 43.98,
-      "text": "Use the MCP bridge with compatible editors, too."
+      "text": "Choose the integration that fits your team.",
+      "start": 42,
+      "end": 44.8,
+      "spoken": "Choose the integration that fits your team."
     },
     {
-      "text": "The experimental OpenAI adapter can validate a manifest.",
-      "start": 44.08,
-      "end": 47.98
-    },
-    {
-      "text": "In Slack, keep agent advice in the thread.",
-      "start": 48.08,
-      "end": 51.98
-    },
-    {
-      "text": "Add Kujo icons in Zed, or themes in BB.",
-      "start": 52.08,
-      "end": 55.98
-    },
-    {
-      "start": 56.08,
-      "end": 59.98,
-      "text": "Find your integration at kujolang.ai.",
-      "spoken": "Find your integration at Kujo Lang dot A I."
+      "text": "Explore kujolang.ai.",
+      "start": 44.85,
+      "end": 47.95,
+      "spoken": "Explore Koojo lang dot A I."
     }
   ]
 }
