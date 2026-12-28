@@ -17,3 +17,9 @@ record.mjs takes a directory containing Pi console output named pirun2 and OpenC
 ## Production
 
 The opening uses the [ShipCheck Bloodshot crane](https://github.com/kujolang/shipcheck/tree/main/docs/media/shipcheck). The chapters animate the website’s dither heroes with Departure Mono. The mix combines an original Sound score with 15 ElevenLabs Siren v4 cues. Run npm ci and bash render.sh preview for keyframes. Restore private takes before bash render.sh. Verify guide coverage, evidence, media streams and captions with node check.mjs before publishing via bash share/deploy.sh. The Worker serves static assets only.
+
+The share Worker serves byte ranges for chapter seeks when Static Assets
+returns the whole MP4. After deploying, check a cold request with
+`curl -sD - -o /dev/null -r 5000-5999 "$URL/Integrations.mp4"`.
+Expect HTTP 206 and exactly 1,000 bytes. Verify each chapter against
+proof.json on mobile and desktop.
