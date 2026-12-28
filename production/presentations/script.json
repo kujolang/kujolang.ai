@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.08,
+      "end": 4.35,
+      "text": "Send one link. Let people jump straight to the slide that matters.",
+      "spoken": "Send one link. Let people jump straight to the slide that matters."
+    },
+    {
+      "start": 4.45,
+      "end": 8,
+      "text": "With Kujo Presentations, your agent can build the whole deck.",
+      "spoken": "With Koojo Presentations, your agent can build the whole deck."
+    },
+    {
+      "start": 8.08,
+      "end": 11.7,
+      "text": "Start with a brief. Pick a starter.",
+      "spoken": "Start with a brief. Pick a starter."
+    },
+    {
+      "start": 11.8,
+      "end": 16,
+      "text": "Your agent edits the slides, checks the file, and builds a website.",
+      "spoken": "Your agent edits the slides, checks the file, and builds a website."
+    },
+    {
+      "start": 16.1,
+      "end": 20.55,
+      "text": "Here's the same deck as a talk, a reading edition, and a printout.",
+      "spoken": "Here's the same deck as a talk, a reading edition, and a printout."
+    },
+    {
+      "start": 20.65,
+      "end": 24.55,
+      "text": "Need inspiration? Explore a hundred and two showcase decks.",
+      "spoken": "Need inspiration? Explore a hundred and two showcase decks."
+    },
+    {
+      "start": 24.65,
+      "end": 27.65,
+      "text": "Take the source. Make it yours.",
+      "spoken": "Take the source. Make it yours."
+    },
+    {
+      "start": 27.8,
+      "end": 29.88,
+      "text": "Kujo Presentations.",
+      "spoken": "Koojo Presentations."
+    }
+  ]
+}

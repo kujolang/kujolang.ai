@@ -1,0 +1,71 @@
+/// A single brief is filed into a plan, handoff and review.
+namespace bloodshot.folders
+
+priv const BG: ui.Color = ui.Color.srgb(255u8, 255u8, 255u8, 1.0)
+priv const PAPER: ui.Color = ui.Color.srgb(0u8, 0u8, 0u8, 1.0)
+priv const INK: ui.Color = ui.Color.srgb(0u8, 0u8, 0u8, 1.0)
+priv const GRAPHITE: ui.Color = ui.Color.srgb(78u8, 78u8, 78u8, 1.0)
+priv const DIM: ui.Color = ui.Color.srgb(236u8, 236u8, 236u8, 1.0)
+
+priv fn panel(mut v: ui.View<bloodshot.PreviewMsg>, key: str, x: f32, y: f32, w: f32, h: f32, ink: ui.Color) {
+    let _ = bloodshot.draw_panel_spec(mut v, key, ui.Rect.new(x, y, w, h), bloodshot.PanelSpec { fill: ink })
+}
+
+@derive(Copy)
+pub struct Index { pub left: f32 }
+
+impl bloodshot.Painter for Index {
+    fn draw(r: Index, sample: bloodshot.Sample, mut stage: bloodshot.Stage, mut v: ui.View<bloodshot.PreviewMsg>) {
+        let t = sample.t_ns
+        let root = v.style(ui.Style { bg: .Some(BG) })
+        v.stack("root", ui.Box { style: root, w: ui.Sizing.Fill, h: ui.Sizing.Fill }) { mut v =>
+            let spread = bloodshot.ramp(t,bloodshot.ms(450),bloodshot.ms(1300))
+            let unfold = spread*spread*(3.0-2.0*spread)
+            let a = bloodshot.ramp(t,bloodshot.ms(1760),bloodshot.ms(600))
+            let b = bloodshot.ramp(t,bloodshot.ms(2300),bloodshot.ms(600))
+            let c = bloodshot.ramp(t,bloodshot.ms(2860),bloodshot.ms(600))
+            for i in 0..3 {
+                let x = r.left-114.0+(i.to_f32()-1.0)*290.0*unfold
+                let p = if i == 0 { a } else if i == 1 { b } else { c }
+                let y = 183.0-76.0*p
+                panel(mut v,"tab$i",x,190.0,91.0,28.0,INK)
+                panel(mut v,"back$i",x,209.0,228.0,149.0,INK)
+                panel(mut v,"sheet$i",x+17.0,y,194.0,166.0,INK)
+                panel(mut v,"inside$i",x+21.0,y+4.0,186.0,158.0,BG)
+                panel(mut v,"headline$i",x+34.0,y+17.0,91.0,10.0,INK)
+                for j in 0..5 {
+                    let w = 154.0-j.to_f32()*9.0
+                    panel(mut v,"line$i-$j",x+34.0,y+42.0+j.to_f32()*15.0,w,4.0,GRAPHITE)
+                }
+                panel(mut v,"cut$i",x,232.0,228.0,6.0,BG)
+                panel(mut v,"face$i",x,238.0,228.0,130.0,INK)
+            }
+        }
+    }
+}
+priv fn index_scene() -> bloodshot.Scene<Index> needs { std.sys.Fs, bloodshot.TextHost } fails { bloodshot.Error } {
+    let seq = bloodshot.Seq.new()
+    let _ = seq.beat("File")
+    let end = bloodshot.ms(6000)
+    seq.seek(end)
+    let track = audio.sfx.Track.new(end, 48000u32)
+    track.add_anticipation_riser(0.47, 1.24, -25.0)
+    track.add_harmonic_tick(1.76, 390.0, -0.5, -16.0)
+    track.add_harmonic_tick(2.30, 480.0, 0.0, -16.0)
+    track.add_harmonic_tick(2.86, 610.0, 0.5, -16.0)
+    let path = "target/folders.wav"
+    bloodshot.write_wav_i16(path, track.master_clean(-21.5, -2.5))?
+    bloodshot.Scene<Index> {
+        title: "Folders", duration_ns: end, tl: seq.compile_timeline()?
+        spec: bloodshot.CanvasSpec { fps: bloodshot.Fps(24u32), ..bloodshot.CanvasSpec.hd1080p60() }
+        rig: Index { left: 480.0 }
+        audio: [bloodshot.AudioClip.single(path)]
+    }
+}
+pub fn main() -> u8 {
+    provide { bloodshot.FilmHost } {
+        try { bloodshot.run_cli(index_scene()?) } catch {
+            e => { std.sys.Stdio.eprintln(e.detail); 1u8 }
+        }
+    }
+}
