@@ -1,0 +1,71 @@
+{
+  "version": "kujo 1.11.0",
+  "steps": [
+    {
+      "command": "kujo run cart.kujo",
+      "exit": 0,
+      "result": "36",
+      "file": "func total(price, qty) {\n    let discount := 5\n    return price * qty\n}\nprint(total(12, 3))\n"
+    },
+    {
+      "command": "kujo lint cart.kujo --json",
+      "exit": 0,
+      "result": [
+        {
+          "column": 9,
+          "fix": {
+            "description": "Prefix unused variable with '_' to mark as intentional",
+            "replacement_line": "    let _discount := 5"
+          },
+          "line": 2,
+          "message": "Variable 'discount' is declared but never used",
+          "rule_id": "unused-variable",
+          "severity": "warning"
+        }
+      ],
+      "file": "func total(price, qty) {\n    let discount := 5\n    return price * qty\n}\nprint(total(12, 3))\n"
+    },
+    {
+      "command": "kujo lint cart.kujo --fix --json",
+      "exit": 0,
+      "result": [
+        {
+          "column": 9,
+          "fix": {
+            "description": "Prefix unused variable with '_' to mark as intentional",
+            "replacement_line": "    let _discount := 5"
+          },
+          "line": 2,
+          "message": "Variable 'discount' is declared but never used",
+          "rule_id": "unused-variable",
+          "severity": "warning"
+        }
+      ],
+      "file": "func total(price, qty) {\n    let _discount := 5\n    return price * qty\n}\nprint(total(12, 3))\n"
+    },
+    {
+      "command": "kujo lint cart.kujo --json",
+      "exit": 0,
+      "result": [],
+      "file": "func total(price, qty) {\n    let _discount := 5\n    return price * qty\n}\nprint(total(12, 3))\n"
+    },
+    {
+      "command": "kujo run cart.kujo",
+      "exit": 0,
+      "result": "36",
+      "file": "func total(price, qty) {\n    let _discount := 5\n    return price * qty\n}\nprint(total(12, 3))\n"
+    },
+    {
+      "command": "kujo lint cart.kujo --json",
+      "exit": 0,
+      "result": [],
+      "file": "func total(price, qty) {\n    let discount := 5\n    return price * qty - discount\n}\nprint(total(12, 3))\n"
+    },
+    {
+      "command": "kujo run cart.kujo",
+      "exit": 0,
+      "result": "31",
+      "file": "func total(price, qty) {\n    let discount := 5\n    return price * qty - discount\n}\nprint(total(12, 3))\n"
+    }
+  ]
+}

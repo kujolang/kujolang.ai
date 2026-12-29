@@ -1,0 +1,37 @@
+1
+00:00:00,050 --> 00:00:03,036
+Your customer just lost
+a five dollar discount.
+
+2
+00:00:04,270 --> 00:00:08,060
+The code runs.
+But the cart still charges thirty-six.
+
+3
+00:00:08,500 --> 00:00:11,032
+Watch what your agent gets from Kujo lint.
+
+4
+00:00:12,570 --> 00:00:16,548
+Line two.
+The discount is declared, but never used.
+
+5
+00:00:16,680 --> 00:00:20,632
+The suggested fix marks it unused.
+That won't lower the price.
+
+6
+00:00:20,760 --> 00:00:24,112
+So the agent subtracts the
+discount and checks again.
+
+7
+00:00:24,800 --> 00:00:28,115
+No warnings. Run the cart.
+Thirty-one dollars.
+
+8
+00:00:28,750 --> 00:00:29,787
+Kujo lint.

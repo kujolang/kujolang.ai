@@ -1,0 +1,15 @@
+Your customer just lost a five dollar discount.
+
+The code runs. But the cart still charges thirty-six.
+
+Watch what your agent gets from Kujo lint.
+
+Line two. The discount is declared, but never used.
+
+The suggested fix marks it unused. That won't lower the price.
+
+So the agent subtracts the discount and checks again.
+
+No warnings. Run the cart. Thirty-one dollars.
+
+Kujo lint.

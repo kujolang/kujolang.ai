@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.17,
+      "text": "Your customer just lost a five dollar discount.",
+      "spoken": "Your customer just lost a five dollar discount."
+    },
+    {
+      "start": 4.27,
+      "end": 8.4,
+      "text": "The code runs. But the cart still charges thirty-six.",
+      "spoken": "The code runs. But the cart still charges thirty-six."
+    },
+    {
+      "start": 8.5,
+      "end": 12.47,
+      "text": "Watch what your agent gets from Kujo lint.",
+      "spoken": "Watch what your agent gets from Koojo lint."
+    },
+    {
+      "start": 12.57,
+      "end": 16.58,
+      "text": "Line two. The discount is declared, but never used.",
+      "spoken": "Line two. The discount is declared, but never used."
+    },
+    {
+      "start": 16.68,
+      "end": 20.66,
+      "text": "The suggested fix marks it unused. That won't lower the price.",
+      "spoken": "The suggested fix marks it unused. That won't lower the price."
+    },
+    {
+      "start": 20.76,
+      "end": 24.7,
+      "text": "So the agent subtracts the discount and checks again.",
+      "spoken": "So the agent subtracts the discount and checks again."
+    },
+    {
+      "start": 24.8,
+      "end": 28.65,
+      "text": "No warnings. Run the cart. Thirty-one dollars.",
+      "spoken": "No warnings. Run the cart. Thirty-one dollars."
+    },
+    {
+      "start": 28.75,
+      "end": 31.97,
+      "text": "Kujo lint.",
+      "spoken": "Koojo lint."
+    }
+  ]
+}
