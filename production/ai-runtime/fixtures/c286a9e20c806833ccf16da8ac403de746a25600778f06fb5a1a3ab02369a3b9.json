@@ -1,0 +1,35 @@
+{
+  "_cassette_version": 1,
+  "request_meta": {
+    "hash": "c286a9e20c806833ccf16da8ac403de746a25600778f06fb5a1a3ab02369a3b9",
+    "surface": "ai_tool_loop",
+    "endpoint": "http://127.0.0.1:38472/v1/chat/completions",
+    "model": "demo",
+    "normalized": {
+      "_hash_version": 1,
+      "body": {
+        "messages": [
+          {
+            "content": "Check tests",
+            "role": "user"
+          }
+        ],
+        "model": "demo",
+        "stream": false
+      },
+      "endpoint": "http://127.0.0.1:38472/v1/chat/completions",
+      "headers": [],
+      "model": "demo"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "connection": "close",
+      "content-type": "application/json",
+      "date": "[redacted]",
+      "transfer-encoding": "chunked"
+    },
+    "body": "{\"choices\":[{\"finish_reason\":\"tool_calls\",\"message\":{\"role\":\"assistant\",\"content\":null,\"tool_calls\":[{\"id\":\"test_1\",\"type\":\"function\",\"function\":{\"name\":\"tests\",\"arguments\":\"{}\"}}]}}]}"
+  }
+}

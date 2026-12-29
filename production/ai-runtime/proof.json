@@ -1,0 +1,39 @@
+{
+  "version": "kujo 1.11.0",
+  "calls": [
+    "ai_message",
+    "ai_text",
+    "ai_image_url",
+    "ai_fit_context",
+    "ai_count_tokens",
+    "ai_request_hash",
+    "ai_chat",
+    "ai_stream_chat",
+    "ai_embedding",
+    "ai_tool_loop"
+  ],
+  "mode": "strict replay",
+  "runs": [
+    "blocks=2\nestimate=51\nfitted=16\ndropped=2\nsystem=Review the release.\nlatest=Ship it?\nhash=0dfb77ee05e29b0bdea600e2d1e868b5e8b9e60446f329f2ac2a9bfc3c38a8f4\nreply=hello from cassette\nvalid=true\ndelta=chunk one\ndelta=chunk two\nchunks=2\nvector=[0.5, 1, 2.25]\nloop=12 tests passed.\nsteps=2",
+    "blocks=2\nestimate=51\nfitted=16\ndropped=2\nsystem=Review the release.\nlatest=Ship it?\nhash=0dfb77ee05e29b0bdea600e2d1e868b5e8b9e60446f329f2ac2a9bfc3c38a8f4\nreply=hello from cassette\nvalid=true\ndelta=chunk one\ndelta=chunk two\nchunks=2\nvector=[0.5, 1, 2.25]\nloop=12 tests passed.\nsteps=2"
+  ],
+  "results": {
+    "blocks": "2",
+    "estimate": "51",
+    "fitted": "16",
+    "dropped": "2",
+    "system": "Review the release.",
+    "latest": "Ship it?",
+    "hash": "0dfb77ee05e29b0bdea600e2d1e868b5e8b9e60446f329f2ac2a9bfc3c38a8f4",
+    "reply": "hello from cassette",
+    "valid": "true",
+    "chunks": "2",
+    "vector": "[0.5, 1, 2.25]",
+    "loop": "12 tests passed.",
+    "steps": "2",
+    "deltas": [
+      "chunk one",
+      "chunk two"
+    ]
+  }
+}

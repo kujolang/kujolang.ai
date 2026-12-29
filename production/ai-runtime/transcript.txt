@@ -1,0 +1,19 @@
+Test your AI workflow twice. Pay for zero model calls.
+
+Kujo has AI functions built right into the language.
+
+Combine text and an image in a single message.
+
+Estimate the conversation size. Fifty-one tokens in this example.
+
+Fit it into thirty-two. Keep the instructions and latest question.
+
+Replay a chat response. Check its shape against a schema.
+
+Stream replies in chunks, or get an embedding vector.
+
+Pass a test result into the tool loop.
+
+Replay the same fixtures offline. Both runs match.
+
+AI, built into Kujo.

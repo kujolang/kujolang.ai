@@ -1,0 +1,73 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.03,
+      "text": "Test your AI workflow twice. Pay for zero model calls.",
+      "spoken": "Test your AI workflow twice. Pay for zero model calls."
+    },
+    {
+      "start": 4.08,
+      "end": 7.99,
+      "text": "Kujo has AI functions built right into the language.",
+      "spoken": "Koojo has AI functions built right into the language."
+    },
+    {
+      "start": 8.04,
+      "end": 11.96,
+      "text": "Combine text and an image in a single message.",
+      "spoken": "Combine text and an image in a single message."
+    },
+    {
+      "start": 12.03,
+      "end": 15.99,
+      "text": "Estimate the conversation size. Fifty-one tokens in this example.",
+      "spoken": "Estimate the conversation size. Fifty-one tokens in this example."
+    },
+    {
+      "start": 16.04,
+      "end": 19.99,
+      "text": "Fit it into thirty-two. Keep the instructions and latest question.",
+      "spoken": "Fit it into thirty-two. Keep the instructions and latest question."
+    },
+    {
+      "start": 20.04,
+      "end": 23.99,
+      "text": "Replay a chat response. Check its shape against a schema.",
+      "spoken": "Replay a chat response. Check its shape against a schema."
+    },
+    {
+      "start": 24.04,
+      "end": 27.99,
+      "text": "Stream replies in chunks, or get an embedding vector.",
+      "spoken": "Stream replies in chunks, or get an embedding vector."
+    },
+    {
+      "start": 28.04,
+      "end": 31.99,
+      "text": "Pass a test result into the tool loop.",
+      "spoken": "Pass a test result into the tool loop."
+    },
+    {
+      "start": 32.04,
+      "end": 35.99,
+      "text": "Replay the same fixtures offline. Both runs match.",
+      "spoken": "Replay the same fixtures offline. Both runs match."
+    },
+    {
+      "start": 36.04,
+      "end": 39.95,
+      "text": "AI, built into Kujo.",
+      "spoken": "AI, built into Koojo."
+    }
+  ]
+}

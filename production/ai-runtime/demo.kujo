@@ -1,0 +1,69 @@
+func emit(key, value) {
+    print(key + "=" + to_string(value))
+}
+
+let message := ai_message("user", [
+    ai_text("Review this release."),
+    ai_image_url("https://example.test/release.png", "low")
+])
+emit("blocks", len(message["content"]))
+
+let history := [
+    ai_message("system", "Review the release."),
+    ai_message("user", "Read the previous build notes and all the changes."),
+    ai_message("assistant", "The last build passed. The docs were updated."),
+    ai_message("user", "Ship it?")
+]
+let fit := ai_fit_context(history, 32)
+emit("estimate", ai_count_tokens(history))
+emit("fitted", fit["est_tokens"])
+emit("dropped", fit["dropped"])
+emit("system", fit["messages"][0]["content"])
+emit("latest", fit["messages"][1]["content"])
+
+let replay := {"mode": "strict", "dir": "fixtures"}
+let opts := {
+    "cassette": replay,
+    "endpoint": "http://127.0.0.1:1/v1/chat/completions",
+    "model": "gpt-replay"
+}
+emit("hash", ai_request_hash("Hello model", opts))
+let chat := ai_chat("Hello model", opts)
+match chat {
+    case Ok(reply): {
+        let schema := {"type": "object", "required": ["message"], "properties": {"message": {"type": "string"}}}
+        emit("reply", reply["message"])
+        emit("valid", json_schema_validate(reply, schema)["valid"])
+    }
+    case Err(error): { emit("error", error) }
+}
+func on_chunk(delta, raw) {
+    emit("delta", delta)
+    return true
+}
+let stream := ai_stream_chat("Stream please", opts, on_chunk)
+match stream {
+    case Ok(reply): { emit("chunks", len(reply["chunks"])) }
+    case Err(error): { emit("error", error) }
+}
+let embedding := ai_embedding("seed text", {
+    "cassette": replay,
+    "endpoint": "http://127.0.0.1:1/v1/embeddings",
+    "model": "embed-replay"
+})
+match embedding {
+    case Ok(reply): { emit("vector", reply["vector"]) }
+    case Err(error): { emit("error", error) }
+}
+let tools := {
+    "cassette": replay,
+    "endpoint": "http://127.0.0.1:38472/v1/chat/completions",
+    "model": "demo",
+    "tool_results": {"tests": "12 passed"}
+}
+let loop_result := ai_tool_loop("Check tests", tools)
+match loop_result {
+    case Ok(reply): { emit("loop", reply["message"])
+        emit("steps", reply["steps"]) }
+    case Err(error): { emit("error", error) }
+}

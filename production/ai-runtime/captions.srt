@@ -1,0 +1,47 @@
+1
+00:00:00,050 --> 00:00:03,997
+Test your AI workflow twice.
+Pay for zero model calls.
+
+2
+00:00:04,080 --> 00:00:07,522
+Kujo has AI functions built
+right into the language.
+
+3
+00:00:08,040 --> 00:00:11,238
+Combine text and an image
+in a single message.
+
+4
+00:00:12,030 --> 00:00:15,954
+Estimate the conversation size.
+Fifty-one tokens in this example.
+
+5
+00:00:16,040 --> 00:00:19,960
+Fit it into thirty-two.
+Keep the instructions and latest question.
+
+6
+00:00:20,040 --> 00:00:23,787
+Replay a chat response.
+Check its shape against a schema.
+
+7
+00:00:24,040 --> 00:00:27,617
+Stream replies in chunks,
+or get an embedding vector.
+
+8
+00:00:28,040 --> 00:00:30,323
+Pass a test result into the tool loop.
+
+9
+00:00:32,040 --> 00:00:35,801
+Replay the same fixtures offline.
+Both runs match.
+
+10
+00:00:36,040 --> 00:00:38,301
+AI, built into Kujo.
