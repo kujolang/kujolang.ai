@@ -1,0 +1,166 @@
+/// Chain of Command. Layout in 960 x 540 stage points, 24 frames a second.
+namespace bloodshot.chain
+
+priv const BLACK: ui.Color = ui.Color.srgb(9u8, 9u8, 9u8, 1.0)
+priv const WHITE: ui.Color = ui.Color.srgb(255u8, 255u8, 255u8, 1.0)
+
+priv fn enter(t: u64, delay: u64) -> f32 {
+    let q = 1.0 - bloodshot.ramp(t, bloodshot.ms(delay), bloodshot.ms(500))
+    q * q * q
+}
+
+priv fn portrait(mut stage: bloodshot.Stage, slot: u32, x: f32, y: f32, side: f32, travel: f32) {
+    let inset = side * travel * 0.12
+    let w = side - 2.0 * inset
+    stage.image(slot, ui.Rect.new(x + inset, y + inset, w, w), 1.0)
+}
+
+priv fn label(mut v: ui.View<bloodshot.PreviewMsg>, mut stage: bloodshot.Stage, key: str,
+              copy: str, x: f32, y: f32, size: f32, ink: ui.Color) {
+    stage.type_line(mut v, key, copy, x, y, bloodshot.TypeStyle.new(size, 16u8, ink))
+}
+
+priv fn line(mut v: ui.View<bloodshot.PreviewMsg>, mut stage: bloodshot.Stage, key: str,
+             copy: str, x: f32, y: f32, size: f32, ink: ui.Color, t: u64, delay: u64) {
+    if t >= bloodshot.ms(delay) {
+        label(mut v, mut stage, key, copy, x, y + 26.0 * enter(t, delay), size, ink)
+    }
+}
+
+priv fn bar(mut v: ui.View<bloodshot.PreviewMsg>, key: str, x: f32, y: f32, w: f32, h: f32, ink: ui.Color) {
+    let _ = bloodshot.draw_panel_spec(mut v, key, ui.Rect.new(x, y, w, h), bloodshot.PanelSpec { fill: ink })
+}
+
+priv fn role(mut v: ui.View<bloodshot.PreviewMsg>, mut stage: bloodshot.Stage,
+             t: u64, slot: u32, who: str, tag: str, a: str, b: str, note: str, light: bool) {
+    let ink = if light { BLACK } else { WHITE }
+    let paper = if light { WHITE } else { BLACK }
+    let slow = bloodshot.ramp(t, 0, bloodshot.ms(4000))
+    portrait(mut stage, slot, 556.0, 51.0, 360.0, enter(t, 0) + 0.19 * (1.0 - slow))
+    bar(mut v, "nameplate", 552.0, 425.0, 368.0, 65.0, ink)
+    label(mut v, mut stage, "role", who, 570.0, 440.0, 27.0, paper)
+    label(mut v, mut stage, "tag", tag, 44.0, 60.0, 26.0, ink)
+    line(mut v, mut stage, "a", a, 40.0, 171.0, 56.0, ink, t, 0)
+    line(mut v, mut stage, "b", b, 40.0, 242.0, 56.0, ink, t, 250)
+    line(mut v, mut stage, "note", note, 44.0, 431.0, 30.0, ink, t, 875)
+}
+
+priv fn orders(mut v: ui.View<bloodshot.PreviewMsg>, mut stage: bloodshot.Stage, t: u64, repeat_order: bool) {
+    let tag = if repeat_order { "TEST 01  /  REPEATED EVENT" } else { "TEST 02  /  DISTINCT ORDERS" }
+    label(mut v, mut stage, "tag", tag, 44.0, 49.0, 28.0, BLACK)
+    for k in 0..2 {
+        let id = if k == 0 || repeat_order { "A17    CAP    ADA" } else { "B24    CAP    SAM" }
+        let x = 44.0 + 46.0 * enter(t, 250 * k)
+        let y = 134.0 + 107.0 * k.to_f32()
+        bar(mut v, "row$k", x, y, 580.0, 94.0, BLACK)
+        label(mut v, mut stage, "id$k", id, x + 24.0, y + 17.0, 45.0, WHITE)
+    }
+    line(mut v, mut stage, "number", "1", 730.0, 93.0, 168.0, BLACK, t, 500)
+    line(mut v, mut stage, "unit", "shipment", 697.0, 288.0, 36.0, BLACK, t, 500)
+    let expected = if repeat_order { "Expected 1. Got 1." } else { "Expected 2. Got 1." }
+    let result = if repeat_order { "PASS" } else { "FAIL" }
+    line(mut v, mut stage, "expected", expected, 44.0, 409.0, 45.0, BLACK, t, 875)
+    line(mut v, mut stage, "result", result, 683.0, 380.0, 88.0, BLACK, t, 1250)
+}
+
+@derive(Copy)
+pub struct Cast { pub count: u64 }
+
+impl bloodshot.Painter for Cast {
+    fn draw(r: Cast, sample: bloodshot.Sample, mut stage: bloodshot.Stage, mut v: ui.View<bloodshot.PreviewMsg>) {
+        let shot = sample.t_ns / bloodshot.ms(4000)
+        let t = sample.t_ns % bloodshot.ms(4000)
+        let light = shot >= 3 && shot % 2 == 1
+        let paper = if light { WHITE } else { BLACK }
+        let root = v.style(ui.Style { bg: .Some(paper) })
+        v.stack("root", ui.Box { style: root, w: ui.Sizing.Fill, h: ui.Sizing.Fill }) { mut v =>
+            if shot == 0 {
+                label(mut v, mut stage, "tag", "KUJO  /  AGENTS", 44.0, 60.0, 26.0, WHITE)
+                line(mut v, mut stage, "a", "\"Fixed.\"", 40.0, 162.0, 86.0, WHITE, t, 0)
+                line(mut v, mut stage, "b", "Who checked?", 40.0, 287.0, 58.0, WHITE, t, 750)
+                for j in 0..4 {
+                    let slot = if j == 0 { 9u32 } else if j == 1 { 14u32 } else if j == 2 { 24u32 } else { 18u32 }
+                    portrait(mut stage, slot, 516.0 + 206.0 * (j % 2).to_f32(), 68.0 + 206.0 * (j / 2).to_f32(), 196.0, enter(t, 125 * j))
+                }
+            } else if shot == 1 {
+                label(mut v, mut stage, "n", "28", 31.0, 115.0, 150.0, WHITE)
+                label(mut v, mut stage, "roles", "roles", 44.0, 300.0, 46.0, WHITE)
+                label(mut v, mut stage, "layers", "6 layers", 44.0, 370.0, 30.0, WHITE)
+                for j in 0..r.count {
+                    let x = 259.0 + (j % 7).to_f32() * 96.0
+                    let y = 80.0 + (j / 7).to_f32() * 96.0
+                    let q = enter(t, 42 * j)
+                    stage.image(j.to_u32() + 1u32, ui.Rect.new(x, y + 32.0 * q, 89.0, 89.0), 1.0 - q)
+                }
+            } else if shot == 2 {
+                role(mut v, mut stage, t, 1u32, "General Commander", "DEMO  /  SHIP-42", "Stop duplicate", "shipments.", "Assign the bug", light)
+            } else if shot == 3 {
+                role(mut v, mut stage, t, 6u32, "Spec Writer", "ACCEPTANCE RULE", "One order.", "One shipment.", "order_id", light)
+            } else if shot == 4 {
+                role(mut v, mut stage, t, 9u32, "Core Developer", "PATCH 01", "Group by", "product.", "key = event[\"product\"]", light)
+            } else if shot == 5 || shot == 7 {
+                orders(mut v, mut stage, t, shot == 5)
+            } else if shot == 6 {
+                role(mut v, mut stage, t, 14u32, "Code Reviewer", "MISSING CASE", "Same product.", "Two buyers?", "Ada  /  Sam", light)
+            } else if shot == 8 {
+                role(mut v, mut stage, t, 9u32, "Core Developer", "PATCH 02", "Group by", "order ID.", "key = event[\"order_id\"]", light)
+            } else if shot == 9 {
+                role(mut v, mut stage, t, 24u32, "Test Runner", "RETEST  /  LOCAL KUJO", "1 of 1   PASS", "2 of 2   PASS", "Both cases pass", light)
+            } else if shot == 10 {
+                role(mut v, mut stage, t, 18u32, "Release Verifier", "HANDOFF  /  08", "2 checks", "passed.", "next_owner: human", light)
+            } else {
+                portrait(mut stage, 29u32, 240.0, 115.0, 155.0, enter(t, 0))
+                line(mut v, mut stage, "name", "Kujo", 436.0, 116.0, 114.0, BLACK, t, 125)
+                line(mut v, mut stage, "title", "Chain of Command", 244.0, 311.0, 48.0, BLACK, t, 375)
+                line(mut v, mut stage, "url", "agents.kujolang.ai", 303.0, 399.0, 32.0, BLACK, t, 625)
+            }
+        }
+    }
+}
+
+priv fn film() -> bloodshot.Scene<Cast> fails { bloodshot.Error } {
+    let seq = bloodshot.Seq.new()
+    let end = bloodshot.ms(48000)
+    let cuts: Vec<u64> = []
+    for i in 0..12 {
+        let time = bloodshot.ms(i * 4000)
+        if i > 0 { cuts.push(time) }
+        // Hard text reveals land on the same frames as the GSAP visibility keys.
+        if i == 0 {
+            cuts.push(time + bloodshot.ms(750))
+        } else if i == 5 || i == 7 {
+            cuts.push(time + bloodshot.ms(500))
+            cuts.push(time + bloodshot.ms(875))
+            cuts.push(time + bloodshot.ms(1250))
+        } else if i == 11 {
+            cuts.push(time + bloodshot.ms(125))
+            cuts.push(time + bloodshot.ms(375))
+            cuts.push(time + bloodshot.ms(625))
+        } else if i != 1 {
+            cuts.push(time + bloodshot.ms(250))
+            cuts.push(time + bloodshot.ms(875))
+        }
+        seq.seek(time)
+        let _ = seq.beat("Shot$i")
+    }
+    seq.seek(end)
+    let images: Vec<bloodshot.ImageSpec> = []
+    for i in 1..30 {
+        images.push(bloodshot.ImageSpec { slot: i.to_u32(), path: "chain/${i}.png" })
+    }
+    bloodshot.Scene<Cast> {
+        title: "Chain of Command", duration_ns: end, tl: seq.compile_timeline()?
+        spec: bloodshot.CanvasSpec { fps: bloodshot.Fps(24u32), ..bloodshot.CanvasSpec.hd1080p60() }
+        rig: Cast { count: 28 }
+        fonts: [bloodshot.FontSpec { slot: 16u8, spec: "chain/mono.otf" }]
+        images: move images, cuts: move cuts, auto_glide: true, audio: []
+    }
+}
+
+pub fn main() -> u8 {
+    provide { bloodshot.FilmHost } {
+        try { bloodshot.run_cli(film()?) } catch {
+            e => { std.sys.Stdio.eprintln(e.detail); 1u8 }
+        }
+    }
+}
