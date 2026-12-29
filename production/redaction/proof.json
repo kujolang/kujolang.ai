@@ -1,0 +1,55 @@
+{
+  "matched": true,
+  "checks": [
+    false,
+    false,
+    false
+  ],
+  "config": {
+    "agent": {
+      "api_key": "***"
+    },
+    "job": "review-42"
+  },
+  "error": {
+    "body_excerpt": "{\"error\":{\"message\":\"Review unavailable for [redacted]\",\"code\":\"busy\"}}",
+    "http_status": 503,
+    "kind": "http_error",
+    "message": "ai_chat failed with HTTP status 503: {\"error\":{\"message\":\"Review unavailable for [redacted]\",\"code\":\"busy\"}}",
+    "provider_code": "busy",
+    "retry_after_ms": null
+  },
+  "cassette": {
+    "_cassette_version": 1,
+    "request_meta": {
+      "hash": "cd98f3ed448f194e066b5da1d8e0db09f45b318a04f102ff715d466bf2722186",
+      "surface": "ai_chat",
+      "endpoint": "http://127.0.0.1:38683/v1/chat/completions",
+      "model": "local-fixture",
+      "normalized": {
+        "_hash_version": 1,
+        "body": {
+          "messages": [
+            {
+              "content": "Review the cart diff.",
+              "role": "user"
+            }
+          ],
+          "model": "local-fixture"
+        },
+        "endpoint": "http://127.0.0.1:38683/v1/chat/completions",
+        "headers": [],
+        "model": "local-fixture"
+      }
+    },
+    "response": {
+      "status": 503,
+      "headers": {
+        "connection": "close",
+        "content-length": "78",
+        "content-type": "application/json"
+      },
+      "body": "{\"error\":{\"message\":\"Review unavailable for [redacted]\",\"code\":\"busy\"}}"
+    }
+  }
+}

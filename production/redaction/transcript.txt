@@ -1,0 +1,19 @@
+Debug a failed agent run without printing your key.
+
+Watch what happens when a server echoes it back.
+
+We wrapped a fake key with Kujo’s secret function.
+
+Log the nested config. Three stars.
+
+The local server still receives the key.
+
+Then it echoes that key in an error.
+
+Kujo redacts the key. The error code stays.
+
+Even the recorded response masks it.
+
+Three outputs checked. Zero copies of the test key.
+
+Kujo. Keep the clues.

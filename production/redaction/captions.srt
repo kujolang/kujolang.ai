@@ -1,0 +1,44 @@
+1
+00:00:00,030 --> 00:00:03,285
+Debug a failed agent run
+without printing your key.
+
+2
+00:00:04,030 --> 00:00:06,772
+Watch what happens when
+a server echoes it back.
+
+3
+00:00:08,030 --> 00:00:11,215
+We wrapped a fake key with
+Kujo’s secret function.
+
+4
+00:00:12,030 --> 00:00:14,803
+Log the nested config. Three stars.
+
+5
+00:00:16,030 --> 00:00:18,548
+The local server still receives the key.
+
+6
+00:00:20,030 --> 00:00:22,498
+Then it echoes that key in an error.
+
+7
+00:00:24,030 --> 00:00:27,377
+Kujo redacts the key.
+The error code stays.
+
+8
+00:00:28,030 --> 00:00:30,494
+Even the recorded response masks it.
+
+9
+00:00:32,030 --> 00:00:35,474
+Three outputs checked.
+Zero copies of the test key.
+
+10
+00:00:36,030 --> 00:00:38,122
+Kujo. Keep the clues.

@@ -1,0 +1,16 @@
+// The harness provides a fake marker, never a real provider credential.
+let key := secret(env_required("DEMO_MARKER"))
+let config := {"job":"review-42", "agent":{"api_key":key}}
+print(to_json(config))
+
+let result := ai_chat("Review the cart diff.", {
+    "endpoint":"http://127.0.0.1:38683/v1/chat/completions",
+    "model":"local-fixture",
+    "api_key":key,
+    "structured_errors":true,
+    "cassette":{"mode":"record","dir":"tapes"}
+})
+match result {
+    case Ok(response): { print(to_json(response)) }
+    case Err(error): { print(to_json(error)) }
+}

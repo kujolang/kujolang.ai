@@ -1,0 +1,73 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.03,
+      "end": 3.98,
+      "text": "Debug a failed agent run without printing your key.",
+      "spoken": "Debug a failed agent run without printing your key."
+    },
+    {
+      "start": 4.03,
+      "end": 7.98,
+      "text": "Watch what happens when a server echoes it back.",
+      "spoken": "Watch what happens when a server echoes it back."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "We wrapped a fake key with Kujo’s secret function.",
+      "spoken": "We wrapped a fake key with Koo-Joe’s secret function."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Log the nested config. Three stars.",
+      "spoken": "Log the nested config. Three stars."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "The local server still receives the key.",
+      "spoken": "The local server still receives the key."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "Then it echoes that key in an error.",
+      "spoken": "Then it echoes that key in an error."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "Kujo redacts the key. The error code stays.",
+      "spoken": "Koo-Joe redacts the key. The error code stays."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Even the recorded response masks it.",
+      "spoken": "Even the recorded response masks it."
+    },
+    {
+      "start": 32.03,
+      "end": 35.98,
+      "text": "Three outputs checked. Zero copies of the test key.",
+      "spoken": "Three outputs checked. Zero copies of the test key."
+    },
+    {
+      "start": 36.03,
+      "end": 39.98,
+      "text": "Kujo. Keep the clues.",
+      "spoken": "Koo-Joe. Keep the clues."
+    }
+  ]
+}
