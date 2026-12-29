@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.04,
+      "end": 4.24,
+      "text": "You asked for a typo fix. Why did a dependency change?",
+      "spoken": "You asked for a typo fix. Why did a dependency change?"
+    },
+    {
+      "start": 4.34,
+      "end": 8.5,
+      "text": "In Grok Build, ask your agent to review the changes with Kujo.",
+      "spoken": "In Grok Build, ask your agent to review the changes with Koojo."
+    },
+    {
+      "start": 8.6,
+      "end": 12.54,
+      "text": "PatchBrief counted three files. ChangeBucket confirmed it.",
+      "spoken": "Patch Brief counted three files. Change Bucket confirmed it."
+    },
+    {
+      "start": 12.64,
+      "end": 16.72,
+      "text": "Git shows the readme, the package manifest, and the lockfile.",
+      "spoken": "Git shows the readme, the package manifest, and the lockfile."
+    },
+    {
+      "start": 16.82,
+      "end": 20.73,
+      "text": "The dependency jumped from version one to version two.",
+      "spoken": "The dependency jumped from version one to version two."
+    },
+    {
+      "start": 20.83,
+      "end": 24.65,
+      "text": "We restore both package files and run the review again.",
+      "spoken": "We restore both package files and run the review again."
+    },
+    {
+      "start": 24.75,
+      "end": 28.61,
+      "text": "One file. One typo. Two receipts.",
+      "spoken": "One file. One typo. Two receipts."
+    },
+    {
+      "start": 28.71,
+      "end": 31.96,
+      "text": "Kujo for Grok Build. Review before commit.",
+      "spoken": "Koojo for Grok Build. Review before commit."
+    }
+  ]
+}

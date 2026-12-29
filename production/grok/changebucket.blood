@@ -1,0 +1,61 @@
+/// One printed cell per added line. The last cell triggers the resolving tick.
+namespace bloodshot.changebucket
+
+priv const BG: ui.Color = ui.Color.srgb(255u8, 255u8, 255u8, 1.0)
+priv const PAPER: ui.Color = ui.Color.srgb(0u8, 0u8, 0u8, 1.0)
+priv const INK: ui.Color = ui.Color.srgb(0u8, 0u8, 0u8, 1.0)
+priv const GRAPHITE: ui.Color = ui.Color.srgb(78u8, 78u8, 78u8, 1.0)
+priv const DIM: ui.Color = ui.Color.srgb(236u8, 236u8, 236u8, 1.0)
+
+priv fn panel(mut v: ui.View<bloodshot.PreviewMsg>, key: str, x: f32, y: f32, w: f32, h: f32, ink: ui.Color) {
+    let _ = bloodshot.draw_panel_spec(mut v, key, ui.Rect.new(x, y, w, h), bloodshot.PanelSpec { fill: ink })
+}
+
+@derive(Copy)
+pub struct Index { pub left: f32 }
+
+impl bloodshot.Painter for Index {
+    fn draw(r: Index, sample: bloodshot.Sample, mut stage: bloodshot.Stage, mut v: ui.View<bloodshot.PreviewMsg>) {
+        let t = sample.t_ns
+        let root = v.style(ui.Style { bg: .Some(BG) })
+        v.stack("root", ui.Box { style: root, w: ui.Sizing.Fill, h: ui.Sizing.Fill }) { mut v =>
+            let u = bloodshot.ramp(t, bloodshot.ms(0), bloodshot.ms(2700))
+            let count = 71.0 * (1.0 - (1.0 - u) * (1.0 - u))
+            for i in 0..71 {
+                let x = r.left + (i % 12).to_f32() * 38.0
+                let y = 202.0 + (i / 12).to_f32() * 39.0
+                let active = i.to_f32() + 0.5 <= count
+                let color = if active { INK } else { DIM }
+                panel(mut v, "cell$i", x, y, 31.0, 31.0, color)
+                let mark = if active { BG } else { DIM }
+                panel(mut v, "h$i", x + 8.0, y + 14.0, 15.0, 3.0, mark)
+                panel(mut v, "v$i", x + 14.0, y + 8.0, 3.0, 15.0, mark)
+            }
+        }
+    }
+}
+priv fn index_scene() -> bloodshot.Scene<Index> needs { std.sys.Fs, bloodshot.TextHost } fails { bloodshot.Error } {
+    let seq = bloodshot.Seq.new()
+    let _ = seq.beat("Tally")
+    let end = bloodshot.ms(5000)
+    seq.seek(end)
+    let track = audio.sfx.Track.new(end, 48000u32)
+    track.add_harmonic_tick(0.24, 494.0, -0.25, -17.0)
+    track.add_anticipation_riser(2.5, 1.0, -24.0)
+    track.add_harmonic_tick(2.5, 740.0, 0.22, -15.0)
+    let path = "target/changebucket.wav"
+    bloodshot.write_wav_i16(path, track.master_clean(-21.5, -2.5))?
+    bloodshot.Scene<Index> {
+        title: "ChangeBucket", duration_ns: end, tl: seq.compile_timeline()?
+        spec: bloodshot.CanvasSpec { fps: bloodshot.Fps(24u32), ..bloodshot.CanvasSpec.hd1080p60() }
+        rig: Index { left: 448.0 }
+        audio: [bloodshot.AudioClip.single(path)]
+    }
+}
+pub fn main() -> u8 {
+    provide { bloodshot.FilmHost } {
+        try { bloodshot.run_cli(index_scene()?) } catch {
+            e => { std.sys.Stdio.eprintln(e.detail); 1u8 }
+        }
+    }
+}

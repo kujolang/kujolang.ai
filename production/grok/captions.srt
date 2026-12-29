@@ -1,0 +1,37 @@
+1
+00:00:00,040 --> 00:00:03,941
+You asked for a typo fix.
+Why did a dependency change?
+
+2
+00:00:04,340 --> 00:00:08,188
+In Grok Build, ask your agent to
+review the changes with Kujo.
+
+3
+00:00:08,600 --> 00:00:12,307
+PatchBrief counted three files.
+ChangeBucket confirmed it.
+
+4
+00:00:12,640 --> 00:00:16,645
+Git shows the readme, the package
+manifest, and the lockfile.
+
+5
+00:00:16,820 --> 00:00:20,340
+The dependency jumped from
+version one to version two.
+
+6
+00:00:20,830 --> 00:00:24,224
+We restore both package files
+and run the review again.
+
+7
+00:00:24,750 --> 00:00:28,522
+One file. One typo. Two receipts.
+
+8
+00:00:28,710 --> 00:00:31,927
+Kujo for Grok Build. Review before commit.
