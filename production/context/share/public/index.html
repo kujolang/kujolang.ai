@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kujo AI Context</title>
+  <meta
+    name="description"
+    content="Explore nine context budgets for the same 128-message conversation with Kujo."
+  />
+  <meta
+    property="og:image"
+    content="https://kujo-context-111.devio-digital.workers.dev/poster-mono.jpg"
+  />
+  <style>
+    * {
+      font-synthesis: none;
+    }
+    b,
+    strong {
+      font-weight: 400;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    @font-face {
+      font-family: "Departure Mono";
+      src: url(DepartureMono-Regular.woff2) format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+    body {
+      margin: 0;
+      background: white;
+      color: black;
+      font:
+        16px/1.5 "Departure Mono",
+        monospace;
+    }
+    main {
+      width: min(92vw, 1160px, 132vh);
+      margin: 4vh auto;
+    }
+    header,
+    footer,
+    h1 {
+      display: flex;
+      gap: 1em;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    h1 {
+      font-size: clamp(20px, 3vw, 30px);
+      font-weight: 400;
+      gap: 0.55em;
+      margin-right: auto;
+    }
+    video {
+      width: 100%;
+      aspect-ratio: 16/9;
+      display: block;
+      background: white;
+      border-block: 2px solid black;
+    }
+    video::cue {
+      font-family: "Departure Mono", monospace;
+      color: white;
+      background: black;
+    }
+    footer {
+      margin-top: 1.4em;
+    }
+    span {
+      margin-right: auto;
+    }
+    a {
+      color: black;
+      text-underline-offset: 5px;
+    }
+    header a,
+    a[download] {
+      background: black;
+      color: white;
+      padding: 0.45em 0.85em;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 1em 0;
+      border-bottom: 2px solid;
+    }
+    h2 {
+      font-size: 1.3em;
+      font-weight: 400;
+    }
+    button {
+      border: 2px solid;
+      font: inherit;
+      background: white;
+      color: black;
+      padding: 0.55em 0.8em;
+      margin: 0 0.7em 0.6em 0;
+      cursor: pointer;
+    }
+    button:hover,
+    button:focus-visible {
+      background: black;
+      color: white;
+      border-color: black;
+    }
+    pre {
+      font: inherit;
+      font-size: clamp(13px, 3.3vw, 25px);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      padding: 1em;
+      background: #111;
+      color: white;
+    }
+    button[aria-pressed="true"] {
+      background: black;
+      color: white;
+    }
+    #grid {
+      display: grid;
+      grid-template-columns: repeat(16, 1fr);
+      gap: clamp(3px, 0.5vw, 8px);
+      margin: 1.4em 0;
+    }
+    #grid i {
+      aspect-ratio: 2;
+      background: #e6e6e6;
+    }
+    #grid .kept {
+      background: #111;
+    }
+    #grid .pinned {
+      background: white;
+      outline: 2px solid black;
+      outline-offset: -2px;
+    }
+    #result {
+      font-size: clamp(16px, 2.4vw, 28px);
+    }
+    #sample {
+      font-size: clamp(13px, 2vw, 21px);
+    }
+  </style>
+  <main>
+    <header>
+      <h1><img src="K.svg" width="36" height="36" alt="" />Kujo AI Context</h1>
+      <a href="https://kujolang.ai/ecosystem/kujo/">Explore Kujo</a>
+    </header>
+    <video
+      controls
+      playsinline
+      preload="metadata"
+      poster="poster-mono.jpg"
+      src="Context.mp4"
+      aria-label="Kujo AI Context"
+    >
+      <track kind="captions" src="captions.vtt" srclang="en" label="English" />
+    </video>
+    <footer>
+      <span>00:40 · 1080p · English CC</span
+      ><a href="transcript.txt">Transcript</a
+      ><a download href="Context.mp4">Download MP4</a>
+    </footer>
+    <section>
+      <h2>128 messages. How many would you keep?</h2>
+      <button data-time="8">Estimate</button
+      ><button data-time="12">Fit the context</button
+      ><button data-time="20">Compare</button
+      ><button data-time="28">What stays?</button
+      ><button data-time="32">Too small</button>
+      <p>
+        We ran the same sample release conversation through Kujo 1.11.0 at nine
+        token budgets. Choose a budget to see the recorded result. The 80%
+        reduction is rounded from 2,543 to 503 estimated tokens in this example.
+        Provider counts and billing can differ.
+      </p>
+      <h2>Choose a token budget</h2>
+      <div id="budgets"></div>
+      <div aria-live="polite">
+        <p id="result"></p>
+        <div id="grid" aria-hidden="true"></div>
+        <p>
+          Outlined cells mark the system rule and latest user message. Black
+          cells are other messages kept. Gray cells are older messages dropped.
+        </p>
+        <pre id="sample"></pre>
+        <p id="decision"></p>
+      </div>
+      <h2>Run the example locally</h2>
+      <p>
+        Extract the ZIP and run <code>kujo run demo.kujo</code>. No model call
+        or API key is needed. The sample agent stops when the required messages
+        exceed the budget. Keeping an approval rule in context does not enforce
+        it.
+      </p>
+      <footer>
+        <a href="Context.zip" download>Download Kujo demo</a
+        ><a href="proof.json">Nine recorded runs</a
+        ><a href="https://github.com/kujolang/kujo">Get Kujo</a>
+      </footer>
+    </section>
+  </main>
+  <script>
+    fetch("proof.json")
+      .then((r) => r.json())
+      .then((data) => {
+        const budgets = document.querySelector("#budgets");
+        for (const row of data) {
+          const b = document.createElement("button");
+          b.dataset.step = row.budget;
+          b.textContent = row.budget;
+          budgets.append(b);
+          b.onclick = () => {
+            document.querySelector("#result").textContent =
+              row.after +
+              " estimated tokens · " +
+              row.kept +
+              " kept · " +
+              row.dropped +
+              " dropped";
+            const grid = document.querySelector("#grid");
+            grid.replaceChildren();
+            for (let i = 0; i < row.count; i++) {
+              const cell = document.createElement("i");
+              cell.className =
+                i === 0 || i === row.count - 1
+                  ? "pinned"
+                  : i > row.dropped
+                    ? "kept"
+                    : "";
+              grid.append(cell);
+            }
+            document.querySelector("#sample").textContent = [
+              "ai_fit_context(history, " + row.budget + ")",
+              "fits: " + row.fits,
+              "",
+              "SYSTEM   " + row.first.content,
+              "USER     " + row.last.content,
+            ].join("\n");
+            document.querySelector("#decision").textContent = row.fits
+              ? "The sample agent can review the retained context. Check for important details in the dropped history."
+              : "STOP · The two required messages need 23 estimated tokens. Kujo returns fits: false and the sample agent stops.";
+            for (const btn of budgets.children)
+              btn.setAttribute("aria-pressed", String(b === btn));
+          };
+        }
+        budgets.querySelector('[data-step="512"]').click();
+      });
+    const video = document.querySelector("video");
+    for (const button of document.querySelectorAll("button[data-time]"))
+      button.onclick = () => {
+        video.currentTime = Number(button.dataset.time);
+        video.play();
+      };
+  </script>
+</html>

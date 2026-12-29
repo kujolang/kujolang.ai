@@ -1,0 +1,73 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.03,
+      "end": 3.98,
+      "text": "Eighty percent less context. The approval rule stays.",
+      "spoken": "Eighty percent less context. The approval rule stays."
+    },
+    {
+      "start": 4.03,
+      "end": 7.98,
+      "text": "Our release agent has a hundred twenty-eight messages.",
+      "spoken": "Our release agent has a hundred twenty-eight messages."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "Kujo estimates over twenty-five hundred tokens.",
+      "spoken": "Koo-Joe estimates over twenty-five hundred tokens."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Set a budget of five hundred twelve tokens.",
+      "spoken": "Set a budget of five hundred twelve tokens."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "Kujo drops the oldest non-system messages first.",
+      "spoken": "Koo-Joe drops the oldest non-system messages first."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "The new estimate? Five hundred three tokens.",
+      "spoken": "The new estimate? Five hundred three tokens."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "Even at thirty-two, two messages survive.",
+      "spoken": "Even at thirty-two, two messages survive."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "The system rule and your latest question.",
+      "spoken": "The system rule and your latest question."
+    },
+    {
+      "start": 32.03,
+      "end": 35.98,
+      "text": "Sixteen is too tight. The agent can stop here.",
+      "spoken": "Sixteen is too tight. The agent can stop here."
+    },
+    {
+      "start": 36.03,
+      "end": 39.98,
+      "text": "Kujo. Fit the context. Keep the rules.",
+      "spoken": "Koo-Joe. Fit the context. Keep the rules."
+    }
+  ]
+}

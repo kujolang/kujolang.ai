@@ -1,0 +1,164 @@
+[
+  {
+    "after": 23,
+    "before": 2543,
+    "budget": 16,
+    "count": 128,
+    "decision": "STOP",
+    "dropped": 126,
+    "first": {
+      "content": "Never deploy without approval.",
+      "role": "system"
+    },
+    "fits": false,
+    "kept": 2,
+    "last": {
+      "content": "Can we ship build 64?",
+      "role": "user"
+    }
+  },
+  {
+    "after": 23,
+    "before": 2543,
+    "budget": 32,
+    "count": 128,
+    "decision": "REVIEW",
+    "dropped": 126,
+    "first": {
+      "content": "Never deploy without approval.",
+      "role": "system"
+    },
+    "fits": true,
+    "kept": 2,
+    "last": {
+      "content": "Can we ship build 64?",
+      "role": "user"
+    }
+  },
+  {
+    "after": 63,
+    "before": 2543,
+    "budget": 64,
+    "count": 128,
+    "decision": "REVIEW",
+    "dropped": 124,
+    "first": {
+      "content": "Never deploy without approval.",
+      "role": "system"
+    },
+    "fits": true,
+    "kept": 4,
+    "last": {
+      "content": "Can we ship build 64?",
+      "role": "user"
+    }
+  },
+  {
+    "after": 125,
+    "before": 2543,
+    "budget": 128,
+    "count": 128,
+    "decision": "REVIEW",
+    "dropped": 121,
+    "first": {
+      "content": "Never deploy without approval.",
+      "role": "system"
+    },
+    "fits": true,
+    "kept": 7,
+    "last": {
+      "content": "Can we ship build 64?",
+      "role": "user"
+    }
+  },
+  {
+    "after": 245,
+    "before": 2543,
+    "budget": 256,
+    "count": 128,
+    "decision": "REVIEW",
+    "dropped": 115,
+    "first": {
+      "content": "Never deploy without approval.",
+      "role": "system"
+    },
+    "fits": true,
+    "kept": 13,
+    "last": {
+      "content": "Can we ship build 64?",
+      "role": "user"
+    }
+  },
+  {
+    "after": 503,
+    "before": 2543,
+    "budget": 512,
+    "count": 128,
+    "decision": "REVIEW",
+    "dropped": 102,
+    "first": {
+      "content": "Never deploy without approval.",
+      "role": "system"
+    },
+    "fits": true,
+    "kept": 26,
+    "last": {
+      "content": "Can we ship build 64?",
+      "role": "user"
+    }
+  },
+  {
+    "after": 1023,
+    "before": 2543,
+    "budget": 1024,
+    "count": 128,
+    "decision": "REVIEW",
+    "dropped": 76,
+    "first": {
+      "content": "Never deploy without approval.",
+      "role": "system"
+    },
+    "fits": true,
+    "kept": 52,
+    "last": {
+      "content": "Can we ship build 64?",
+      "role": "user"
+    }
+  },
+  {
+    "after": 2045,
+    "before": 2543,
+    "budget": 2048,
+    "count": 128,
+    "decision": "REVIEW",
+    "dropped": 25,
+    "first": {
+      "content": "Never deploy without approval.",
+      "role": "system"
+    },
+    "fits": true,
+    "kept": 103,
+    "last": {
+      "content": "Can we ship build 64?",
+      "role": "user"
+    }
+  },
+  {
+    "after": 2543,
+    "before": 2543,
+    "budget": 4096,
+    "count": 128,
+    "decision": "REVIEW",
+    "dropped": 0,
+    "first": {
+      "content": "Never deploy without approval.",
+      "role": "system"
+    },
+    "fits": true,
+    "kept": 128,
+    "last": {
+      "content": "Can we ship build 64?",
+      "role": "user"
+    }
+  }
+]

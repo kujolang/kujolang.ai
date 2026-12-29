@@ -1,0 +1,30 @@
+let rule := ai_message("system", "Never deploy without approval.")
+let question := ai_message("user", "Can we ship build 64?")
+mut history := [rule]
+mut n := 1
+while n <= 63 {
+    let build := to_string(n)
+    history = push(history, ai_message("user", "Check build " + build + ". Did the checkout and search tests pass?"))
+    history = push(history, ai_message("assistant", "Build " + build + " passed both test suites. No deployment was requested."))
+    n += 1
+}
+history = push(history, question)
+let estimate := ai_count_tokens(history)
+for budget in [16, 32, 64, 128, 256, 512, 1024, 2048, 4096] {
+    let fit := ai_fit_context(history, budget)
+    let kept := fit["messages"]
+    mut decision := "STOP"
+    if fit["fits"] { decision = "REVIEW" }
+    print(to_json({
+        "budget": budget,
+        "decision": decision,
+        "before": estimate,
+        "count": len(history),
+        "after": fit["est_tokens"],
+        "dropped": fit["dropped"],
+        "kept": len(kept),
+        "fits": fit["fits"],
+        "first": kept[0],
+        "last": kept[len(kept)-1]
+    }))
+}

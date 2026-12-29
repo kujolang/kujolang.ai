@@ -1,0 +1,46 @@
+1
+00:00:00,030 --> 00:00:03,952
+Eighty percent less context.
+The approval rule stays.
+
+2
+00:00:04,030 --> 00:00:07,459
+Our release agent has a
+hundred twenty-eight messages.
+
+3
+00:00:08,030 --> 00:00:11,427
+Kujo estimates over
+twenty-five hundred tokens.
+
+4
+00:00:12,030 --> 00:00:14,763
+Set a budget of five
+hundred twelve tokens.
+
+5
+00:00:16,030 --> 00:00:19,401
+Kujo drops the oldest
+non-system messages first.
+
+6
+00:00:20,030 --> 00:00:23,164
+The new estimate?
+Five hundred three tokens.
+
+7
+00:00:24,030 --> 00:00:27,175
+Even at thirty-two, two messages survive.
+
+8
+00:00:28,030 --> 00:00:30,652
+The system rule and your latest question.
+
+9
+00:00:32,030 --> 00:00:35,291
+Sixteen is too tight.
+The agent can stop here.
+
+10
+00:00:36,030 --> 00:00:39,466
+Kujo. Fit the context. Keep the rules.
