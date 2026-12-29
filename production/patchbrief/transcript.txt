@@ -1,0 +1,17 @@
+The fix is staged. The test is about to get left behind.
+
+Fifty dollars should qualify for free shipping.
+
+Git shows one staged file. The shipping rule.
+
+Your agent runs PatchBrief across the whole working tree.
+
+Two files. Compare the lists. There’s the missing test.
+
+PatchBrief suggests a test command. Your agent runs it.
+
+The test passes. Now stage it alongside the fix.
+
+Hand reviewers both files and a checklist.
+
+PatchBrief. Built with Kujo.

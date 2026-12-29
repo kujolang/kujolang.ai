@@ -1,0 +1,67 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.04,
+      "text": "The fix is staged. The test is about to get left behind.",
+      "spoken": "The fix is staged. The test is about to get left behind."
+    },
+    {
+      "start": 4.09,
+      "end": 7.98,
+      "text": "Fifty dollars should qualify for free shipping.",
+      "spoken": "Fifty dollars should qualify for free shipping."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "Git shows one staged file. The shipping rule.",
+      "spoken": "Git shows one staged file. The shipping rule."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Your agent runs PatchBrief across the whole working tree.",
+      "spoken": "Your agent runs Patch Brief across the whole working tree."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "Two files. Compare the lists. There’s the missing test.",
+      "spoken": "Two files. Compare the lists. There’s the missing test."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "PatchBrief suggests a test command. Your agent runs it.",
+      "spoken": "Patch Brief suggests a test command. Your agent runs it."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "The test passes. Now stage it alongside the fix.",
+      "spoken": "The test passes. Now stage it alongside the fix."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Hand reviewers both files and a checklist.",
+      "spoken": "Hand reviewers both files and a checklist."
+    },
+    {
+      "start": 32.03,
+      "end": 35.97,
+      "text": "PatchBrief. Built with Kujo.",
+      "spoken": "Patch Brief. Built with Koojo."
+    }
+  ]
+}

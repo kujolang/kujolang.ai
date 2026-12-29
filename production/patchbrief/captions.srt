@@ -1,0 +1,42 @@
+1
+00:00:00,050 --> 00:00:04,016
+The fix is staged.
+The test is about to get left behind.
+
+2
+00:00:04,090 --> 00:00:06,950
+Fifty dollars should
+qualify for free shipping.
+
+3
+00:00:08,030 --> 00:00:11,466
+Git shows one staged file.
+The shipping rule.
+
+4
+00:00:12,030 --> 00:00:15,322
+Your agent runs PatchBrief
+across the whole working tree.
+
+5
+00:00:16,030 --> 00:00:19,953
+Two files. Compare the lists.
+There’s the missing test.
+
+6
+00:00:20,030 --> 00:00:23,622
+PatchBrief suggests a test command.
+Your agent runs it.
+
+7
+00:00:24,030 --> 00:00:27,637
+The test passes.
+Now stage it alongside the fix.
+
+8
+00:00:28,030 --> 00:00:31,098
+Hand reviewers both files and a checklist.
+
+9
+00:00:32,030 --> 00:00:34,436
+PatchBrief. Built with Kujo.
