@@ -1,0 +1,64 @@
+{
+  "original": "let price := 25\nlet qty := 3\nprint(price * qty\n",
+  "revised": "let price := 25\nlet qty := 3\nprint(price * qty)\n",
+  "results": [
+    {
+      "ok": true,
+      "operation": "diagnostics",
+      "document_sha256": "676ce53c98656e167fcd3a1319a93169f1ad84f8d8040dc5bb066b6774f24477",
+      "runtime": "1.10.0",
+      "source_executed": false,
+      "findings": [
+        {
+          "code": "KUJOLSP001",
+          "line": 3,
+          "column": 6,
+          "severity": "error"
+        },
+        {
+          "code": "KUJOPARSE001",
+          "line": 4,
+          "column": 1,
+          "severity": "error"
+        }
+      ],
+      "finding_count": 2
+    },
+    {
+      "ok": true,
+      "operation": "check",
+      "document_sha256": "676ce53c98656e167fcd3a1319a93169f1ad84f8d8040dc5bb066b6774f24477",
+      "runtime": "1.10.0",
+      "source_executed": false,
+      "valid": false
+    },
+    {
+      "ok": true,
+      "operation": "diagnostics",
+      "document_sha256": "457a3f035d2b8888c4845227fb9c16c6c44ae31e227ec18aacb4b5aa3a4cd7de",
+      "runtime": "1.10.0",
+      "source_executed": false,
+      "findings": [],
+      "finding_count": 0
+    },
+    {
+      "ok": true,
+      "operation": "check",
+      "document_sha256": "457a3f035d2b8888c4845227fb9c16c6c44ae31e227ec18aacb4b5aa3a4cd7de",
+      "runtime": "1.10.0",
+      "source_executed": false,
+      "valid": true,
+      "statements": 3,
+      "instructions": 13
+    },
+    {
+      "ok": true,
+      "operation": "format",
+      "document_sha256": "457a3f035d2b8888c4845227fb9c16c6c44ae31e227ec18aacb4b5aa3a4cd7de",
+      "runtime": "1.10.0",
+      "source_executed": false,
+      "changed": false,
+      "formatted_source": "let price := 25\nlet qty := 3\nprint(price * qty)\n"
+    }
+  ]
+}

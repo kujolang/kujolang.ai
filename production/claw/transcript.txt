@@ -1,0 +1,15 @@
+Catch a broken script before your agent runs it.
+
+In OpenClaw, ask Kujo to inspect this price calculation.
+
+Two errors. The first points to line three, column six.
+
+See that opening parenthesis? It never closes.
+
+Add one character. Then check the revised script.
+
+Zero errors. Three statements. Thirteen bytecode instructions.
+
+And the script itself never ran.
+
+Kujo for OpenClaw. Check before you run.

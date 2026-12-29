@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.04,
+      "end": 4.1,
+      "text": "Catch a broken script before your agent runs it.",
+      "spoken": "Catch a broken script before your agent runs it."
+    },
+    {
+      "start": 4.2,
+      "end": 8.27,
+      "text": "In OpenClaw, ask Kujo to inspect this price calculation.",
+      "spoken": "In Open Claw, ask Koojo to inspect this price calculation."
+    },
+    {
+      "start": 8.37,
+      "end": 12.48,
+      "text": "Two errors. The first points to line three, column six.",
+      "spoken": "Two errors. The first points to line three, column six."
+    },
+    {
+      "start": 12.58,
+      "end": 16.42,
+      "text": "See that opening parenthesis? It never closes.",
+      "spoken": "See that opening parenthesis? It never closes."
+    },
+    {
+      "start": 16.52,
+      "end": 20.55,
+      "text": "Add one character. Then check the revised script.",
+      "spoken": "Add one character. Then check the revised script."
+    },
+    {
+      "start": 20.65,
+      "end": 25.18,
+      "text": "Zero errors. Three statements. Thirteen bytecode instructions.",
+      "spoken": "Zero errors. Three statements. Thirteen bytecode instructions."
+    },
+    {
+      "start": 25.26,
+      "end": 28.62,
+      "text": "And the script itself never ran.",
+      "spoken": "And the script itself never ran."
+    },
+    {
+      "start": 28.73,
+      "end": 31.95,
+      "text": "Kujo for OpenClaw. Check before you run.",
+      "spoken": "Koojo for Open Claw. Check before you run."
+    }
+  ]
+}
