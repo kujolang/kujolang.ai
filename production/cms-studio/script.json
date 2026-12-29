@@ -1,0 +1,67 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.04,
+      "text": "Catch what’s missing before someone shares your article.",
+      "spoken": "Catch what’s missing before someone shares your article."
+    },
+    {
+      "start": 4.09,
+      "end": 7.98,
+      "text": "Open Kujo CMS Studio.",
+      "spoken": "Open Koojo C M S Studio."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "Open the content library. Find the story about agents.",
+      "spoken": "Open the content library. Find the story about agents."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "The SEO report flags three issues.",
+      "spoken": "The S E O report flags three issues."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "No focus keyword, canonical link, or social image.",
+      "spoken": "No focus keyword, canonical link, or social image."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "Your agent can read the same report from the command line.",
+      "spoken": "Your agent can read the same report from the command line."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "One update fills all three fields on that article.",
+      "spoken": "One update fills all three fields on that article."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Back in Studio, the score hits a hundred. All three cleared.",
+      "spoken": "Back in Studio, the score hits a hundred. All three cleared."
+    },
+    {
+      "start": 32.03,
+      "end": 35.97,
+      "text": "Kujo CMS Studio.",
+      "spoken": "Koojo C M S Studio."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "before": {
+    "id": 3,
+    "title": "Designing content systems for agents",
+    "score": 65,
+    "issues": [
+      "missing_keyword",
+      "missing_canonical",
+      "missing_social_image"
+    ],
+    "readiness": "needs_work",
+    "seo": {
+      "canonical_url": "",
+      "description": "How clear contracts and approval boundaries make agentic CMS workflows reliable.",
+      "description_length": 80,
+      "focus_keyword": "",
+      "og_image_url": "",
+      "robots": "index,follow",
+      "schema_type": "Article",
+      "social_description": "",
+      "social_title": "",
+      "title": "Designing content systems for agents",
+      "title_length": 36
+    }
+  },
+  "changes": {
+    "focus_keyword": "content systems for agents",
+    "canonical_url": "http://localhost:3000/articles/designing-content-systems-for-agents",
+    "og_image_url": "http://localhost:3000/images/agentic-systems.webp"
+  },
+  "after": {
+    "id": 3,
+    "title": "Designing content systems for agents",
+    "score": 100,
+    "issues": [],
+    "readiness": "ready",
+    "seo": {
+      "canonical_url": "http://localhost:3000/articles/designing-content-systems-for-agents",
+      "description": "How clear contracts and approval boundaries make agentic CMS workflows reliable.",
+      "description_length": 80,
+      "focus_keyword": "content systems for agents",
+      "og_image_url": "http://localhost:3000/images/agentic-systems.webp",
+      "robots": "index,follow",
+      "schema_type": "Article",
+      "social_description": "",
+      "social_title": "",
+      "title": "Designing content systems for agents",
+      "title_length": 36
+    }
+  }
+}

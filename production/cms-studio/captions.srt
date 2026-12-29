@@ -1,0 +1,41 @@
+1
+00:00:00,050 --> 00:00:03,106
+Catch what’s missing before
+someone shares your article.
+
+2
+00:00:04,090 --> 00:00:06,501
+Open Kujo CMS Studio.
+
+3
+00:00:08,030 --> 00:00:11,873
+Open the content library.
+Find the story about agents.
+
+4
+00:00:12,030 --> 00:00:14,769
+The SEO report flags three issues.
+
+5
+00:00:16,030 --> 00:00:19,873
+No focus keyword, canonical
+link, or social image.
+
+6
+00:00:20,030 --> 00:00:22,980
+Your agent can read the same
+report from the command line.
+
+7
+00:00:24,030 --> 00:00:27,199
+One update fills all three
+fields on that article.
+
+8
+00:00:28,030 --> 00:00:31,955
+Back in Studio, the score hits a hundred.
+All three cleared.
+
+9
+00:00:32,030 --> 00:00:34,089
+Kujo CMS Studio.

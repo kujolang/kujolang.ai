@@ -1,0 +1,17 @@
+Catch what’s missing before someone shares your article.
+
+Open Kujo CMS Studio.
+
+Open the content library. Find the story about agents.
+
+The SEO report flags three issues.
+
+No focus keyword, canonical link, or social image.
+
+Your agent can read the same report from the command line.
+
+One update fills all three fields on that article.
+
+Back in Studio, the score hits a hundred. All three cleared.
+
+Kujo CMS Studio.
