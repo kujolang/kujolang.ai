@@ -1,0 +1,37 @@
+// One trusted project, one review policy, one in-memory batch.
+let diffs := [
+    "- return age > 18\n+ return age >= 18",
+    "- let tries := 1\n+ let tries := 3",
+    "- return price\n+ return price * count",
+    "- return 0\n+ return len(items)",
+    "- return x\n+ return x + 1",
+    "- let limit := 20\n+ let limit := 50",
+    "- return name\n+ return trim(name)",
+    "- return total\n+ return total / 100",
+    "- return a\n+ return a + b",
+    "- let page := 0\n+ let page := 1"
+]
+mut cache := {}
+mut job := 0
+while job < 101 {
+    mut diff := diffs[job % 10]
+    if job == 100 {
+        diff = "- return age > 18\n+ return age >= 21"
+    }
+    let prompt := "Review this diff:\n" + diff
+    let options := {
+        "endpoint":"http://127.0.0.1:38677/v1/chat/completions",
+        "model":"review-fixture",
+        "headers":{"X-Request-Id":to_string(job + 1)}
+    }
+    let key := ai_request_hash(prompt, options)
+    let reused := has_key(cache, key)
+    if reused == 0 {
+        match ai_chat(prompt, options) {
+            case Ok(response): { cache[key] = response["message"] }
+            case Err(error): { print(error) }
+        }
+    }
+    print(to_json({"job":job+1,"diff":diff,"key":key,"reused":reused,"reply":cache[key]}))
+    job += 1
+}

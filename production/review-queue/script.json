@@ -1,0 +1,73 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.03,
+      "end": 3.98,
+      "text": "A hundred code reviews. Just ten requests.",
+      "spoken": "A hundred code reviews. Just ten requests."
+    },
+    {
+      "start": 4.03,
+      "end": 7.98,
+      "text": "Our demo repeats ten diffs across a hundred jobs.",
+      "spoken": "Our demo repeats ten diffs across a hundred jobs."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "Each job gets a fresh request ID.",
+      "spoken": "Each job gets a fresh request ID."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Kujo fingerprints the request locally.",
+      "spoken": "Koo-Joe fingerprints the request locally."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "Different IDs. Same diff. Same fingerprint.",
+      "spoken": "Different IDs. Same diff. Same fingerprint."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "Our script saves the first reply for each key.",
+      "spoken": "Our script saves the first reply for each key."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "Ninety jobs reuse those replies.",
+      "spoken": "Ninety jobs reuse those replies."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Now change one line. Eighteen becomes twenty-one.",
+      "spoken": "Now change one line. Eighteen becomes twenty-one."
+    },
+    {
+      "start": 32.03,
+      "end": 35.98,
+      "text": "New fingerprint. Our local server logs request eleven.",
+      "spoken": "New fingerprint. Our local server logs request eleven."
+    },
+    {
+      "start": 36.03,
+      "end": 39.98,
+      "text": "Kujo. Skip the duplicate work.",
+      "spoken": "Koo-Joe. Skip the duplicate work."
+    }
+  ]
+}

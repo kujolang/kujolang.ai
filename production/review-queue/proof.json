@@ -1,0 +1,762 @@
+{
+  "stats": {
+    "jobs": 100,
+    "posts": 10,
+    "reused": 90
+  },
+  "received": [
+    {
+      "job": 1,
+      "prompt": "Review this diff:\n- return age > 18\n+ return age >= 18"
+    },
+    {
+      "job": 2,
+      "prompt": "Review this diff:\n- let tries := 1\n+ let tries := 3"
+    },
+    {
+      "job": 3,
+      "prompt": "Review this diff:\n- return price\n+ return price * count"
+    },
+    {
+      "job": 4,
+      "prompt": "Review this diff:\n- return 0\n+ return len(items)"
+    },
+    {
+      "job": 5,
+      "prompt": "Review this diff:\n- return x\n+ return x + 1"
+    },
+    {
+      "job": 6,
+      "prompt": "Review this diff:\n- let limit := 20\n+ let limit := 50"
+    },
+    {
+      "job": 7,
+      "prompt": "Review this diff:\n- return name\n+ return trim(name)"
+    },
+    {
+      "job": 8,
+      "prompt": "Review this diff:\n- return total\n+ return total / 100"
+    },
+    {
+      "job": 9,
+      "prompt": "Review this diff:\n- return a\n+ return a + b"
+    },
+    {
+      "job": 10,
+      "prompt": "Review this diff:\n- let page := 0\n+ let page := 1"
+    },
+    {
+      "job": 101,
+      "prompt": "Review this diff:\n- return age > 18\n+ return age >= 21"
+    }
+  ],
+  "rows": [
+    {
+      "diff": "- return age > 18\n+ return age >= 18",
+      "job": 1,
+      "key": "6e8e71290999b19f3d8bb718f958767e147836a7f79174e6247f1de1121b2cd3",
+      "reply": "Fixture reply 1",
+      "reused": 0
+    },
+    {
+      "diff": "- let tries := 1\n+ let tries := 3",
+      "job": 2,
+      "key": "218da9b5a998a131040a2db5125ad1f9d705ffc7875087fa3f7264e2e280f38e",
+      "reply": "Fixture reply 2",
+      "reused": 0
+    },
+    {
+      "diff": "- return price\n+ return price * count",
+      "job": 3,
+      "key": "8948d5e76b00df6963855f927d8340d8c8b9cd4a7a3d4a4b7f8c6d605b43413f",
+      "reply": "Fixture reply 3",
+      "reused": 0
+    },
+    {
+      "diff": "- return 0\n+ return len(items)",
+      "job": 4,
+      "key": "ef50c46a93f76030181501e3eb45a314ca27b263527328755ff597c7108bc953",
+      "reply": "Fixture reply 4",
+      "reused": 0
+    },
+    {
+      "diff": "- return x\n+ return x + 1",
+      "job": 5,
+      "key": "9b1cf165e352f6f99dfa69938713c00c3ff04419a760b30c265f372aa34f0d90",
+      "reply": "Fixture reply 5",
+      "reused": 0
+    },
+    {
+      "diff": "- let limit := 20\n+ let limit := 50",
+      "job": 6,
+      "key": "946172d8bd5e2ffac279ba26e6f5ee0f92a493d796055863ddb96dc2ca9756ad",
+      "reply": "Fixture reply 6",
+      "reused": 0
+    },
+    {
+      "diff": "- return name\n+ return trim(name)",
+      "job": 7,
+      "key": "301076ba416c045f6330399b017aed84de8054f3dadecae6a62909de1223a3f0",
+      "reply": "Fixture reply 7",
+      "reused": 0
+    },
+    {
+      "diff": "- return total\n+ return total / 100",
+      "job": 8,
+      "key": "b3a4318a80e40b0ba34ca54b7b2c4acebdb0960a5a75043fb2637103892f20c9",
+      "reply": "Fixture reply 8",
+      "reused": 0
+    },
+    {
+      "diff": "- return a\n+ return a + b",
+      "job": 9,
+      "key": "e9969be13acaa736ab6be4886d5323be9f4a0369eb8f8a94769564a1089109f4",
+      "reply": "Fixture reply 9",
+      "reused": 0
+    },
+    {
+      "diff": "- let page := 0\n+ let page := 1",
+      "job": 10,
+      "key": "61a128e25920974a17b774f0422e5715602d761212b9c0b3cd986a219b4035d2",
+      "reply": "Fixture reply 10",
+      "reused": 0
+    },
+    {
+      "diff": "- return age > 18\n+ return age >= 18",
+      "job": 11,
+      "key": "6e8e71290999b19f3d8bb718f958767e147836a7f79174e6247f1de1121b2cd3",
+      "reply": "Fixture reply 1",
+      "reused": 1
+    },
+    {
+      "diff": "- let tries := 1\n+ let tries := 3",
+      "job": 12,
+      "key": "218da9b5a998a131040a2db5125ad1f9d705ffc7875087fa3f7264e2e280f38e",
+      "reply": "Fixture reply 2",
+      "reused": 1
+    },
+    {
+      "diff": "- return price\n+ return price * count",
+      "job": 13,
+      "key": "8948d5e76b00df6963855f927d8340d8c8b9cd4a7a3d4a4b7f8c6d605b43413f",
+      "reply": "Fixture reply 3",
+      "reused": 1
+    },
+    {
+      "diff": "- return 0\n+ return len(items)",
+      "job": 14,
+      "key": "ef50c46a93f76030181501e3eb45a314ca27b263527328755ff597c7108bc953",
+      "reply": "Fixture reply 4",
+      "reused": 1
+    },
+    {
+      "diff": "- return x\n+ return x + 1",
+      "job": 15,
+      "key": "9b1cf165e352f6f99dfa69938713c00c3ff04419a760b30c265f372aa34f0d90",
+      "reply": "Fixture reply 5",
+      "reused": 1
+    },
+    {
+      "diff": "- let limit := 20\n+ let limit := 50",
+      "job": 16,
+      "key": "946172d8bd5e2ffac279ba26e6f5ee0f92a493d796055863ddb96dc2ca9756ad",
+      "reply": "Fixture reply 6",
+      "reused": 1
+    },
+    {
+      "diff": "- return name\n+ return trim(name)",
+      "job": 17,
+      "key": "301076ba416c045f6330399b017aed84de8054f3dadecae6a62909de1223a3f0",
+      "reply": "Fixture reply 7",
+      "reused": 1
+    },
+    {
+      "diff": "- return total\n+ return total / 100",
+      "job": 18,
+      "key": "b3a4318a80e40b0ba34ca54b7b2c4acebdb0960a5a75043fb2637103892f20c9",
+      "reply": "Fixture reply 8",
+      "reused": 1
+    },
+    {
+      "diff": "- return a\n+ return a + b",
+      "job": 19,
+      "key": "e9969be13acaa736ab6be4886d5323be9f4a0369eb8f8a94769564a1089109f4",
+      "reply": "Fixture reply 9",
+      "reused": 1
+    },
+    {
+      "diff": "- let page := 0\n+ let page := 1",
+      "job": 20,
+      "key": "61a128e25920974a17b774f0422e5715602d761212b9c0b3cd986a219b4035d2",
+      "reply": "Fixture reply 10",
+      "reused": 1
+    },
+    {
+      "diff": "- return age > 18\n+ return age >= 18",
+      "job": 21,
+      "key": "6e8e71290999b19f3d8bb718f958767e147836a7f79174e6247f1de1121b2cd3",
+      "reply": "Fixture reply 1",
+      "reused": 1
+    },
+    {
+      "diff": "- let tries := 1\n+ let tries := 3",
+      "job": 22,
+      "key": "218da9b5a998a131040a2db5125ad1f9d705ffc7875087fa3f7264e2e280f38e",
+      "reply": "Fixture reply 2",
+      "reused": 1
+    },
+    {
+      "diff": "- return price\n+ return price * count",
+      "job": 23,
+      "key": "8948d5e76b00df6963855f927d8340d8c8b9cd4a7a3d4a4b7f8c6d605b43413f",
+      "reply": "Fixture reply 3",
+      "reused": 1
+    },
+    {
+      "diff": "- return 0\n+ return len(items)",
+      "job": 24,
+      "key": "ef50c46a93f76030181501e3eb45a314ca27b263527328755ff597c7108bc953",
+      "reply": "Fixture reply 4",
+      "reused": 1
+    },
+    {
+      "diff": "- return x\n+ return x + 1",
+      "job": 25,
+      "key": "9b1cf165e352f6f99dfa69938713c00c3ff04419a760b30c265f372aa34f0d90",
+      "reply": "Fixture reply 5",
+      "reused": 1
+    },
+    {
+      "diff": "- let limit := 20\n+ let limit := 50",
+      "job": 26,
+      "key": "946172d8bd5e2ffac279ba26e6f5ee0f92a493d796055863ddb96dc2ca9756ad",
+      "reply": "Fixture reply 6",
+      "reused": 1
+    },
+    {
+      "diff": "- return name\n+ return trim(name)",
+      "job": 27,
+      "key": "301076ba416c045f6330399b017aed84de8054f3dadecae6a62909de1223a3f0",
+      "reply": "Fixture reply 7",
+      "reused": 1
+    },
+    {
+      "diff": "- return total\n+ return total / 100",
+      "job": 28,
+      "key": "b3a4318a80e40b0ba34ca54b7b2c4acebdb0960a5a75043fb2637103892f20c9",
+      "reply": "Fixture reply 8",
+      "reused": 1
+    },
+    {
+      "diff": "- return a\n+ return a + b",
+      "job": 29,
+      "key": "e9969be13acaa736ab6be4886d5323be9f4a0369eb8f8a94769564a1089109f4",
+      "reply": "Fixture reply 9",
+      "reused": 1
+    },
+    {
+      "diff": "- let page := 0\n+ let page := 1",
+      "job": 30,
+      "key": "61a128e25920974a17b774f0422e5715602d761212b9c0b3cd986a219b4035d2",
+      "reply": "Fixture reply 10",
+      "reused": 1
+    },
+    {
+      "diff": "- return age > 18\n+ return age >= 18",
+      "job": 31,
+      "key": "6e8e71290999b19f3d8bb718f958767e147836a7f79174e6247f1de1121b2cd3",
+      "reply": "Fixture reply 1",
+      "reused": 1
+    },
+    {
+      "diff": "- let tries := 1\n+ let tries := 3",
+      "job": 32,
+      "key": "218da9b5a998a131040a2db5125ad1f9d705ffc7875087fa3f7264e2e280f38e",
+      "reply": "Fixture reply 2",
+      "reused": 1
+    },
+    {
+      "diff": "- return price\n+ return price * count",
+      "job": 33,
+      "key": "8948d5e76b00df6963855f927d8340d8c8b9cd4a7a3d4a4b7f8c6d605b43413f",
+      "reply": "Fixture reply 3",
+      "reused": 1
+    },
+    {
+      "diff": "- return 0\n+ return len(items)",
+      "job": 34,
+      "key": "ef50c46a93f76030181501e3eb45a314ca27b263527328755ff597c7108bc953",
+      "reply": "Fixture reply 4",
+      "reused": 1
+    },
+    {
+      "diff": "- return x\n+ return x + 1",
+      "job": 35,
+      "key": "9b1cf165e352f6f99dfa69938713c00c3ff04419a760b30c265f372aa34f0d90",
+      "reply": "Fixture reply 5",
+      "reused": 1
+    },
+    {
+      "diff": "- let limit := 20\n+ let limit := 50",
+      "job": 36,
+      "key": "946172d8bd5e2ffac279ba26e6f5ee0f92a493d796055863ddb96dc2ca9756ad",
+      "reply": "Fixture reply 6",
+      "reused": 1
+    },
+    {
+      "diff": "- return name\n+ return trim(name)",
+      "job": 37,
+      "key": "301076ba416c045f6330399b017aed84de8054f3dadecae6a62909de1223a3f0",
+      "reply": "Fixture reply 7",
+      "reused": 1
+    },
+    {
+      "diff": "- return total\n+ return total / 100",
+      "job": 38,
+      "key": "b3a4318a80e40b0ba34ca54b7b2c4acebdb0960a5a75043fb2637103892f20c9",
+      "reply": "Fixture reply 8",
+      "reused": 1
+    },
+    {
+      "diff": "- return a\n+ return a + b",
+      "job": 39,
+      "key": "e9969be13acaa736ab6be4886d5323be9f4a0369eb8f8a94769564a1089109f4",
+      "reply": "Fixture reply 9",
+      "reused": 1
+    },
+    {
+      "diff": "- let page := 0\n+ let page := 1",
+      "job": 40,
+      "key": "61a128e25920974a17b774f0422e5715602d761212b9c0b3cd986a219b4035d2",
+      "reply": "Fixture reply 10",
+      "reused": 1
+    },
+    {
+      "diff": "- return age > 18\n+ return age >= 18",
+      "job": 41,
+      "key": "6e8e71290999b19f3d8bb718f958767e147836a7f79174e6247f1de1121b2cd3",
+      "reply": "Fixture reply 1",
+      "reused": 1
+    },
+    {
+      "diff": "- let tries := 1\n+ let tries := 3",
+      "job": 42,
+      "key": "218da9b5a998a131040a2db5125ad1f9d705ffc7875087fa3f7264e2e280f38e",
+      "reply": "Fixture reply 2",
+      "reused": 1
+    },
+    {
+      "diff": "- return price\n+ return price * count",
+      "job": 43,
+      "key": "8948d5e76b00df6963855f927d8340d8c8b9cd4a7a3d4a4b7f8c6d605b43413f",
+      "reply": "Fixture reply 3",
+      "reused": 1
+    },
+    {
+      "diff": "- return 0\n+ return len(items)",
+      "job": 44,
+      "key": "ef50c46a93f76030181501e3eb45a314ca27b263527328755ff597c7108bc953",
+      "reply": "Fixture reply 4",
+      "reused": 1
+    },
+    {
+      "diff": "- return x\n+ return x + 1",
+      "job": 45,
+      "key": "9b1cf165e352f6f99dfa69938713c00c3ff04419a760b30c265f372aa34f0d90",
+      "reply": "Fixture reply 5",
+      "reused": 1
+    },
+    {
+      "diff": "- let limit := 20\n+ let limit := 50",
+      "job": 46,
+      "key": "946172d8bd5e2ffac279ba26e6f5ee0f92a493d796055863ddb96dc2ca9756ad",
+      "reply": "Fixture reply 6",
+      "reused": 1
+    },
+    {
+      "diff": "- return name\n+ return trim(name)",
+      "job": 47,
+      "key": "301076ba416c045f6330399b017aed84de8054f3dadecae6a62909de1223a3f0",
+      "reply": "Fixture reply 7",
+      "reused": 1
+    },
+    {
+      "diff": "- return total\n+ return total / 100",
+      "job": 48,
+      "key": "b3a4318a80e40b0ba34ca54b7b2c4acebdb0960a5a75043fb2637103892f20c9",
+      "reply": "Fixture reply 8",
+      "reused": 1
+    },
+    {
+      "diff": "- return a\n+ return a + b",
+      "job": 49,
+      "key": "e9969be13acaa736ab6be4886d5323be9f4a0369eb8f8a94769564a1089109f4",
+      "reply": "Fixture reply 9",
+      "reused": 1
+    },
+    {
+      "diff": "- let page := 0\n+ let page := 1",
+      "job": 50,
+      "key": "61a128e25920974a17b774f0422e5715602d761212b9c0b3cd986a219b4035d2",
+      "reply": "Fixture reply 10",
+      "reused": 1
+    },
+    {
+      "diff": "- return age > 18\n+ return age >= 18",
+      "job": 51,
+      "key": "6e8e71290999b19f3d8bb718f958767e147836a7f79174e6247f1de1121b2cd3",
+      "reply": "Fixture reply 1",
+      "reused": 1
+    },
+    {
+      "diff": "- let tries := 1\n+ let tries := 3",
+      "job": 52,
+      "key": "218da9b5a998a131040a2db5125ad1f9d705ffc7875087fa3f7264e2e280f38e",
+      "reply": "Fixture reply 2",
+      "reused": 1
+    },
+    {
+      "diff": "- return price\n+ return price * count",
+      "job": 53,
+      "key": "8948d5e76b00df6963855f927d8340d8c8b9cd4a7a3d4a4b7f8c6d605b43413f",
+      "reply": "Fixture reply 3",
+      "reused": 1
+    },
+    {
+      "diff": "- return 0\n+ return len(items)",
+      "job": 54,
+      "key": "ef50c46a93f76030181501e3eb45a314ca27b263527328755ff597c7108bc953",
+      "reply": "Fixture reply 4",
+      "reused": 1
+    },
+    {
+      "diff": "- return x\n+ return x + 1",
+      "job": 55,
+      "key": "9b1cf165e352f6f99dfa69938713c00c3ff04419a760b30c265f372aa34f0d90",
+      "reply": "Fixture reply 5",
+      "reused": 1
+    },
+    {
+      "diff": "- let limit := 20\n+ let limit := 50",
+      "job": 56,
+      "key": "946172d8bd5e2ffac279ba26e6f5ee0f92a493d796055863ddb96dc2ca9756ad",
+      "reply": "Fixture reply 6",
+      "reused": 1
+    },
+    {
+      "diff": "- return name\n+ return trim(name)",
+      "job": 57,
+      "key": "301076ba416c045f6330399b017aed84de8054f3dadecae6a62909de1223a3f0",
+      "reply": "Fixture reply 7",
+      "reused": 1
+    },
+    {
+      "diff": "- return total\n+ return total / 100",
+      "job": 58,
+      "key": "b3a4318a80e40b0ba34ca54b7b2c4acebdb0960a5a75043fb2637103892f20c9",
+      "reply": "Fixture reply 8",
+      "reused": 1
+    },
+    {
+      "diff": "- return a\n+ return a + b",
+      "job": 59,
+      "key": "e9969be13acaa736ab6be4886d5323be9f4a0369eb8f8a94769564a1089109f4",
+      "reply": "Fixture reply 9",
+      "reused": 1
+    },
+    {
+      "diff": "- let page := 0\n+ let page := 1",
+      "job": 60,
+      "key": "61a128e25920974a17b774f0422e5715602d761212b9c0b3cd986a219b4035d2",
+      "reply": "Fixture reply 10",
+      "reused": 1
+    },
+    {
+      "diff": "- return age > 18\n+ return age >= 18",
+      "job": 61,
+      "key": "6e8e71290999b19f3d8bb718f958767e147836a7f79174e6247f1de1121b2cd3",
+      "reply": "Fixture reply 1",
+      "reused": 1
+    },
+    {
+      "diff": "- let tries := 1\n+ let tries := 3",
+      "job": 62,
+      "key": "218da9b5a998a131040a2db5125ad1f9d705ffc7875087fa3f7264e2e280f38e",
+      "reply": "Fixture reply 2",
+      "reused": 1
+    },
+    {
+      "diff": "- return price\n+ return price * count",
+      "job": 63,
+      "key": "8948d5e76b00df6963855f927d8340d8c8b9cd4a7a3d4a4b7f8c6d605b43413f",
+      "reply": "Fixture reply 3",
+      "reused": 1
+    },
+    {
+      "diff": "- return 0\n+ return len(items)",
+      "job": 64,
+      "key": "ef50c46a93f76030181501e3eb45a314ca27b263527328755ff597c7108bc953",
+      "reply": "Fixture reply 4",
+      "reused": 1
+    },
+    {
+      "diff": "- return x\n+ return x + 1",
+      "job": 65,
+      "key": "9b1cf165e352f6f99dfa69938713c00c3ff04419a760b30c265f372aa34f0d90",
+      "reply": "Fixture reply 5",
+      "reused": 1
+    },
+    {
+      "diff": "- let limit := 20\n+ let limit := 50",
+      "job": 66,
+      "key": "946172d8bd5e2ffac279ba26e6f5ee0f92a493d796055863ddb96dc2ca9756ad",
+      "reply": "Fixture reply 6",
+      "reused": 1
+    },
+    {
+      "diff": "- return name\n+ return trim(name)",
+      "job": 67,
+      "key": "301076ba416c045f6330399b017aed84de8054f3dadecae6a62909de1223a3f0",
+      "reply": "Fixture reply 7",
+      "reused": 1
+    },
+    {
+      "diff": "- return total\n+ return total / 100",
+      "job": 68,
+      "key": "b3a4318a80e40b0ba34ca54b7b2c4acebdb0960a5a75043fb2637103892f20c9",
+      "reply": "Fixture reply 8",
+      "reused": 1
+    },
+    {
+      "diff": "- return a\n+ return a + b",
+      "job": 69,
+      "key": "e9969be13acaa736ab6be4886d5323be9f4a0369eb8f8a94769564a1089109f4",
+      "reply": "Fixture reply 9",
+      "reused": 1
+    },
+    {
+      "diff": "- let page := 0\n+ let page := 1",
+      "job": 70,
+      "key": "61a128e25920974a17b774f0422e5715602d761212b9c0b3cd986a219b4035d2",
+      "reply": "Fixture reply 10",
+      "reused": 1
+    },
+    {
+      "diff": "- return age > 18\n+ return age >= 18",
+      "job": 71,
+      "key": "6e8e71290999b19f3d8bb718f958767e147836a7f79174e6247f1de1121b2cd3",
+      "reply": "Fixture reply 1",
+      "reused": 1
+    },
+    {
+      "diff": "- let tries := 1\n+ let tries := 3",
+      "job": 72,
+      "key": "218da9b5a998a131040a2db5125ad1f9d705ffc7875087fa3f7264e2e280f38e",
+      "reply": "Fixture reply 2",
+      "reused": 1
+    },
+    {
+      "diff": "- return price\n+ return price * count",
+      "job": 73,
+      "key": "8948d5e76b00df6963855f927d8340d8c8b9cd4a7a3d4a4b7f8c6d605b43413f",
+      "reply": "Fixture reply 3",
+      "reused": 1
+    },
+    {
+      "diff": "- return 0\n+ return len(items)",
+      "job": 74,
+      "key": "ef50c46a93f76030181501e3eb45a314ca27b263527328755ff597c7108bc953",
+      "reply": "Fixture reply 4",
+      "reused": 1
+    },
+    {
+      "diff": "- return x\n+ return x + 1",
+      "job": 75,
+      "key": "9b1cf165e352f6f99dfa69938713c00c3ff04419a760b30c265f372aa34f0d90",
+      "reply": "Fixture reply 5",
+      "reused": 1
+    },
+    {
+      "diff": "- let limit := 20\n+ let limit := 50",
+      "job": 76,
+      "key": "946172d8bd5e2ffac279ba26e6f5ee0f92a493d796055863ddb96dc2ca9756ad",
+      "reply": "Fixture reply 6",
+      "reused": 1
+    },
+    {
+      "diff": "- return name\n+ return trim(name)",
+      "job": 77,
+      "key": "301076ba416c045f6330399b017aed84de8054f3dadecae6a62909de1223a3f0",
+      "reply": "Fixture reply 7",
+      "reused": 1
+    },
+    {
+      "diff": "- return total\n+ return total / 100",
+      "job": 78,
+      "key": "b3a4318a80e40b0ba34ca54b7b2c4acebdb0960a5a75043fb2637103892f20c9",
+      "reply": "Fixture reply 8",
+      "reused": 1
+    },
+    {
+      "diff": "- return a\n+ return a + b",
+      "job": 79,
+      "key": "e9969be13acaa736ab6be4886d5323be9f4a0369eb8f8a94769564a1089109f4",
+      "reply": "Fixture reply 9",
+      "reused": 1
+    },
+    {
+      "diff": "- let page := 0\n+ let page := 1",
+      "job": 80,
+      "key": "61a128e25920974a17b774f0422e5715602d761212b9c0b3cd986a219b4035d2",
+      "reply": "Fixture reply 10",
+      "reused": 1
+    },
+    {
+      "diff": "- return age > 18\n+ return age >= 18",
+      "job": 81,
+      "key": "6e8e71290999b19f3d8bb718f958767e147836a7f79174e6247f1de1121b2cd3",
+      "reply": "Fixture reply 1",
+      "reused": 1
+    },
+    {
+      "diff": "- let tries := 1\n+ let tries := 3",
+      "job": 82,
+      "key": "218da9b5a998a131040a2db5125ad1f9d705ffc7875087fa3f7264e2e280f38e",
+      "reply": "Fixture reply 2",
+      "reused": 1
+    },
+    {
+      "diff": "- return price\n+ return price * count",
+      "job": 83,
+      "key": "8948d5e76b00df6963855f927d8340d8c8b9cd4a7a3d4a4b7f8c6d605b43413f",
+      "reply": "Fixture reply 3",
+      "reused": 1
+    },
+    {
+      "diff": "- return 0\n+ return len(items)",
+      "job": 84,
+      "key": "ef50c46a93f76030181501e3eb45a314ca27b263527328755ff597c7108bc953",
+      "reply": "Fixture reply 4",
+      "reused": 1
+    },
+    {
+      "diff": "- return x\n+ return x + 1",
+      "job": 85,
+      "key": "9b1cf165e352f6f99dfa69938713c00c3ff04419a760b30c265f372aa34f0d90",
+      "reply": "Fixture reply 5",
+      "reused": 1
+    },
+    {
+      "diff": "- let limit := 20\n+ let limit := 50",
+      "job": 86,
+      "key": "946172d8bd5e2ffac279ba26e6f5ee0f92a493d796055863ddb96dc2ca9756ad",
+      "reply": "Fixture reply 6",
+      "reused": 1
+    },
+    {
+      "diff": "- return name\n+ return trim(name)",
+      "job": 87,
+      "key": "301076ba416c045f6330399b017aed84de8054f3dadecae6a62909de1223a3f0",
+      "reply": "Fixture reply 7",
+      "reused": 1
+    },
+    {
+      "diff": "- return total\n+ return total / 100",
+      "job": 88,
+      "key": "b3a4318a80e40b0ba34ca54b7b2c4acebdb0960a5a75043fb2637103892f20c9",
+      "reply": "Fixture reply 8",
+      "reused": 1
+    },
+    {
+      "diff": "- return a\n+ return a + b",
+      "job": 89,
+      "key": "e9969be13acaa736ab6be4886d5323be9f4a0369eb8f8a94769564a1089109f4",
+      "reply": "Fixture reply 9",
+      "reused": 1
+    },
+    {
+      "diff": "- let page := 0\n+ let page := 1",
+      "job": 90,
+      "key": "61a128e25920974a17b774f0422e5715602d761212b9c0b3cd986a219b4035d2",
+      "reply": "Fixture reply 10",
+      "reused": 1
+    },
+    {
+      "diff": "- return age > 18\n+ return age >= 18",
+      "job": 91,
+      "key": "6e8e71290999b19f3d8bb718f958767e147836a7f79174e6247f1de1121b2cd3",
+      "reply": "Fixture reply 1",
+      "reused": 1
+    },
+    {
+      "diff": "- let tries := 1\n+ let tries := 3",
+      "job": 92,
+      "key": "218da9b5a998a131040a2db5125ad1f9d705ffc7875087fa3f7264e2e280f38e",
+      "reply": "Fixture reply 2",
+      "reused": 1
+    },
+    {
+      "diff": "- return price\n+ return price * count",
+      "job": 93,
+      "key": "8948d5e76b00df6963855f927d8340d8c8b9cd4a7a3d4a4b7f8c6d605b43413f",
+      "reply": "Fixture reply 3",
+      "reused": 1
+    },
+    {
+      "diff": "- return 0\n+ return len(items)",
+      "job": 94,
+      "key": "ef50c46a93f76030181501e3eb45a314ca27b263527328755ff597c7108bc953",
+      "reply": "Fixture reply 4",
+      "reused": 1
+    },
+    {
+      "diff": "- return x\n+ return x + 1",
+      "job": 95,
+      "key": "9b1cf165e352f6f99dfa69938713c00c3ff04419a760b30c265f372aa34f0d90",
+      "reply": "Fixture reply 5",
+      "reused": 1
+    },
+    {
+      "diff": "- let limit := 20\n+ let limit := 50",
+      "job": 96,
+      "key": "946172d8bd5e2ffac279ba26e6f5ee0f92a493d796055863ddb96dc2ca9756ad",
+      "reply": "Fixture reply 6",
+      "reused": 1
+    },
+    {
+      "diff": "- return name\n+ return trim(name)",
+      "job": 97,
+      "key": "301076ba416c045f6330399b017aed84de8054f3dadecae6a62909de1223a3f0",
+      "reply": "Fixture reply 7",
+      "reused": 1
+    },
+    {
+      "diff": "- return total\n+ return total / 100",
+      "job": 98,
+      "key": "b3a4318a80e40b0ba34ca54b7b2c4acebdb0960a5a75043fb2637103892f20c9",
+      "reply": "Fixture reply 8",
+      "reused": 1
+    },
+    {
+      "diff": "- return a\n+ return a + b",
+      "job": 99,
+      "key": "e9969be13acaa736ab6be4886d5323be9f4a0369eb8f8a94769564a1089109f4",
+      "reply": "Fixture reply 9",
+      "reused": 1
+    },
+    {
+      "diff": "- let page := 0\n+ let page := 1",
+      "job": 100,
+      "key": "61a128e25920974a17b774f0422e5715602d761212b9c0b3cd986a219b4035d2",
+      "reply": "Fixture reply 10",
+      "reused": 1
+    },
+    {
+      "diff": "- return age > 18\n+ return age >= 21",
+      "job": 101,
+      "key": "f28a2034f17aa789f340c073d0dcdaf3df85f68c94a7326ce722bc9fbd16d45d",
+      "reply": "Fixture reply 11",
+      "reused": 0
+    }
+  ]
+}

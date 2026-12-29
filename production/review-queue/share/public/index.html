@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kujo · Skip duplicate reviews</title>
+  <meta
+    name="description"
+    content="100 review jobs, 10 local requests. See how a Kujo script spots repeated work before calling a model."
+  />
+  <meta
+    property="og:image"
+    content="https://kujo-review-queue-111.devio-digital.workers.dev/poster-mono.jpg"
+  />
+  <style>
+    * {
+      font-synthesis: none;
+    }
+    b,
+    strong {
+      font-weight: 400;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    @font-face {
+      font-family: "Departure Mono";
+      src: url(DepartureMono-Regular.woff2) format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+    body {
+      margin: 0;
+      background: white;
+      color: black;
+      font:
+        16px/1.5 "Departure Mono",
+        monospace;
+    }
+    main {
+      width: min(92vw, 1160px, 132vh);
+      margin: 4vh auto;
+    }
+    header,
+    footer,
+    h1 {
+      display: flex;
+      gap: 1em;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    h1 {
+      font-size: clamp(20px, 3vw, 30px);
+      font-weight: 400;
+      gap: 0.55em;
+      margin-right: auto;
+    }
+    video {
+      width: 100%;
+      aspect-ratio: 16/9;
+      display: block;
+      background: white;
+      border-block: 2px solid black;
+    }
+    video::cue {
+      font-family: "Departure Mono", monospace;
+      color: white;
+      background: black;
+    }
+    footer {
+      margin-top: 1.4em;
+    }
+    span {
+      margin-right: auto;
+    }
+    a {
+      color: black;
+      text-underline-offset: 5px;
+    }
+    header a,
+    a[download] {
+      background: black;
+      color: white;
+      padding: 0.45em 0.85em;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 1em 0;
+      border-bottom: 2px solid;
+    }
+    h2 {
+      font-size: 1.3em;
+      font-weight: 400;
+    }
+    button {
+      border: 2px solid;
+      font: inherit;
+      background: white;
+      color: black;
+      padding: 0.55em 0.8em;
+      margin: 0 0.7em 0.6em 0;
+      cursor: pointer;
+    }
+    button:hover,
+    button:focus-visible {
+      background: black;
+      color: white;
+      border-color: black;
+    }
+    pre {
+      font: inherit;
+      font-size: clamp(13px, 3.3vw, 25px);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      padding: 1em;
+      background: #111;
+      color: white;
+    }
+    button[aria-pressed="true"] {
+      background: black;
+      color: white;
+    }
+    #result {
+      font-size: clamp(16px, 2.4vw, 28px);
+    }
+    #sample {
+      font-size: clamp(13px, 2vw, 21px);
+    }
+  </style>
+  <main>
+    <header>
+      <h1>
+        <img src="K.svg" width="36" height="36" alt="" />Kujo · Skip duplicate
+        reviews
+      </h1>
+      <a href="https://kujolang.ai/ecosystem/kujo/">Explore Kujo</a>
+    </header>
+    <video
+      controls
+      playsinline
+      preload="metadata"
+      poster="poster-mono.jpg"
+      src="Reviews.mp4"
+      aria-label="Kujo · Skip duplicate reviews"
+    >
+      <track kind="captions" src="captions.vtt" srclang="en" label="English" />
+    </video>
+    <footer>
+      <span>00:40 · 1080p · English CC</span
+      ><a href="transcript.txt">Transcript</a
+      ><a download href="Reviews.mp4">Download MP4</a>
+    </footer>
+    <section>
+      <h2>100 review jobs. 10 requests.</h2>
+      <button data-time="8">Request IDs</button>
+      <button data-time="12">Fingerprint</button>
+      <button data-time="20">Cache</button>
+      <button data-time="28">Change one line</button>
+      <button data-time="32">Request 11</button>
+      <p>
+        What happens when a coding agent retries the same review? We queued ten
+        sample diffs ten times each, with a fresh request ID for every job.
+        Kujo’s built-in <code>ai_request_hash</code> computes a key locally from
+        the normalized request. It ignores <code>X-Request-Id</code>.
+      </p>
+      <p>
+        Our script saves the first successful reply under each key. In this
+        deliberately repetitive batch, 90 jobs reused a reply. A local test
+        server counted the requests and supplied numbered replies. No model
+        reviewed code in this demo.
+      </p>
+      <h2>Inspect a job</h2>
+      <p>
+        Compare jobs 1 and 11. They have different IDs but the same key. Then
+        try job 101, an extra run that changes the age cutoff from 18 to 21.
+      </p>
+      <div id="cases"></div>
+      <label
+        >All jobs
+        <select
+          id="pick"
+          style="
+            font: inherit;
+            background: white;
+            color: black;
+            padding: 8px;
+            margin: 8px 0;
+          "
+        ></select
+      ></label>
+      <div aria-live="polite">
+        <p id="result"></p>
+        <pre
+          id="sample"
+          style="
+            font-family: inherit;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+          "
+        ></pre>
+      </div>
+      <h2>Run the batch locally</h2>
+      <p>
+        Unzip the example and run <code>node run.mjs</code> with Node.js and
+        Kujo 1.11.0 on your path. No API key required.
+      </p>
+      <p>
+        The script keeps replies in memory for one project and one run. Kujo
+        excludes credentials from the key. Keep caches separate across access
+        boundaries and reuse only results you intend to share.
+      </p>
+      <footer>
+        <a download href="Reviews.zip">Download demo</a>
+        <a href="proof.json">All jobs and server log</a>
+        <a href="https://github.com/kujolang/kujo">Get Kujo</a>
+      </footer>
+    </section>
+  </main>
+  <script>
+    fetch("proof.json")
+      .then((r) => r.json())
+      .then((data) => {
+        const cases = document.querySelector("#cases");
+        const pick = document.querySelector("#pick");
+        for (const row of data.rows)
+          pick.add(new Option("Job " + row.job, row.job));
+        function show(n) {
+          const row = data.rows[n - 1];
+          pick.value = String(n);
+          for (const item of cases.children)
+            item.setAttribute("aria-pressed", Number(item.dataset.step) === n);
+          const source = data.rows.find((r) => r.key === row.key);
+          document.querySelector("#result").textContent = row.reused
+            ? "Cache hit from job " + source.job
+            : "Server request #" +
+              (1 + data.received.findIndex((r) => r.job === n));
+          document.querySelector("#sample").textContent = [
+            row.diff,
+            "",
+            "X-Request-Id: " + row.job,
+            "Key: " + row.key,
+            "Reply: " + row.reply,
+          ].join("\n");
+        }
+        for (const n of [1, 11, 91, 101]) {
+          const b = document.createElement("button");
+          b.dataset.step = n;
+          b.textContent = "Job " + n;
+          cases.append(b);
+          b.onclick = () => show(n);
+        }
+        pick.onchange = () => show(Number(pick.value));
+        show(11);
+      });
+    const video = document.querySelector("video");
+    for (const button of document.querySelectorAll("button[data-time]"))
+      button.onclick = () => {
+        video.currentTime = Number(button.dataset.time);
+        video.play();
+      };
+  </script>
+</html>

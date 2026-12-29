@@ -1,0 +1,44 @@
+1
+00:00:00,030 --> 00:00:03,346
+A hundred code reviews. Just ten requests.
+
+2
+00:00:04,030 --> 00:00:07,634
+Our demo repeats ten diffs
+across a hundred jobs.
+
+3
+00:00:08,030 --> 00:00:10,492
+Each job gets a fresh request ID.
+
+4
+00:00:12,030 --> 00:00:14,370
+Kujo fingerprints the request locally.
+
+5
+00:00:16,030 --> 00:00:19,842
+Different IDs. Same diff.
+Same fingerprint.
+
+6
+00:00:20,030 --> 00:00:22,987
+Our script saves the
+first reply for each key.
+
+7
+00:00:24,030 --> 00:00:26,659
+Ninety jobs reuse those replies.
+
+8
+00:00:28,030 --> 00:00:31,820
+Now change one line.
+Eighteen becomes twenty-one.
+
+9
+00:00:32,030 --> 00:00:35,938
+New fingerprint.
+Our local server logs request eleven.
+
+10
+00:00:36,030 --> 00:00:38,517
+Kujo. Skip the duplicate work.

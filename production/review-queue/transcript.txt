@@ -1,0 +1,19 @@
+A hundred code reviews. Just ten requests.
+
+Our demo repeats ten diffs across a hundred jobs.
+
+Each job gets a fresh request ID.
+
+Kujo fingerprints the request locally.
+
+Different IDs. Same diff. Same fingerprint.
+
+Our script saves the first reply for each key.
+
+Ninety jobs reuse those replies.
+
+Now change one line. Eighteen becomes twenty-one.
+
+New fingerprint. Our local server logs request eleven.
+
+Kujo. Skip the duplicate work.
