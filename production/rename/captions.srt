@@ -1,0 +1,40 @@
+1
+00:00:00,050 --> 00:00:03,328
+Rename a variable without
+breaking the checkout response.
+
+2
+00:00:04,090 --> 00:00:07,061
+Here’s the trap. Four matches for price.
+
+3
+00:00:08,030 --> 00:00:11,429
+Replace them all, and the
+customer sees a different field.
+
+4
+00:00:12,030 --> 00:00:15,358
+Instead, tell your agent
+which variable to rename.
+
+5
+00:00:16,030 --> 00:00:19,355
+Kujo returns three precise edits as JSON.
+
+6
+00:00:20,030 --> 00:00:22,947
+Watch the key in quotes. It stays put.
+
+7
+00:00:24,030 --> 00:00:27,952
+Your agent reviews the edits,
+then applies the updated source.
+
+8
+00:00:28,030 --> 00:00:31,505
+Run both versions. Same field. Same total.
+
+9
+00:00:32,030 --> 00:00:35,626
+Kujo. Rename the variable.
+Keep the contract.

@@ -1,0 +1,67 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.04,
+      "text": "Rename a variable without breaking the checkout response.",
+      "spoken": "Rename a variable without breaking the checkout response."
+    },
+    {
+      "start": 4.09,
+      "end": 7.98,
+      "text": "Here’s the trap. Four matches for price.",
+      "spoken": "Here’s the trap. Four matches for price."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "Replace them all, and the customer sees a different field.",
+      "spoken": "Replace them all, and the customer sees a different field."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Instead, tell your agent which variable to rename.",
+      "spoken": "Instead, tell your agent which variable to rename."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "Kujo returns three precise edits as JSON.",
+      "spoken": "Koojo returns three precise edits as JSON."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "Watch the key in quotes. It stays put.",
+      "spoken": "Watch the key in quotes. It stays put."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "Your agent reviews the edits, then applies the updated source.",
+      "spoken": "Your agent reviews the edits, then applies the updated source."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Run both versions. Same field. Same total.",
+      "spoken": "Run both versions. Same field. Same total."
+    },
+    {
+      "start": 32.03,
+      "end": 35.97,
+      "text": "Kujo. Rename the variable. Keep the contract.",
+      "spoken": "Koojo. Rename the variable. Keep the contract."
+    }
+  ]
+}

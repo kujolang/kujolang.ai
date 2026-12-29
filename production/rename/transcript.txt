@@ -1,0 +1,17 @@
+Rename a variable without breaking the checkout response.
+
+Here’s the trap. Four matches for price.
+
+Replace them all, and the customer sees a different field.
+
+Instead, tell your agent which variable to rename.
+
+Kujo returns three precise edits as JSON.
+
+Watch the key in quotes. It stays put.
+
+Your agent reviews the edits, then applies the updated source.
+
+Run both versions. Same field. Same total.
+
+Kujo. Rename the variable. Keep the contract.

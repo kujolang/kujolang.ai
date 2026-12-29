@@ -1,0 +1,39 @@
+{
+  "command": "kujo lsp-rename cart.kujo --line 1 --column 5 --new-name unit_price --json",
+  "before": {
+    "code": "let price := 25\nlet item := {\"price\": price}\nprint(item)\nprint(price * 3)\n",
+    "output": "{\"price\": 25}\n75"
+  },
+  "naive": {
+    "code": "let unit_price := 25\nlet item := {\"unit_price\": unit_price}\nprint(item)\nprint(unit_price * 3)\n",
+    "output": "{\"unit_price\": 25}\n75"
+  },
+  "plan": {
+    "edit_count": 3,
+    "edits": [
+      {
+        "column": 5,
+        "line": 1,
+        "new_name": "unit_price",
+        "old_name": "price"
+      },
+      {
+        "column": 23,
+        "line": 2,
+        "new_name": "unit_price",
+        "old_name": "price"
+      },
+      {
+        "column": 7,
+        "line": 4,
+        "new_name": "unit_price",
+        "old_name": "price"
+      }
+    ],
+    "updated_source": "let unit_price := 25\nlet item := {\"price\": unit_price}\nprint(item)\nprint(unit_price * 3)\n"
+  },
+  "after": {
+    "code": "let unit_price := 25\nlet item := {\"price\": unit_price}\nprint(item)\nprint(unit_price * 3)\n",
+    "output": "{\"price\": 25}\n75"
+  }
+}
