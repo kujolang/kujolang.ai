@@ -1,0 +1,15 @@
+Your agent says it's done. One missing byte says otherwise.
+
+Kujo for Gemini CLI checks the file against what you approved.
+
+In our test, both files look identical. Both say ready.
+
+Look closer. The approved file ends with a newline.
+
+Gemini reported completion. Kujo failed the check.
+
+We restore the newline and run again. This time, it passes.
+
+Each receipt records what the agent reported and what Kujo verified.
+
+Kujo for Gemini CLI.

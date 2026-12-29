@@ -1,0 +1,38 @@
+1
+00:00:00,050 --> 00:00:04,174
+Your agent says it's done.
+One missing byte says otherwise.
+
+2
+00:00:04,300 --> 00:00:08,417
+Kujo for Gemini CLI checks the
+file against what you approved.
+
+3
+00:00:08,500 --> 00:00:12,437
+In our test, both files look identical.
+Both say ready.
+
+4
+00:00:12,570 --> 00:00:16,127
+Look closer.
+The approved file ends with a newline.
+
+5
+00:00:16,680 --> 00:00:20,322
+Gemini reported completion.
+Kujo failed the check.
+
+6
+00:00:20,760 --> 00:00:24,666
+We restore the newline and run again.
+This time, it passes.
+
+7
+00:00:24,800 --> 00:00:28,618
+Each receipt records what the agent
+reported and what Kujo verified.
+
+8
+00:00:28,750 --> 00:00:31,727
+Kujo for Gemini CLI.

@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.2,
+      "text": "Your agent says it's done. One missing byte says otherwise.",
+      "spoken": "Your agent says it's done. One missing byte says otherwise."
+    },
+    {
+      "start": 4.3,
+      "end": 8.45,
+      "text": "Kujo for Gemini CLI checks the file against what you approved.",
+      "spoken": "Koojo for Gemini C L I checks the file against what you approved."
+    },
+    {
+      "start": 8.5,
+      "end": 12.47,
+      "text": "In our test, both files look identical. Both say ready.",
+      "spoken": "In our test, both files look identical. Both say ready."
+    },
+    {
+      "start": 12.57,
+      "end": 16.58,
+      "text": "Look closer. The approved file ends with a newline.",
+      "spoken": "Look closer. The approved file ends with a newline."
+    },
+    {
+      "start": 16.68,
+      "end": 20.66,
+      "text": "Gemini reported completion. Kujo failed the check.",
+      "spoken": "Gemini reported completion. Koojo failed the check."
+    },
+    {
+      "start": 20.76,
+      "end": 24.7,
+      "text": "We restore the newline and run again. This time, it passes.",
+      "spoken": "We restore the newline and run again. This time, it passes."
+    },
+    {
+      "start": 24.8,
+      "end": 28.65,
+      "text": "Each receipt records what the agent reported and what Kujo verified.",
+      "spoken": "Each receipt records what the agent reported and what Koojo verified."
+    },
+    {
+      "start": 28.75,
+      "end": 31.97,
+      "text": "Kujo for Gemini CLI.",
+      "spoken": "Koojo for Gemini C L I."
+    }
+  ]
+}
