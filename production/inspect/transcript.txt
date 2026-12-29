@@ -1,0 +1,17 @@
+Catch a missing agent skill before you ship.
+
+Our intake agent has four skills on file.
+
+The release copy looks right. Is it?
+
+Run Kujo agent inspect on both copies.
+
+A review agent compares the two skill lists.
+
+Only three made it. Refund review is missing.
+
+Restore that skill from the original project.
+
+Inspect again. All four names match.
+
+Kujo. Agent Inspect. Check before you ship.

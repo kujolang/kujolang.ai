@@ -1,0 +1,48 @@
+{
+  "command": "kujo agent inspect --json",
+  "original": {
+    "contract": "kujo-agent-inspect/v1",
+    "agent": {
+      "skills": {
+        "entries": [
+          "case-routing",
+          "owned-agent",
+          "receipt-check",
+          "refund-review"
+        ],
+        "path": "agent/skills"
+      }
+    }
+  },
+  "before": {
+    "contract": "kujo-agent-inspect/v1",
+    "agent": {
+      "skills": {
+        "entries": [
+          "case-routing",
+          "owned-agent",
+          "receipt-check"
+        ],
+        "path": "agent/skills"
+      }
+    }
+  },
+  "missing": [
+    "refund-review"
+  ],
+  "path": "agent/skills/refund-review",
+  "after": {
+    "contract": "kujo-agent-inspect/v1",
+    "agent": {
+      "skills": {
+        "entries": [
+          "case-routing",
+          "owned-agent",
+          "receipt-check",
+          "refund-review"
+        ],
+        "path": "agent/skills"
+      }
+    }
+  }
+}

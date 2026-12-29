@@ -1,0 +1,40 @@
+1
+00:00:00,050 --> 00:00:02,935
+Catch a missing agent
+skill before you ship.
+
+2
+00:00:04,090 --> 00:00:06,830
+Our intake agent has four skills on file.
+
+3
+00:00:08,030 --> 00:00:10,556
+The release copy looks right. Is it?
+
+4
+00:00:12,030 --> 00:00:15,148
+Run Kujo agent inspect on both copies.
+
+5
+00:00:16,030 --> 00:00:18,799
+A review agent compares
+the two skill lists.
+
+6
+00:00:20,030 --> 00:00:23,584
+Only three made it.
+Refund review is missing.
+
+7
+00:00:24,030 --> 00:00:26,683
+Restore that skill from
+the original project.
+
+8
+00:00:28,030 --> 00:00:30,958
+Inspect again. All four names match.
+
+9
+00:00:32,030 --> 00:00:35,709
+Kujo. Agent Inspect.
+Check before you ship.

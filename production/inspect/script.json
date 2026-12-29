@@ -1,0 +1,67 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.04,
+      "text": "Catch a missing agent skill before you ship.",
+      "spoken": "Catch a missing agent skill before you ship."
+    },
+    {
+      "start": 4.09,
+      "end": 7.98,
+      "text": "Our intake agent has four skills on file.",
+      "spoken": "Our intake agent has four skills on file."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "The release copy looks right. Is it?",
+      "spoken": "The release copy looks right. Is it?"
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Run Kujo agent inspect on both copies.",
+      "spoken": "Run Koo-Joe agent inspect on both copies."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "A review agent compares the two skill lists.",
+      "spoken": "A review agent compares the two skill lists."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "Only three made it. Refund review is missing.",
+      "spoken": "Only three made it. Refund review is missing."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "Restore that skill from the original project.",
+      "spoken": "Restore that skill from the original project."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Inspect again. All four names match.",
+      "spoken": "Inspect again. All four names match."
+    },
+    {
+      "start": 32.03,
+      "end": 35.97,
+      "text": "Kujo. Agent Inspect. Check before you ship.",
+      "spoken": "Koo-Joe. Agent Inspect. Check before you ship."
+    }
+  ]
+}
