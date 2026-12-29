@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.04,
+      "end": 4.15,
+      "text": "See what your agent would read before it spends the tokens.",
+      "spoken": "See what your agent would read before it spends the tokens."
+    },
+    {
+      "start": 4.23,
+      "end": 8.35,
+      "text": "In Pi, enable Kujo Scent. Then ask for a preview.",
+      "spoken": "In Pie, enable Koojo Scent. Then ask for a preview."
+    },
+    {
+      "start": 8.45,
+      "end": 12.45,
+      "text": "Our task? Review telemetry in a project with sixty-eight files.",
+      "spoken": "Our task? Review telemetry in a project with sixty-eight files."
+    },
+    {
+      "start": 12.54,
+      "end": 16.6,
+      "text": "Scent picked three files. Both telemetry files fit in full.",
+      "spoken": "Scent picked three files. Both telemetry files fit in full."
+    },
+    {
+      "start": 16.7,
+      "end": 20.5,
+      "text": "The third file? Only part of it made the cut.",
+      "spoken": "The third file? Only part of it made the cut."
+    },
+    {
+      "start": 20.6,
+      "end": 24.7,
+      "text": "The estimate came in under budget by nearly fourteen hundred tokens.",
+      "spoken": "The estimate came in under budget by nearly fourteen hundred tokens."
+    },
+    {
+      "start": 24.8,
+      "end": 28.6,
+      "text": "Check the selection. Spot missing context before you start.",
+      "spoken": "Check the selection. Spot missing context before you start."
+    },
+    {
+      "start": 28.7,
+      "end": 31.95,
+      "text": "Kujo for Pi. Preview your context.",
+      "spoken": "Koojo for Pie. Preview your context."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+See what your agent would read before it spends the tokens.
+
+In Pi, enable Kujo Scent. Then ask for a preview.
+
+Our task? Review telemetry in a project with sixty-eight files.
+
+Scent picked three files. Both telemetry files fit in full.
+
+The third file? Only part of it made the cut.
+
+The estimate came in under budget by nearly fourteen hundred tokens.
+
+Check the selection. Spot missing context before you start.
+
+Kujo for Pi. Preview your context.

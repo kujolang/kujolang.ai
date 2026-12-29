@@ -1,0 +1,38 @@
+1
+00:00:00,040 --> 00:00:03,378
+See what your agent would read
+before it spends the tokens.
+
+2
+00:00:04,230 --> 00:00:08,312
+In Pi, enable Kujo Scent.
+Then ask for a preview.
+
+3
+00:00:08,450 --> 00:00:12,418
+Our task? Review telemetry in a
+project with sixty-eight files.
+
+4
+00:00:12,540 --> 00:00:16,568
+Scent picked three files.
+Both telemetry files fit in full.
+
+5
+00:00:16,700 --> 00:00:19,817
+The third file?
+Only part of it made the cut.
+
+6
+00:00:20,600 --> 00:00:24,677
+The estimate came in under budget
+by nearly fourteen hundred tokens.
+
+7
+00:00:24,800 --> 00:00:28,573
+Check the selection.
+Spot missing context before you start.
+
+8
+00:00:28,700 --> 00:00:31,647
+Kujo for Pi. Preview your context.
