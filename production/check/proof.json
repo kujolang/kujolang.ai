@@ -1,0 +1,34 @@
+{
+  "before": {
+    "code": "let report := \"Ready\"\nwrite_file(\"report.txt\", report\n",
+    "command": "kujo check report.kujo --json",
+    "exit": 3,
+    "stdout": "",
+    "stderr": "[KUJOPARSE001] [parser] error: Expected ')' to close function call arguments but found Eof\n  --> report.kujo:3:1\n  = help: Fix the parse error and rerun Kujo.",
+    "files": [
+      "report.kujo"
+    ]
+  },
+  "after": {
+    "code": "let report := \"Ready\"\nwrite_file(\"report.txt\", report)\n",
+    "command": "kujo check report.kujo --json",
+    "exit": 0,
+    "stdout": "{\n  \"bytecode_instruction_count\": 9,\n  \"command\": \"check\",\n  \"file\": \"report.kujo\",\n  \"statement_count\": 2,\n  \"status\": \"ok\"\n}",
+    "stderr": "",
+    "files": [
+      "report.kujo"
+    ]
+  },
+  "run": {
+    "code": "let report := \"Ready\"\nwrite_file(\"report.txt\", report)\n",
+    "command": "kujo run report.kujo",
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "files": [
+      "report.kujo",
+      "report.txt"
+    ],
+    "content": "Ready"
+  }
+}

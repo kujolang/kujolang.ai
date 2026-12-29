@@ -1,0 +1,40 @@
+1
+00:00:00,050 --> 00:00:02,523
+Check your agent’s code
+without running it.
+
+2
+00:00:04,090 --> 00:00:06,591
+This script writes a report to disk.
+
+3
+00:00:08,030 --> 00:00:10,628
+But one closing parenthesis is missing.
+
+4
+00:00:12,030 --> 00:00:15,045
+Kujo check catches it. Exit code three.
+
+5
+00:00:16,030 --> 00:00:18,863
+The agent reads the error
+and closes the call.
+
+6
+00:00:20,030 --> 00:00:23,957
+Check again. Two statements compiled.
+Status, okay.
+
+7
+00:00:24,030 --> 00:00:26,599
+Look at the folder. Still no report.
+
+8
+00:00:28,030 --> 00:00:30,809
+Only when we run the script
+does the file appear.
+
+9
+00:00:32,030 --> 00:00:35,859
+Kujo check. Compile first.
+You decide when to run.

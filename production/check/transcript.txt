@@ -1,0 +1,17 @@
+Check your agent’s code without running it.
+
+This script writes a report to disk.
+
+But one closing parenthesis is missing.
+
+Kujo check catches it. Exit code three.
+
+The agent reads the error and closes the call.
+
+Check again. Two statements compiled. Status, okay.
+
+Look at the folder. Still no report.
+
+Only when we run the script does the file appear.
+
+Kujo check. Compile first. You decide when to run.

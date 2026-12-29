@@ -1,0 +1,67 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.04,
+      "text": "Check your agent’s code without running it.",
+      "spoken": "Check your agent’s code without running it."
+    },
+    {
+      "start": 4.09,
+      "end": 7.98,
+      "text": "This script writes a report to disk.",
+      "spoken": "This script writes a report to disk."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "But one closing parenthesis is missing.",
+      "spoken": "But one closing parenthesis is missing."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Kujo check catches it. Exit code three.",
+      "spoken": "Koojo check catches it. Exit code three."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "The agent reads the error and closes the call.",
+      "spoken": "The agent reads the error and closes the call."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "Check again. Two statements compiled. Status, okay.",
+      "spoken": "Check again. Two statements compiled. Status, okay."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "Look at the folder. Still no report.",
+      "spoken": "Look at the folder. Still no report."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Only when we run the script does the file appear.",
+      "spoken": "Only when we run the script does the file appear."
+    },
+    {
+      "start": 32.03,
+      "end": 35.97,
+      "text": "Kujo check. Compile first. You decide when to run.",
+      "spoken": "Koojo check. Compile first. You decide when to run."
+    }
+  ]
+}
