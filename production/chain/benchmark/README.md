@@ -77,3 +77,14 @@ DepartureMono-Regular.woff2. Run bash verify.sh with jq and FFmpeg installed.
 The per-scene output is scene number, mean luma SSIM, minimum and one-based
 frame number of the minimum. Open compare.html locally for the draggable wipe.
 Pause to align on an exact frame. See REVIEW.md for interpretation.
+
+## Social graphic
+
+After npm ci in the parent directory, run node graphic.mjs from here on
+macOS with Chrome, Impact and Helvetica Neue. It loads the official
+[Bloodshot wordmark](https://github.com/anomalyco/bloodshot/blob/dev/docs/brand/bloodshot-dark.svg)
+and [HyperFrames logo](https://hyperframes.studio/home/logo-dark.svg).
+The 40% headline is the rounded reduction in mean wall time relative to
+HyperFrames. Leftovers include the per-project history measured above.
+Both tests used the same pre-rendered Bloodshot plate. These measurements
+cannot isolate the performance of the Bloodshot renderer.
