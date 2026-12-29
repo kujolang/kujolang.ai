@@ -1,0 +1,51 @@
+{
+  "pkg": {
+    "name": "shop",
+    "version": "1.0.0",
+    "scripts": {
+      "test": "node --test",
+      "build": "node build.js"
+    }
+  },
+  "tests": "const test=require(\"node:test\"),assert=require(\"node:assert/strict\"),shipping=require(\"./shipping.js\")\ntest(\"Below threshold\",()=>assert.equal(shipping(49),5))\ntest(\"Free shipping\",()=>assert.equal(shipping(50),0))\n",
+  "command": "kujo mcp make --no-ai --validate",
+  "output": "Generated MCP server for shop\n- Generated server: <shop>/.mcp/generated-server\n- Artifacts: <shop>/.mcp/artifacts\n- Tools generated: 11\n- Resources generated: 6\n- Prompts generated: 5\n- Validation failed checks: 0\n",
+  "start": "kujo run .mcp/generated-server/src/server.kujo --interpreter",
+  "tools": [
+    "explain_domain_model",
+    "find_relevant_files_for_task",
+    "generate_task_context",
+    "inspect_config_files",
+    "inspect_package_metadata",
+    "inspect_project_structure",
+    "inspect_recent_changes",
+    "list_available_scripts",
+    "run_safe_test_suite",
+    "summarize_entrypoints",
+    "validate_build"
+  ],
+  "resources": 6,
+  "prompts": 5,
+  "name": "list_available_scripts",
+  "scripts": [
+    {
+      "command": "node build.js",
+      "name": "build",
+      "safety_reason": "Command matches safe hint: build",
+      "safety_tier": "safe_command",
+      "source": "package.json"
+    },
+    {
+      "command": "node --test",
+      "name": "test",
+      "safety_reason": "Command matches safe hint: test",
+      "safety_tier": "safe_command",
+      "source": "package.json"
+    }
+  ],
+  "summary": [
+    "ℹ tests 2",
+    "ℹ pass 2",
+    "ℹ fail 0"
+  ]
+}

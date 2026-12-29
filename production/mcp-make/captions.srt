@@ -1,0 +1,43 @@
+1
+00:00:00,050 --> 00:00:02,775
+Give agents the right
+commands for your repo.
+
+2
+00:00:04,090 --> 00:00:06,799
+Start with a sample shop
+and its package file.
+
+3
+00:00:08,030 --> 00:00:11,689
+Kujo generates and validates
+a local MCP server.
+
+4
+00:00:12,030 --> 00:00:15,957
+Eleven tools. Six resources. Five prompts.
+
+5
+00:00:16,030 --> 00:00:19,454
+We start the server.
+Our agent asks what’s available.
+
+6
+00:00:20,030 --> 00:00:22,851
+It calls the tool that
+lists project scripts.
+
+7
+00:00:24,030 --> 00:00:27,040
+There’s the test command,
+straight from the package file.
+
+8
+00:00:28,030 --> 00:00:31,271
+The agent runs it locally.
+Both tests pass.
+
+9
+00:00:32,030 --> 00:00:35,941
+Kujo MCP Make.
+Turn your repo into agent tools.

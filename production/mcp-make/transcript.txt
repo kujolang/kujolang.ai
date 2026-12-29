@@ -1,0 +1,17 @@
+Give agents the right commands for your repo.
+
+Start with a sample shop and its package file.
+
+Kujo generates and validates a local MCP server.
+
+Eleven tools. Six resources. Five prompts.
+
+We start the server. Our agent asks what’s available.
+
+It calls the tool that lists project scripts.
+
+There’s the test command, straight from the package file.
+
+The agent runs it locally. Both tests pass.
+
+Kujo MCP Make. Turn your repo into agent tools.

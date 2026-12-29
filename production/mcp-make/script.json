@@ -1,0 +1,67 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.04,
+      "text": "Give agents the right commands for your repo.",
+      "spoken": "Give agents the right commands for your repo."
+    },
+    {
+      "start": 4.09,
+      "end": 7.98,
+      "text": "Start with a sample shop and its package file.",
+      "spoken": "Start with a sample shop and its package file."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "Kujo generates and validates a local MCP server.",
+      "spoken": "Koojo generates and validates a local M C P server."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Eleven tools. Six resources. Five prompts.",
+      "spoken": "Eleven tools. Six resources. Five prompts."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "We start the server. Our agent asks what’s available.",
+      "spoken": "We start the server. Our agent asks what’s available."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "It calls the tool that lists project scripts.",
+      "spoken": "It calls the tool that lists project scripts."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "There’s the test command, straight from the package file.",
+      "spoken": "There’s the test command, straight from the package file."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "The agent runs it locally. Both tests pass.",
+      "spoken": "The agent runs it locally. Both tests pass."
+    },
+    {
+      "start": 32.03,
+      "end": 35.97,
+      "text": "Kujo MCP Make. Turn your repo into agent tools.",
+      "spoken": "Koojo M C P Make. Turn your repo into agent tools."
+    }
+  ]
+}
