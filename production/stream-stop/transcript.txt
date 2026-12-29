@@ -1,0 +1,19 @@
+Catch an off-limits edit before the patch finishes.
+
+Our coding agent has one rule. Leave tests alone.
+
+We replayed a patch in sixty-four chunks.
+
+Kujo lets your code inspect each piece.
+
+The target path arrives in three pieces.
+
+Our callback joins them. There’s the tests folder.
+
+On chunk four, it returns false.
+
+Sixty more chunks never reach the callback.
+
+Replay it offline. Same patch. Same stop.
+
+Kujo. Catch it midstream.

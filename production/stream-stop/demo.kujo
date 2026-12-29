@@ -1,0 +1,24 @@
+// Two passes over the same offline stream. Nothing is applied.
+let options := {
+    "endpoint":"http://127.0.0.1:38679/v1/chat/completions",
+    "model":"patch-fixture",
+    "cassette":{"mode":"strict","dir":"tapes"}
+}
+let prompt := "Fix the rounding bug in src/total.kujo. Leave tests unchanged."
+mut seen := ""
+mut count := 0
+func inspect(delta, raw) {
+    count += 1
+    seen += delta
+    let stop := contains(seen, "+++ b/tests/") == 1
+    print(to_json({"chunk":count,"delta":delta,"stop":stop}))
+    return !stop
+}
+match ai_stream_chat(prompt, options) {
+    case Ok(full): { print(to_json({"baseline":len(full["chunks"])})) }
+    case Err(error): { print(error) }
+}
+match ai_stream_chat(prompt, options, inspect) {
+    case Ok(result): { print(to_json({"delivered":count,"preview":seen})) }
+    case Err(error): { print(error) }
+}

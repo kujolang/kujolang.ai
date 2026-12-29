@@ -1,0 +1,29 @@
+[
+  {
+    "baseline": 64
+  },
+  {
+    "chunk": 1,
+    "delta": "--- /dev/null\n",
+    "stop": false
+  },
+  {
+    "chunk": 2,
+    "delta": "+++ b/",
+    "stop": false
+  },
+  {
+    "chunk": 3,
+    "delta": "te",
+    "stop": false
+  },
+  {
+    "chunk": 4,
+    "delta": "sts/extra.kujo\n",
+    "stop": true
+  },
+  {
+    "delivered": 4,
+    "preview": "--- /dev/null\n+++ b/tests/extra.kujo\n"
+  }
+]

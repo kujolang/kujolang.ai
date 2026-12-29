@@ -1,0 +1,43 @@
+1
+00:00:00,030 --> 00:00:03,014
+Catch an off-limits edit
+before the patch finishes.
+
+2
+00:00:04,030 --> 00:00:07,948
+Our coding agent has one rule.
+Leave tests alone.
+
+3
+00:00:08,030 --> 00:00:10,922
+We replayed a patch in sixty-four chunks.
+
+4
+00:00:12,030 --> 00:00:14,890
+Kujo lets your code inspect each piece.
+
+5
+00:00:16,030 --> 00:00:18,717
+The target path arrives in three pieces.
+
+6
+00:00:20,030 --> 00:00:23,061
+Our callback joins them.
+There’s the tests folder.
+
+7
+00:00:24,030 --> 00:00:26,504
+On chunk four, it returns false.
+
+8
+00:00:28,030 --> 00:00:30,779
+Sixty more chunks never
+reach the callback.
+
+9
+00:00:32,030 --> 00:00:35,420
+Replay it offline. Same patch. Same stop.
+
+10
+00:00:36,030 --> 00:00:38,161
+Kujo. Catch it midstream.
