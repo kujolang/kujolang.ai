@@ -1,0 +1,268 @@
+{
+  "setup": {
+    "command": "kujo agent new triage --provider fixture --no-git --json",
+    "exit": 0,
+    "result": {
+      "contract": "kujo-agent-new/v1",
+      "credential_ready": true,
+      "git": false,
+      "path": "<demo>/triage",
+      "profile": "basic",
+      "project": "triage",
+      "provider": "fixture",
+      "status": "created"
+    }
+  },
+  "before": {
+    "command": "kujo doctor agent --json",
+    "exit": 1,
+    "result": {
+      "tool": "kujo-doctor",
+      "pack": "kujo-doctor",
+      "namespace": "doctor",
+      "command": "doctor",
+      "profile": "agent",
+      "schema_version": "0.1.0",
+      "cwd": "<demo>/triage",
+      "status": "fail",
+      "summary": {
+        "pass": 8,
+        "warn": 0,
+        "fail": 3,
+        "skip": 0,
+        "info": 0
+      },
+      "checks": [
+        {
+          "id": "agent.project",
+          "label": "Agent Project contract",
+          "status": "pass",
+          "severity": "info",
+          "observed": "kujo-agent-project/v1",
+          "category": "agent"
+        },
+        {
+          "id": "agent.manifest",
+          "label": "agent/manifest.json",
+          "status": "pass",
+          "severity": "info",
+          "observed": "present",
+          "category": "agent"
+        },
+        {
+          "id": "agent.entrypoint",
+          "label": "src/main.kujo",
+          "status": "pass",
+          "severity": "info",
+          "observed": "present",
+          "category": "agent"
+        },
+        {
+          "id": "agent.provider",
+          "label": "config/model.json",
+          "status": "pass",
+          "severity": "info",
+          "observed": "present",
+          "category": "agent"
+        },
+        {
+          "id": "agent.evals",
+          "label": "evals/eval.json",
+          "status": "pass",
+          "severity": "info",
+          "observed": "present",
+          "category": "agent"
+        },
+        {
+          "id": "agent.schema",
+          "label": "schemas/agent-project.schema.json",
+          "status": "pass",
+          "severity": "info",
+          "observed": "present",
+          "category": "agent"
+        },
+        {
+          "id": "agent.dependencies.agents-sdk",
+          "label": "agents-sdk installed",
+          "status": "fail",
+          "severity": "high",
+          "observed": "missing",
+          "message": "Run `kennel install` from the Agent Project root.",
+          "category": "agent"
+        },
+        {
+          "id": "agent.dependencies.ai-sdk",
+          "label": "ai-sdk installed",
+          "status": "fail",
+          "severity": "high",
+          "observed": "missing",
+          "message": "Run `kennel install` from the Agent Project root.",
+          "category": "agent"
+        },
+        {
+          "id": "agent.dependencies.eval",
+          "label": "eval installed",
+          "status": "fail",
+          "severity": "high",
+          "observed": "missing",
+          "message": "Run `kennel install` from the Agent Project root.",
+          "category": "agent"
+        },
+        {
+          "id": "agent.security.committed-secrets",
+          "label": "Repository configuration contains no secret-like values",
+          "status": "pass",
+          "severity": "info",
+          "observed": "no secret-like values detected",
+          "category": "agent"
+        },
+        {
+          "id": "agent.security.capabilities",
+          "label": "Runtime capabilities are explicit and bounded",
+          "status": "pass",
+          "severity": "info",
+          "observed": "fs-read:project, clock, ai:configured-endpoints",
+          "category": "agent"
+        }
+      ]
+    }
+  },
+  "install": {
+    "command": "kennel install",
+    "exit": 0,
+    "result": "Installed agents-sdk into kennel_packages/agents-sdk\nInstalled ai-sdk into kennel_packages/ai-sdk\nInstalled eval into kennel_packages/eval\nUpdated kennel.lock"
+  },
+  "after": {
+    "command": "kujo doctor agent --json",
+    "exit": 0,
+    "result": {
+      "tool": "kujo-doctor",
+      "pack": "kujo-doctor",
+      "namespace": "doctor",
+      "command": "doctor",
+      "profile": "agent",
+      "schema_version": "0.1.0",
+      "cwd": "<demo>/triage",
+      "status": "pass",
+      "summary": {
+        "pass": 11,
+        "warn": 0,
+        "fail": 0,
+        "skip": 0,
+        "info": 0
+      },
+      "checks": [
+        {
+          "id": "agent.project",
+          "label": "Agent Project contract",
+          "status": "pass",
+          "severity": "info",
+          "observed": "kujo-agent-project/v1",
+          "category": "agent"
+        },
+        {
+          "id": "agent.manifest",
+          "label": "agent/manifest.json",
+          "status": "pass",
+          "severity": "info",
+          "observed": "present",
+          "category": "agent"
+        },
+        {
+          "id": "agent.entrypoint",
+          "label": "src/main.kujo",
+          "status": "pass",
+          "severity": "info",
+          "observed": "present",
+          "category": "agent"
+        },
+        {
+          "id": "agent.provider",
+          "label": "config/model.json",
+          "status": "pass",
+          "severity": "info",
+          "observed": "present",
+          "category": "agent"
+        },
+        {
+          "id": "agent.evals",
+          "label": "evals/eval.json",
+          "status": "pass",
+          "severity": "info",
+          "observed": "present",
+          "category": "agent"
+        },
+        {
+          "id": "agent.schema",
+          "label": "schemas/agent-project.schema.json",
+          "status": "pass",
+          "severity": "info",
+          "observed": "present",
+          "category": "agent"
+        },
+        {
+          "id": "agent.dependencies.agents-sdk",
+          "label": "agents-sdk installed",
+          "status": "pass",
+          "severity": "info",
+          "observed": "installed",
+          "category": "agent"
+        },
+        {
+          "id": "agent.dependencies.ai-sdk",
+          "label": "ai-sdk installed",
+          "status": "pass",
+          "severity": "info",
+          "observed": "installed",
+          "category": "agent"
+        },
+        {
+          "id": "agent.dependencies.eval",
+          "label": "eval installed",
+          "status": "pass",
+          "severity": "info",
+          "observed": "installed",
+          "category": "agent"
+        },
+        {
+          "id": "agent.security.committed-secrets",
+          "label": "Repository configuration contains no secret-like values",
+          "status": "pass",
+          "severity": "info",
+          "observed": "no secret-like values detected",
+          "category": "agent"
+        },
+        {
+          "id": "agent.security.capabilities",
+          "label": "Runtime capabilities are explicit and bounded",
+          "status": "pass",
+          "severity": "info",
+          "observed": "fs-read:project, clock, ai:configured-endpoints",
+          "category": "agent"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "command": "kujo agent eval --json",
+    "exit": 0,
+    "result": {
+      "artifacts": ".eval-results",
+      "contract": "kujo-agent-eval/v1",
+      "engine": "eval",
+      "status": "pass",
+      "suite": "evals/eval.json",
+      "summary": {
+        "active_policy_stage": "",
+        "failed": 0,
+        "pass_rate": 100,
+        "passed": 1,
+        "skipped": 0,
+        "status": "PASS",
+        "suite_name": "owned-agent-fixture",
+        "suite_version": "1.0.0",
+        "total": 1
+      }
+    }
+  }
+}

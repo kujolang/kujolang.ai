@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kujo Doctor</title>
+  <meta
+    name="description"
+    content="Find missing dependencies before your agent starts work with Kujo Doctor."
+  />
+  <meta
+    property="og:image"
+    content="https://kujo-doctor-111.devio-digital.workers.dev/poster-mono.jpg"
+  />
+  <style>
+    * {
+      font-synthesis: none;
+    }
+    b,
+    strong {
+      font-weight: 400;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    @font-face {
+      font-family: "Departure Mono";
+      src: url(DepartureMono-Regular.woff2) format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+    body {
+      margin: 0;
+      background: white;
+      color: black;
+      font:
+        16px/1.5 "Departure Mono",
+        monospace;
+    }
+    main {
+      width: min(92vw, 1160px, 132vh);
+      margin: 4vh auto;
+    }
+    header,
+    footer,
+    h1 {
+      display: flex;
+      gap: 1em;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    h1 {
+      font-size: clamp(20px, 3vw, 30px);
+      font-weight: 400;
+      gap: 0.55em;
+      margin-right: auto;
+    }
+    video {
+      width: 100%;
+      aspect-ratio: 16/9;
+      display: block;
+      background: white;
+      border-block: 2px solid black;
+    }
+    video::cue {
+      font-family: "Departure Mono", monospace;
+      color: white;
+      background: black;
+    }
+    footer {
+      margin-top: 1.4em;
+    }
+    span {
+      margin-right: auto;
+    }
+    a {
+      color: black;
+      text-underline-offset: 5px;
+    }
+    header a,
+    a[download] {
+      background: black;
+      color: white;
+      padding: 0.45em 0.85em;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 1em 0;
+      border-bottom: 2px solid;
+    }
+    h2 {
+      font-size: 1.3em;
+      font-weight: 400;
+    }
+    button {
+      border: 2px solid;
+      font: inherit;
+      background: white;
+      color: black;
+      padding: 0.55em 0.8em;
+      margin: 0 0.7em 0.6em 0;
+      cursor: pointer;
+    }
+    button:hover,
+    button:focus-visible {
+      background: black;
+      color: white;
+      border-color: black;
+    }
+    pre {
+      font: inherit;
+      font-size: clamp(13px, 3.3vw, 25px);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      padding: 1em;
+      background: #111;
+      color: white;
+    }
+    button[aria-pressed="true"] {
+      background: black;
+      color: white;
+    }
+  </style>
+  <main>
+    <header>
+      <h1><img src="K.svg" width="36" height="36" alt="" />Kujo Doctor</h1>
+      <a href="https://kujolang.ai/ecosystem/kujo/">Explore Kujo</a>
+    </header>
+    <video
+      controls
+      playsinline
+      preload="metadata"
+      poster="poster-mono.jpg"
+      src="Doctor.mp4"
+      aria-label="Kujo Doctor"
+    >
+      <track kind="captions" src="captions.vtt" srclang="en" label="English" />
+    </video>
+    <footer>
+      <span>00:36 · 1080p · English CC</span
+      ><a href="transcript.txt">Transcript</a
+      ><a download href="Doctor.mp4">Download MP4</a>
+    </footer>
+    <section>
+      <h2>What’s missing from this agent project?</h2>
+      <button data-time="8">Run Doctor</button
+      ><button data-time="12">See the failures</button
+      ><button data-time="20">Install packages</button
+      ><button data-time="28">Evaluate</button>
+      <p>
+        We created a fresh Kujo 1.11.0 agent project using the fixture provider.
+        A scripted agent read Doctor’s JSON report and confirmed that all three
+        failures were missing dependencies. It ran Kennel in the project
+        directory and checked again.
+      </p>
+      <h2>Inspect the recorded runs</h2>
+      <button data-step="before" aria-pressed="true">First check</button
+      ><button data-step="install" aria-pressed="false">Install</button
+      ><button data-step="after" aria-pressed="false">Recheck</button
+      ><button data-step="evaluation" aria-pressed="false">Evaluation</button>
+      <div aria-live="polite">
+        <p id="result"></p>
+        <pre id="sample"></pre>
+      </div>
+      <p>
+        Doctor checked the project setup. A separate evaluation ran one
+        deterministic fixture without a live model. These counts describe this
+        example.
+      </p>
+      <footer>
+        <a href="proof.json">Commands and results</a
+        ><a href="https://github.com/kujolang/kujo">Get Kujo</a>
+      </footer>
+    </section>
+  </main>
+  <script>
+    fetch("proof.json")
+      .then((r) => r.json())
+      .then((data) => {
+        const buttons = document.querySelectorAll("button[data-step]");
+        for (const b of buttons)
+          b.onclick = () => {
+            const { command, exit, result } = data[b.dataset.step];
+            const rows = result.checks
+              ? result.checks.map(
+                  (c) => c.status.toUpperCase().padEnd(6) + c.id,
+                )
+              : [
+                  typeof result === "string"
+                    ? result
+                    : JSON.stringify(result.summary, null, 2),
+                ];
+            document.querySelector("#result").textContent =
+              "Exit " +
+              exit +
+              (result.checks
+                ? " · " +
+                  result.summary.pass +
+                  " passed · " +
+                  result.summary.fail +
+                  " failed"
+                : "");
+            document.querySelector("#sample").textContent = [
+              "$ " + command,
+              "",
+              ...rows,
+            ].join("\n");
+            for (const btn of buttons)
+              btn.setAttribute("aria-pressed", String(b === btn));
+          };
+        buttons[0].click();
+      });
+    const video = document.querySelector("video");
+    for (const button of document.querySelectorAll("button[data-time]"))
+      button.onclick = () => {
+        video.currentTime = Number(button.dataset.time);
+        video.play();
+      };
+  </script>
+</html>

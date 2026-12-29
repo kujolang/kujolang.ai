@@ -1,0 +1,39 @@
+1
+00:00:00,050 --> 00:00:03,610
+Find missing dependencies
+before your agent starts work.
+
+2
+00:00:04,090 --> 00:00:06,826
+Take a brand new Kujo agent project.
+
+3
+00:00:08,030 --> 00:00:10,941
+Run Kujo Doctor and ask for JSON.
+
+4
+00:00:12,030 --> 00:00:15,522
+Eleven checks. Eight pass. Three fail.
+
+5
+00:00:16,030 --> 00:00:19,181
+Your agent can read exactly
+which packages are missing.
+
+6
+00:00:20,030 --> 00:00:23,208
+It follows Doctor’s advice
+and runs Kennel install.
+
+7
+00:00:24,030 --> 00:00:26,643
+Check again. All eleven pass.
+
+8
+00:00:28,030 --> 00:00:31,956
+Now run the agent’s evaluation.
+One fixture, one pass.
+
+9
+00:00:32,030 --> 00:00:35,104
+Kujo Doctor. Start with a working setup.

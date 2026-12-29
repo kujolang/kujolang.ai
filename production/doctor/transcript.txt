@@ -1,0 +1,17 @@
+Find missing dependencies before your agent starts work.
+
+Take a brand new Kujo agent project.
+
+Run Kujo Doctor and ask for JSON.
+
+Eleven checks. Eight pass. Three fail.
+
+Your agent can read exactly which packages are missing.
+
+It follows Doctor’s advice and runs Kennel install.
+
+Check again. All eleven pass.
+
+Now run the agent’s evaluation. One fixture, one pass.
+
+Kujo Doctor. Start with a working setup.

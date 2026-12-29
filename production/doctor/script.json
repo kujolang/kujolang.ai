@@ -1,0 +1,67 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.04,
+      "text": "Find missing dependencies before your agent starts work.",
+      "spoken": "Find missing dependencies before your agent starts work."
+    },
+    {
+      "start": 4.09,
+      "end": 7.98,
+      "text": "Take a brand new Kujo agent project.",
+      "spoken": "Take a brand new Koojo agent project."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "Run Kujo Doctor and ask for JSON.",
+      "spoken": "Run Koojo Doctor and ask for JSON."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Eleven checks. Eight pass. Three fail.",
+      "spoken": "Eleven checks. Eight pass. Three fail."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "Your agent can read exactly which packages are missing.",
+      "spoken": "Your agent can read exactly which packages are missing."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "It follows Doctor’s advice and runs Kennel install.",
+      "spoken": "It follows Doctor’s advice and runs Kennel install."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "Check again. All eleven pass.",
+      "spoken": "Check again. All eleven pass."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Now run the agent’s evaluation. One fixture, one pass.",
+      "spoken": "Now run the agent’s evaluation. One fixture, one pass."
+    },
+    {
+      "start": 32.03,
+      "end": 35.97,
+      "text": "Kujo Doctor. Start with a working setup.",
+      "spoken": "Koojo Doctor. Start with a working setup."
+    }
+  ]
+}
