@@ -1,0 +1,42 @@
+1
+00:00:00,030 --> 00:00:02,879
+Show your coding agent exactly what broke.
+
+2
+00:00:04,030 --> 00:00:06,686
+On mobile, the merge button disappeared.
+
+3
+00:00:08,030 --> 00:00:11,212
+The footer ran a hundred
+thirty pixels too wide.
+
+4
+00:00:12,030 --> 00:00:14,751
+One line of CSS brings the button back.
+
+5
+00:00:16,030 --> 00:00:18,397
+Now give the agent both screenshots.
+
+6
+00:00:20,030 --> 00:00:22,657
+Kujo builds image blocks
+from the captures.
+
+7
+00:00:24,030 --> 00:00:26,395
+Add the diff and a review question.
+
+8
+00:00:28,030 --> 00:00:30,755
+Bundle everything in one user message.
+
+9
+00:00:32,030 --> 00:00:35,952
+Our local receiver verified
+both images, byte for byte.
+
+10
+00:00:36,030 --> 00:00:38,179
+Kujo. Show the change.

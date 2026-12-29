@@ -1,0 +1,38 @@
+{
+  "requests": 1,
+  "role": "user",
+  "blocks": [
+    {
+      "text": "Before",
+      "type": "text"
+    },
+    {
+      "type": "image_url",
+      "file": "before.png",
+      "detail": "high",
+      "viewport": 390,
+      "width": 520,
+      "left": 390,
+      "right": 502,
+      "visible": false
+    },
+    {
+      "text": "After",
+      "type": "text"
+    },
+    {
+      "type": "image_url",
+      "file": "after.png",
+      "detail": "high",
+      "viewport": 390,
+      "width": 390,
+      "left": 260,
+      "right": 372,
+      "visible": true
+    },
+    {
+      "text": "footer {\n- width: 520px;\n+ width: 100%;\n}\nIs Merge visible at 390px after this change?",
+      "type": "text"
+    }
+  ]
+}

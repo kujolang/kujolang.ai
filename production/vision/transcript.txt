@@ -1,0 +1,19 @@
+Show your coding agent exactly what broke.
+
+On mobile, the merge button disappeared.
+
+The footer ran a hundred thirty pixels too wide.
+
+One line of CSS brings the button back.
+
+Now give the agent both screenshots.
+
+Kujo builds image blocks from the captures.
+
+Add the diff and a review question.
+
+Bundle everything in one user message.
+
+Our local receiver verified both images, byte for byte.
+
+Kujo. Show the change.

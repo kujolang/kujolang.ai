@@ -1,0 +1,17 @@
+let shots := parse_json(read_file("inputs.json"))
+let blocks := [
+    ai_text("Before"),
+    ai_image_url(shots["before"]["url"], "high"),
+    ai_text("After"),
+    ai_image_url(shots["after"]["url"], "high"),
+    ai_text("footer {\n- width: 520px;\n+ width: 100%;\n}\nIs Merge visible at 390px after this change?")
+]
+let messages := [ai_message("user", blocks)]
+let result := ai_chat(messages, {
+    "endpoint":"http://127.0.0.1:38682/v1/chat/completions",
+    "model":"local-receiver"
+})
+match result {
+    case Ok(reply): { print(reply["message"]) }
+    case Err(error): { print(error) }
+}
