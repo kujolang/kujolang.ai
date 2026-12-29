@@ -1,0 +1,37 @@
+1
+00:00:00,040 --> 00:00:03,564
+Catch a version mismatch before
+you publish the wrong package.
+
+2
+00:00:04,340 --> 00:00:08,371
+Two point four in the changelog.
+Two point three in the package.
+
+3
+00:00:08,480 --> 00:00:11,574
+Ask your Hermes agent to
+run Concord through Kujo.
+
+4
+00:00:12,640 --> 00:00:16,568
+Seven findings.
+The version mismatch is high severity.
+
+5
+00:00:16,710 --> 00:00:19,664
+We correct the package
+version and repeat the scan.
+
+6
+00:00:20,840 --> 00:00:24,207
+The mismatch is gone.
+Six other findings remain.
+
+7
+00:00:24,720 --> 00:00:27,153
+Both runs leave receipts you can verify.
+
+8
+00:00:28,680 --> 00:00:31,957
+Kujo for Hermes. Check before you publish.

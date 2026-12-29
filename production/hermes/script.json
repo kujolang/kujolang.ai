@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.04,
+      "end": 4.25,
+      "text": "Catch a version mismatch before you publish the wrong package.",
+      "spoken": "Catch a version mismatch before you publish the wrong package."
+    },
+    {
+      "start": 4.34,
+      "end": 8.39,
+      "text": "Two point four in the changelog. Two point three in the package.",
+      "spoken": "Two point four in the changelog. Two point three in the package."
+    },
+    {
+      "start": 8.48,
+      "end": 12.55,
+      "text": "Ask your Hermes agent to run Concord through Kujo.",
+      "spoken": "Ask your Hermeez agent to run Concord through Koojo."
+    },
+    {
+      "start": 12.64,
+      "end": 16.6,
+      "text": "Seven findings. The version mismatch is high severity.",
+      "spoken": "Seven findings. The version mismatch is high severity."
+    },
+    {
+      "start": 16.71,
+      "end": 20.75,
+      "text": "We correct the package version and repeat the scan.",
+      "spoken": "We correct the package version and repeat the scan."
+    },
+    {
+      "start": 20.84,
+      "end": 24.62,
+      "text": "The mismatch is gone. Six other findings remain.",
+      "spoken": "The mismatch is gone. Six other findings remain."
+    },
+    {
+      "start": 24.72,
+      "end": 28.58,
+      "text": "Both runs leave receipts you can verify.",
+      "spoken": "Both runs leave receipts you can verify."
+    },
+    {
+      "start": 28.68,
+      "end": 31.98,
+      "text": "Kujo for Hermes. Check before you publish.",
+      "spoken": "Koojo for Hermeez. Check before you publish."
+    }
+  ]
+}

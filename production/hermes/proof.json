@@ -1,0 +1,97 @@
+[
+  {
+    "package_version": "2.3.0",
+    "changelog_version": "2.4.0",
+    "receipt_id": "d070b850-ebaf-473c-9525-cdce12cc1f39",
+    "receipt_digest": "216793ca9b2d8ca7ad632df8566464fa3fb1adfdf046ae7f6c84c4fbeec1802b",
+    "verified": true,
+    "ability": "kujo.concord.artifacts.scan",
+    "exit_code": 1,
+    "summary": {
+      "highest_severity": "high",
+      "total_findings": 7
+    },
+    "findings": [
+      {
+        "id": "cli-docs-no-commands-documented",
+        "title": "No commands documented",
+        "severity": "medium"
+      },
+      {
+        "id": "spec-eval-no-spec",
+        "title": "No Spec files found",
+        "severity": "low"
+      },
+      {
+        "id": "spec-eval-no-eval",
+        "title": "No Eval suite files found",
+        "severity": "low"
+      },
+      {
+        "id": "manifest-docs-name-mismatch-0",
+        "title": "Package name not found in README",
+        "severity": "medium"
+      },
+      {
+        "id": "version-inconsistency",
+        "title": "Inconsistent versions across project artifacts",
+        "severity": "high"
+      },
+      {
+        "id": "examples-no-examples-dir",
+        "title": "No examples directory found",
+        "severity": "low"
+      },
+      {
+        "id": "sot-no-acceptance-source",
+        "title": "No clear source of truth for acceptance criteria",
+        "severity": "low"
+      }
+    ]
+  },
+  {
+    "package_version": "2.4.0",
+    "changelog_version": "2.4.0",
+    "receipt_id": "50be6ed7-b067-4688-8cdf-14a86b2f8731",
+    "receipt_digest": "b89712dca88e93e876aa0ec22f9e6f5d8a9f8d5220156154ea2e8f0d71f16e97",
+    "verified": true,
+    "ability": "kujo.concord.artifacts.scan",
+    "exit_code": 0,
+    "summary": {
+      "highest_severity": "medium",
+      "total_findings": 6
+    },
+    "findings": [
+      {
+        "id": "cli-docs-no-commands-documented",
+        "title": "No commands documented",
+        "severity": "medium"
+      },
+      {
+        "id": "spec-eval-no-spec",
+        "title": "No Spec files found",
+        "severity": "low"
+      },
+      {
+        "id": "spec-eval-no-eval",
+        "title": "No Eval suite files found",
+        "severity": "low"
+      },
+      {
+        "id": "manifest-docs-name-mismatch-0",
+        "title": "Package name not found in README",
+        "severity": "medium"
+      },
+      {
+        "id": "examples-no-examples-dir",
+        "title": "No examples directory found",
+        "severity": "low"
+      },
+      {
+        "id": "sot-no-acceptance-source",
+        "title": "No clear source of truth for acceptance criteria",
+        "severity": "low"
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+Catch a version mismatch before you publish the wrong package.
+
+Two point four in the changelog. Two point three in the package.
+
+Ask your Hermes agent to run Concord through Kujo.
+
+Seven findings. The version mismatch is high severity.
+
+We correct the package version and repeat the scan.
+
+The mismatch is gone. Six other findings remain.
+
+Both runs leave receipts you can verify.
+
+Kujo for Hermes. Check before you publish.
