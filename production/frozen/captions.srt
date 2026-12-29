@@ -1,0 +1,41 @@
+1
+00:00:00,050 --> 00:00:03,225
+Catch a stale lockfile
+before your agent merges.
+
+2
+00:00:04,090 --> 00:00:07,420
+One dependency changed.
+Two files should agree.
+
+3
+00:00:08,030 --> 00:00:11,662
+The manifest moved ahead.
+The lockfile stayed behind.
+
+4
+00:00:12,030 --> 00:00:14,496
+Your agent runs Kujo’s frozen check.
+
+5
+00:00:16,030 --> 00:00:19,946
+Exit four. Kujo flags the mismatch
+without rewriting anything.
+
+6
+00:00:20,030 --> 00:00:23,521
+The upgrade was intentional.
+Regenerate the lockfile.
+
+7
+00:00:24,030 --> 00:00:27,017
+Review the diff. Just one version changed.
+
+8
+00:00:28,030 --> 00:00:30,727
+Run frozen again. Both files agree.
+
+9
+00:00:32,030 --> 00:00:35,216
+Kujo.
+Give your agent a check before merge.

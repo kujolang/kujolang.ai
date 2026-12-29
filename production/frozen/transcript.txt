@@ -1,0 +1,17 @@
+Catch a stale lockfile before your agent merges.
+
+One dependency changed. Two files should agree.
+
+The manifest moved ahead. The lockfile stayed behind.
+
+Your agent runs Kujo’s frozen check.
+
+Exit four. Kujo flags the mismatch without rewriting anything.
+
+The upgrade was intentional. Regenerate the lockfile.
+
+Review the diff. Just one version changed.
+
+Run frozen again. Both files agree.
+
+Kujo. Give your agent a check before merge.

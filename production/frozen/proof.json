@@ -1,0 +1,38 @@
+{
+  "initial": {
+    "command": "kujo package-install",
+    "exit": 0,
+    "stdout": "lockfile written\tkujo.lock\ninstall\treceipts\t1.2.0",
+    "stderr": "",
+    "lock": "schema_version = 1\n\n[package]\nname = \"shop\"\nversion = \"1.0.0\"\n\n[dependencies]\nreceipts = \"1.2.0\"\n",
+    "manifest": "[package]\nname = \"shop\"\nversion = \"1.0.0\"\n\n[dependencies]\nreceipts = \"1.2.0\"\n"
+  },
+  "before": {
+    "command": "kujo package-install --frozen",
+    "exit": 4,
+    "stdout": "",
+    "stderr": "kujo.lock dependencies are out of date; run `kujo package-install` to regenerate lockfile",
+    "lock": "schema_version = 1\n\n[package]\nname = \"shop\"\nversion = \"1.0.0\"\n\n[dependencies]\nreceipts = \"1.2.0\"\n",
+    "manifest": "[package]\nname = \"shop\"\nversion = \"1.0.0\"\n\n[dependencies]\nreceipts = \"1.3.0\"\n"
+  },
+  "repair": {
+    "command": "kujo package-install",
+    "exit": 0,
+    "stdout": "lockfile written\tkujo.lock\ninstall\treceipts\t1.3.0",
+    "stderr": "",
+    "lock": "schema_version = 1\n\n[package]\nname = \"shop\"\nversion = \"1.0.0\"\n\n[dependencies]\nreceipts = \"1.3.0\"\n",
+    "manifest": "[package]\nname = \"shop\"\nversion = \"1.0.0\"\n\n[dependencies]\nreceipts = \"1.3.0\"\n"
+  },
+  "diff": [
+    "-receipts = \"1.2.0\"",
+    "+receipts = \"1.3.0\""
+  ],
+  "after": {
+    "command": "kujo package-install --frozen",
+    "exit": 0,
+    "stdout": "lockfile verified\tkujo.lock\ninstall\treceipts\t1.3.0",
+    "stderr": "",
+    "lock": "schema_version = 1\n\n[package]\nname = \"shop\"\nversion = \"1.0.0\"\n\n[dependencies]\nreceipts = \"1.3.0\"\n",
+    "manifest": "[package]\nname = \"shop\"\nversion = \"1.0.0\"\n\n[dependencies]\nreceipts = \"1.3.0\"\n"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.04,
+      "text": "Catch a stale lockfile before your agent merges.",
+      "spoken": "Catch a stale lockfile before your agent merges."
+    },
+    {
+      "start": 4.09,
+      "end": 7.98,
+      "text": "One dependency changed. Two files should agree.",
+      "spoken": "One dependency changed. Two files should agree."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "The manifest moved ahead. The lockfile stayed behind.",
+      "spoken": "The manifest moved ahead. The lockfile stayed behind."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Your agent runs Kujo’s frozen check.",
+      "spoken": "Your agent runs Koojo’s frozen check."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "Exit four. Kujo flags the mismatch without rewriting anything.",
+      "spoken": "Exit four. Koojo flags the mismatch without rewriting anything."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "The upgrade was intentional. Regenerate the lockfile.",
+      "spoken": "The upgrade was intentional. Regenerate the lockfile."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "Review the diff. Just one version changed.",
+      "spoken": "Review the diff. Just one version changed."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Run frozen again. Both files agree.",
+      "spoken": "Run frozen again. Both files agree."
+    },
+    {
+      "start": 32.03,
+      "end": 35.97,
+      "text": "Kujo. Give your agent a check before merge.",
+      "spoken": "Koojo. Give your agent a check before merge."
+    }
+  ]
+}
