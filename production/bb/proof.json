@@ -1,0 +1,11 @@
+{
+  "source": "https://github.com/kujolang/bb-kujo/tree/v0.2.2/screenshots",
+  "bb": "0.43.0",
+  "sha256": {
+    "diff.png": "4c90609189c63f37b8771b0745d9449f519e8cc19a752de096502f37a491634e",
+    "editor-files.png": "5706b032cff8dcc4f62b8b48c437cedd0c977fc3544204025e5ed4c24bb5e6dd",
+    "home.png": "10f333ad5ed798241fc8a8f49ad3dfddfe5156b0b4f2c5b6b35df5478101fb39",
+    "light-editor-files.png": "eeb222d895dd21ea7106ffa9f65ad2f894a8d9513e12334334a978f6c03da641",
+    "terminal.png": "bf061a84f2f557c2f28937414fac4f35aeb4e837e1894470a59565ff63e4575d"
+  }
+}

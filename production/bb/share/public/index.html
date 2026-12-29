@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kujo for bb</title>
+  <meta
+    name="description"
+    content="Compare the light and dark Kujo themes in the bb agent workspace."
+  />
+  <meta
+    property="og:image"
+    content="https://kujo-bb-cfe546f.devio-digital.workers.dev/poster-mono.jpg"
+  />
+  <style>
+    * {
+      font-synthesis: none;
+    }
+    b,
+    strong {
+      font-weight: 400;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    @font-face {
+      font-family: "Departure Mono";
+      src: url(DepartureMono-Regular.woff2) format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+    body {
+      margin: 0;
+      background: white;
+      color: black;
+      font:
+        16px/1.5 "Departure Mono",
+        monospace;
+    }
+    main {
+      width: min(92vw, 1160px, 132vh);
+      margin: 4vh auto;
+    }
+    header,
+    footer,
+    h1 {
+      display: flex;
+      gap: 1em;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    h1 {
+      font-size: clamp(20px, 3vw, 30px);
+      font-weight: 400;
+      gap: 0.55em;
+      margin-right: auto;
+    }
+    video {
+      width: 100%;
+      aspect-ratio: 16/9;
+      display: block;
+      background: white;
+      border-block: 2px solid black;
+    }
+    video::cue {
+      font-family: "Departure Mono", monospace;
+      color: white;
+      background: black;
+    }
+    footer {
+      margin-top: 1.4em;
+    }
+    span {
+      margin-right: auto;
+    }
+    a {
+      color: black;
+      text-underline-offset: 5px;
+    }
+    header a,
+    a[download] {
+      background: black;
+      color: white;
+      padding: 0.45em 0.85em;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 1em 0;
+      border-bottom: 2px solid;
+    }
+    h2 {
+      font-size: 1.3em;
+      font-weight: 400;
+    }
+    button {
+      border: 2px solid;
+      font: inherit;
+      background: white;
+      color: black;
+      padding: 0.55em 0.8em;
+      margin: 0 0.7em 0.6em 0;
+      cursor: pointer;
+    }
+    button:hover,
+    button:focus-visible {
+      background: black;
+      color: white;
+      border-color: black;
+    }
+    #sample {
+      display: block;
+      width: 100%;
+      margin: 1em 0;
+      border: 1px solid #999;
+    }
+    button[aria-pressed="true"] {
+      background: black;
+      color: white;
+    }
+  </style>
+  <main>
+    <header>
+      <h1><img src="K.svg" width="36" height="36" alt="" />Kujo for bb</h1>
+      <a href="https://kujolang.ai/ecosystem/bb-kujo/">Explore the theme</a>
+    </header>
+    <video
+      controls
+      playsinline
+      preload="metadata"
+      poster="poster-mono.jpg"
+      src="BB.mp4"
+      aria-label="Kujo for bb"
+    >
+      <track kind="captions" src="captions.vtt" srclang="en" label="English" />
+    </video>
+    <footer>
+      <span>00:32 · 1080p · English CC</span
+      ><a href="transcript.txt">Transcript</a
+      ><a download href="BB.mp4">Download MP4</a>
+    </footer>
+    <section>
+      <h2>Review an agent’s edits in bb</h2>
+      <button data-time="4.26">The theme</button
+      ><button data-time="12.52">Working diff</button
+      ><button data-time="24.75">Offline assets</button>
+      <p>
+        Read the thread alongside the file, inspect a change and check terminal
+        output. Kujo styles the workspace. bb provides the agent tools.
+      </p>
+      <h2>Compare the same file in both modes</h2>
+      <button id="dark" aria-pressed="true">Dark</button
+      ><button id="light" aria-pressed="false">Light</button>
+      <a id="zoom" href="editor-files.png"
+        ><img
+          id="sample"
+          width="1600"
+          height="1000"
+          style="height: auto"
+          src="editor-files.png"
+          alt="bb editor beside the conversation in dark mode"
+      /></a>
+      <p>
+        These are screenshots from bb 0.43.0 with the Kujo theme v0.2.2. Open
+        the image for a full-size view.
+      </p>
+      <footer>
+        <a href="proof.json">Screenshot hashes</a
+        ><a href="https://github.com/kujolang/bb-kujo">Setup instructions</a>
+      </footer>
+    </section>
+  </main>
+  <script>
+    for (const mode of ["dark", "light"])
+      document.getElementById(mode).onclick = () => {
+        const img = document.getElementById("sample");
+        img.src = (mode === "light" ? "light-" : "") + "editor-files.png";
+        img.alt = "bb editor beside the conversation in " + mode + " mode";
+        document.getElementById("zoom").href = img.src;
+        for (const button of document.querySelectorAll("button[aria-pressed]"))
+          button.setAttribute("aria-pressed", String(button.id === mode));
+      };
+    const video = document.querySelector("video");
+    for (const button of document.querySelectorAll("button[data-time]"))
+      button.onclick = () => {
+        video.currentTime = Number(button.dataset.time);
+        video.play();
+      };
+  </script>
+</html>

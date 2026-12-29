@@ -1,0 +1,36 @@
+1
+00:00:00,050 --> 00:00:04,134
+Before you accept an agent’s
+changes, see exactly what moved.
+
+2
+00:00:04,270 --> 00:00:08,370
+Meet Kujo for bb.
+One theme, from chat to code.
+
+3
+00:00:08,500 --> 00:00:11,515
+Keep the agent’s explanation
+right beside the file.
+
+4
+00:00:12,570 --> 00:00:16,446
+Open the diff.
+Spot additions and deletions at a glance.
+
+5
+00:00:16,680 --> 00:00:18,847
+Check the output in a matching terminal.
+
+6
+00:00:20,760 --> 00:00:24,128
+Go light, go dark, or follow your system.
+
+7
+00:00:24,800 --> 00:00:28,467
+Fonts and artwork come bundled.
+The theme works offline.
+
+8
+00:00:28,750 --> 00:00:30,134
+Kujo for bb.

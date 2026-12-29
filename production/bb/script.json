@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.17,
+      "text": "Before you accept an agent’s changes, see exactly what moved.",
+      "spoken": "Before you accept an agent’s changes, see exactly what moved."
+    },
+    {
+      "start": 4.27,
+      "end": 8.4,
+      "text": "Meet Kujo for bb. One theme, from chat to code.",
+      "spoken": "Meet Koojo for Bee Bee. One theme, from chat to code."
+    },
+    {
+      "start": 8.5,
+      "end": 12.47,
+      "text": "Keep the agent’s explanation right beside the file.",
+      "spoken": "Keep the agent’s explanation right beside the file."
+    },
+    {
+      "start": 12.57,
+      "end": 16.58,
+      "text": "Open the diff. Spot additions and deletions at a glance.",
+      "spoken": "Open the diff. Spot additions and deletions at a glance."
+    },
+    {
+      "start": 16.68,
+      "end": 20.66,
+      "text": "Check the output in a matching terminal.",
+      "spoken": "Check the output in a matching terminal."
+    },
+    {
+      "start": 20.76,
+      "end": 24.7,
+      "text": "Go light, go dark, or follow your system.",
+      "spoken": "Go light, go dark, or follow your system."
+    },
+    {
+      "start": 24.8,
+      "end": 28.65,
+      "text": "Fonts and artwork come bundled. The theme works offline.",
+      "spoken": "Fonts and artwork come bundled. The theme works offline."
+    },
+    {
+      "start": 28.75,
+      "end": 31.97,
+      "text": "Kujo for bb.",
+      "spoken": "Koojo for Bee Bee."
+    }
+  ]
+}

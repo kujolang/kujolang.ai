@@ -1,0 +1,15 @@
+Before you accept an agent’s changes, see exactly what moved.
+
+Meet Kujo for bb. One theme, from chat to code.
+
+Keep the agent’s explanation right beside the file.
+
+Open the diff. Spot additions and deletions at a glance.
+
+Check the output in a matching terminal.
+
+Go light, go dark, or follow your system.
+
+Fonts and artwork come bundled. The theme works offline.
+
+Kujo for bb.
