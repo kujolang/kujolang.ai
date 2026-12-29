@@ -1,0 +1,36 @@
+1
+00:00:00,050 --> 00:00:03,574
+The tests passed.
+The reviewer still caught a bug.
+
+2
+00:00:03,840 --> 00:00:07,150
+The demo converter said freezing
+was ninety-nine degrees.
+
+3
+00:00:08,330 --> 00:00:11,187
+The math was fixed. Thirty-two degrees.
+
+4
+00:00:11,660 --> 00:00:15,192
+Kujo Software Factory’s reviewer
+caught a second problem.
+
+5
+00:00:15,930 --> 00:00:20,386
+Enter zero, then a hundred.
+The older answer arrives last.
+
+6
+00:00:20,520 --> 00:00:22,508
+It overwrites the right answer.
+
+7
+00:00:23,910 --> 00:00:28,402
+With the approved fix, the latest
+answer stays put. Two twelve.
+
+8
+00:00:28,550 --> 00:00:30,863
+Inspect the evidence before you ship.

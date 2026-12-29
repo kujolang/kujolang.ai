@@ -1,0 +1,15 @@
+The tests passed. The reviewer still caught a bug.
+
+The demo converter said freezing was ninety-nine degrees.
+
+The math was fixed. Thirty-two degrees.
+
+Kujo Software Factory’s reviewer caught a second problem.
+
+Enter zero, then a hundred. The older answer arrives last.
+
+It overwrites the right answer.
+
+With the approved fix, the latest answer stays put. Two twelve.
+
+Inspect the evidence before you ship.

@@ -1,0 +1,7 @@
+{
+  "name": "kujo-software-factory-8c9d6bc",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": true,
+  "main":"worker.mjs",
+  "assets": {"directory":"./public","binding":"ASSETS","run_worker_first":["/Software.mp4"]}
+}

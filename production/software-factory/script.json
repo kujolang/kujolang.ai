@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 3.74,
+      "text": "The tests passed. The reviewer still caught a bug.",
+      "spoken": "The tests passed. The reviewer still caught a bug."
+    },
+    {
+      "start": 3.84,
+      "end": 8.23,
+      "text": "The demo converter said freezing was ninety-nine degrees.",
+      "spoken": "The demo converter said freezing was ninety-nine degrees."
+    },
+    {
+      "start": 8.33,
+      "end": 11.6,
+      "text": "The math was fixed. Thirty-two degrees.",
+      "spoken": "The math was fixed. Thirty-two degrees."
+    },
+    {
+      "start": 11.66,
+      "end": 15.83,
+      "text": "Kujo Software Factory’s reviewer caught a second problem.",
+      "spoken": "Koojo Software Factory's reviewer caught a second problem."
+    },
+    {
+      "start": 15.93,
+      "end": 20.42,
+      "text": "Enter zero, then a hundred. The older answer arrives last.",
+      "spoken": "Enter zero, then a hundred. The older answer arrives last."
+    },
+    {
+      "start": 20.52,
+      "end": 23.81,
+      "text": "It overwrites the right answer.",
+      "spoken": "It overwrites the right answer."
+    },
+    {
+      "start": 23.91,
+      "end": 28.45,
+      "text": "With the approved fix, the latest answer stays put. Two twelve.",
+      "spoken": "With the approved fix, the latest answer stays put. Two twelve."
+    },
+    {
+      "start": 28.55,
+      "end": 31.94,
+      "text": "Inspect the evidence before you ship.",
+      "spoken": "Inspect the evidence before you ship."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "issue": "https://github.com/kujolang/software-factory/issues/1",
+  "baseCommit": "64c313ba2b10329018148a9c2bf34de32ae5f52a",
+  "headCommit": "8e609801bac75e6859fd5fdb51840395969f2d8e",
+  "math": "Corrected server paired with original browser code",
+  "order": [
+    "submit 0",
+    "submit 100",
+    "deliver 100",
+    "deliver 0"
+  ],
+  "captures": {
+    "seed": {
+      "zero": "99 °F"
+    },
+    "math": {
+      "zero": "32 °F",
+      "newResult": "212 °F",
+      "afterLateReply": "32 °F"
+    },
+    "fixed": {
+      "zero": "32 °F",
+      "newResult": "212 °F",
+      "afterLateReply": "212 °F"
+    }
+  },
+  "attempts": [
+    "Independent Workcell acceptance, browser, build and Lens passed; release reviewer withheld approval pending operator evidence and later steps.",
+    "Independent reviewer blocked the existing frontend stale-response race. Two-call review-only budget prevented an implementation correction; no release."
+  ],
+  "deploymentAuthorized": false
+}
