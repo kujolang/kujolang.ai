@@ -1,0 +1,17 @@
+Fix three broken scripts with three tiny edits.
+
+We generated seventy-one sample scripts for invoice totals.
+
+Three failed to compile.
+
+Our agent asks Kujo for code actions.
+
+Each suggestion pinpoints the line and column.
+
+Add a bracket. Close a parenthesis. Remove a brace.
+
+The agent applies only those three edits.
+
+All seventy-one compile. Every total checks out.
+
+Kujo. Code Actions. Small fixes you can verify.

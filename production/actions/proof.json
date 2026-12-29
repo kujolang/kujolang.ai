@@ -1,0 +1,548 @@
+{
+  "fixes": [
+    {
+      "file": "bill12.kujo",
+      "command": "kujo lsp-code-actions bill12.kujo --json",
+      "diagnostic": "[KUJOPARSE001] [parser] error: Expected ']' to close array literal but found Identifier(\"print\")\n  --> bill12.kujo:2:1\n  = help: Fix the parse error and rerun Kujo.",
+      "action": {
+        "column": 22,
+        "description": "Insert a closing bracket to balance the opening bracket.",
+        "kind": "quickfix.syntax.insert_closing_bracket",
+        "line": 1,
+        "replacement": "]",
+        "title": "Insert missing closing bracket"
+      },
+      "before": "let prices := [12, 10",
+      "after": "let prices := [12, 10]"
+    },
+    {
+      "file": "bill38.kujo",
+      "command": "kujo lsp-code-actions bill38.kujo --json",
+      "diagnostic": "[KUJOPARSE001] [parser] error: Expected ')' to close function call arguments but found Eof\n  --> bill38.kujo:3:1\n  = help: Fix the parse error and rerun Kujo.",
+      "action": {
+        "column": 28,
+        "description": "Insert a closing parenthesis to balance the opening parenthesis.",
+        "kind": "quickfix.syntax.insert_closing_parenthesis",
+        "line": 2,
+        "replacement": ")",
+        "title": "Insert missing closing parenthesis"
+      },
+      "before": "print(prices[0] + prices[1]",
+      "after": "print(prices[0] + prices[1])"
+    },
+    {
+      "file": "bill65.kujo",
+      "command": "kujo lsp-code-actions bill65.kujo --json",
+      "diagnostic": "[KUJOPARSE001] [parser] error: Expected expression\n  --> bill65.kujo:4:1\n  = help: Fix the parse error and rerun Kujo.",
+      "action": {
+        "column": 1,
+        "description": "Delete the unmatched closing brace token.",
+        "kind": "quickfix.syntax.remove_unmatched_brace",
+        "line": 3,
+        "replacement": "",
+        "title": "Remove unmatched closing brace"
+      },
+      "before": "}",
+      "after": ""
+    }
+  ],
+  "files": [
+    {
+      "file": "bill01.kujo",
+      "initial": 0,
+      "expected": 11,
+      "final": 0,
+      "actual": 11
+    },
+    {
+      "file": "bill02.kujo",
+      "initial": 0,
+      "expected": 12,
+      "final": 0,
+      "actual": 12
+    },
+    {
+      "file": "bill03.kujo",
+      "initial": 0,
+      "expected": 13,
+      "final": 0,
+      "actual": 13
+    },
+    {
+      "file": "bill04.kujo",
+      "initial": 0,
+      "expected": 14,
+      "final": 0,
+      "actual": 14
+    },
+    {
+      "file": "bill05.kujo",
+      "initial": 0,
+      "expected": 15,
+      "final": 0,
+      "actual": 15
+    },
+    {
+      "file": "bill06.kujo",
+      "initial": 0,
+      "expected": 16,
+      "final": 0,
+      "actual": 16
+    },
+    {
+      "file": "bill07.kujo",
+      "initial": 0,
+      "expected": 17,
+      "final": 0,
+      "actual": 17
+    },
+    {
+      "file": "bill08.kujo",
+      "initial": 0,
+      "expected": 18,
+      "final": 0,
+      "actual": 18
+    },
+    {
+      "file": "bill09.kujo",
+      "initial": 0,
+      "expected": 19,
+      "final": 0,
+      "actual": 19
+    },
+    {
+      "file": "bill10.kujo",
+      "initial": 0,
+      "expected": 20,
+      "final": 0,
+      "actual": 20
+    },
+    {
+      "file": "bill11.kujo",
+      "initial": 0,
+      "expected": 21,
+      "final": 0,
+      "actual": 21
+    },
+    {
+      "file": "bill12.kujo",
+      "initial": 3,
+      "expected": 22,
+      "final": 0,
+      "actual": 22
+    },
+    {
+      "file": "bill13.kujo",
+      "initial": 0,
+      "expected": 23,
+      "final": 0,
+      "actual": 23
+    },
+    {
+      "file": "bill14.kujo",
+      "initial": 0,
+      "expected": 24,
+      "final": 0,
+      "actual": 24
+    },
+    {
+      "file": "bill15.kujo",
+      "initial": 0,
+      "expected": 25,
+      "final": 0,
+      "actual": 25
+    },
+    {
+      "file": "bill16.kujo",
+      "initial": 0,
+      "expected": 26,
+      "final": 0,
+      "actual": 26
+    },
+    {
+      "file": "bill17.kujo",
+      "initial": 0,
+      "expected": 27,
+      "final": 0,
+      "actual": 27
+    },
+    {
+      "file": "bill18.kujo",
+      "initial": 0,
+      "expected": 28,
+      "final": 0,
+      "actual": 28
+    },
+    {
+      "file": "bill19.kujo",
+      "initial": 0,
+      "expected": 29,
+      "final": 0,
+      "actual": 29
+    },
+    {
+      "file": "bill20.kujo",
+      "initial": 0,
+      "expected": 30,
+      "final": 0,
+      "actual": 30
+    },
+    {
+      "file": "bill21.kujo",
+      "initial": 0,
+      "expected": 31,
+      "final": 0,
+      "actual": 31
+    },
+    {
+      "file": "bill22.kujo",
+      "initial": 0,
+      "expected": 32,
+      "final": 0,
+      "actual": 32
+    },
+    {
+      "file": "bill23.kujo",
+      "initial": 0,
+      "expected": 33,
+      "final": 0,
+      "actual": 33
+    },
+    {
+      "file": "bill24.kujo",
+      "initial": 0,
+      "expected": 34,
+      "final": 0,
+      "actual": 34
+    },
+    {
+      "file": "bill25.kujo",
+      "initial": 0,
+      "expected": 35,
+      "final": 0,
+      "actual": 35
+    },
+    {
+      "file": "bill26.kujo",
+      "initial": 0,
+      "expected": 36,
+      "final": 0,
+      "actual": 36
+    },
+    {
+      "file": "bill27.kujo",
+      "initial": 0,
+      "expected": 37,
+      "final": 0,
+      "actual": 37
+    },
+    {
+      "file": "bill28.kujo",
+      "initial": 0,
+      "expected": 38,
+      "final": 0,
+      "actual": 38
+    },
+    {
+      "file": "bill29.kujo",
+      "initial": 0,
+      "expected": 39,
+      "final": 0,
+      "actual": 39
+    },
+    {
+      "file": "bill30.kujo",
+      "initial": 0,
+      "expected": 40,
+      "final": 0,
+      "actual": 40
+    },
+    {
+      "file": "bill31.kujo",
+      "initial": 0,
+      "expected": 41,
+      "final": 0,
+      "actual": 41
+    },
+    {
+      "file": "bill32.kujo",
+      "initial": 0,
+      "expected": 42,
+      "final": 0,
+      "actual": 42
+    },
+    {
+      "file": "bill33.kujo",
+      "initial": 0,
+      "expected": 43,
+      "final": 0,
+      "actual": 43
+    },
+    {
+      "file": "bill34.kujo",
+      "initial": 0,
+      "expected": 44,
+      "final": 0,
+      "actual": 44
+    },
+    {
+      "file": "bill35.kujo",
+      "initial": 0,
+      "expected": 45,
+      "final": 0,
+      "actual": 45
+    },
+    {
+      "file": "bill36.kujo",
+      "initial": 0,
+      "expected": 46,
+      "final": 0,
+      "actual": 46
+    },
+    {
+      "file": "bill37.kujo",
+      "initial": 0,
+      "expected": 47,
+      "final": 0,
+      "actual": 47
+    },
+    {
+      "file": "bill38.kujo",
+      "initial": 3,
+      "expected": 48,
+      "final": 0,
+      "actual": 48
+    },
+    {
+      "file": "bill39.kujo",
+      "initial": 0,
+      "expected": 49,
+      "final": 0,
+      "actual": 49
+    },
+    {
+      "file": "bill40.kujo",
+      "initial": 0,
+      "expected": 50,
+      "final": 0,
+      "actual": 50
+    },
+    {
+      "file": "bill41.kujo",
+      "initial": 0,
+      "expected": 51,
+      "final": 0,
+      "actual": 51
+    },
+    {
+      "file": "bill42.kujo",
+      "initial": 0,
+      "expected": 52,
+      "final": 0,
+      "actual": 52
+    },
+    {
+      "file": "bill43.kujo",
+      "initial": 0,
+      "expected": 53,
+      "final": 0,
+      "actual": 53
+    },
+    {
+      "file": "bill44.kujo",
+      "initial": 0,
+      "expected": 54,
+      "final": 0,
+      "actual": 54
+    },
+    {
+      "file": "bill45.kujo",
+      "initial": 0,
+      "expected": 55,
+      "final": 0,
+      "actual": 55
+    },
+    {
+      "file": "bill46.kujo",
+      "initial": 0,
+      "expected": 56,
+      "final": 0,
+      "actual": 56
+    },
+    {
+      "file": "bill47.kujo",
+      "initial": 0,
+      "expected": 57,
+      "final": 0,
+      "actual": 57
+    },
+    {
+      "file": "bill48.kujo",
+      "initial": 0,
+      "expected": 58,
+      "final": 0,
+      "actual": 58
+    },
+    {
+      "file": "bill49.kujo",
+      "initial": 0,
+      "expected": 59,
+      "final": 0,
+      "actual": 59
+    },
+    {
+      "file": "bill50.kujo",
+      "initial": 0,
+      "expected": 60,
+      "final": 0,
+      "actual": 60
+    },
+    {
+      "file": "bill51.kujo",
+      "initial": 0,
+      "expected": 61,
+      "final": 0,
+      "actual": 61
+    },
+    {
+      "file": "bill52.kujo",
+      "initial": 0,
+      "expected": 62,
+      "final": 0,
+      "actual": 62
+    },
+    {
+      "file": "bill53.kujo",
+      "initial": 0,
+      "expected": 63,
+      "final": 0,
+      "actual": 63
+    },
+    {
+      "file": "bill54.kujo",
+      "initial": 0,
+      "expected": 64,
+      "final": 0,
+      "actual": 64
+    },
+    {
+      "file": "bill55.kujo",
+      "initial": 0,
+      "expected": 65,
+      "final": 0,
+      "actual": 65
+    },
+    {
+      "file": "bill56.kujo",
+      "initial": 0,
+      "expected": 66,
+      "final": 0,
+      "actual": 66
+    },
+    {
+      "file": "bill57.kujo",
+      "initial": 0,
+      "expected": 67,
+      "final": 0,
+      "actual": 67
+    },
+    {
+      "file": "bill58.kujo",
+      "initial": 0,
+      "expected": 68,
+      "final": 0,
+      "actual": 68
+    },
+    {
+      "file": "bill59.kujo",
+      "initial": 0,
+      "expected": 69,
+      "final": 0,
+      "actual": 69
+    },
+    {
+      "file": "bill60.kujo",
+      "initial": 0,
+      "expected": 70,
+      "final": 0,
+      "actual": 70
+    },
+    {
+      "file": "bill61.kujo",
+      "initial": 0,
+      "expected": 71,
+      "final": 0,
+      "actual": 71
+    },
+    {
+      "file": "bill62.kujo",
+      "initial": 0,
+      "expected": 72,
+      "final": 0,
+      "actual": 72
+    },
+    {
+      "file": "bill63.kujo",
+      "initial": 0,
+      "expected": 73,
+      "final": 0,
+      "actual": 73
+    },
+    {
+      "file": "bill64.kujo",
+      "initial": 0,
+      "expected": 74,
+      "final": 0,
+      "actual": 74
+    },
+    {
+      "file": "bill65.kujo",
+      "initial": 3,
+      "expected": 75,
+      "final": 0,
+      "actual": 75
+    },
+    {
+      "file": "bill66.kujo",
+      "initial": 0,
+      "expected": 76,
+      "final": 0,
+      "actual": 76
+    },
+    {
+      "file": "bill67.kujo",
+      "initial": 0,
+      "expected": 77,
+      "final": 0,
+      "actual": 77
+    },
+    {
+      "file": "bill68.kujo",
+      "initial": 0,
+      "expected": 78,
+      "final": 0,
+      "actual": 78
+    },
+    {
+      "file": "bill69.kujo",
+      "initial": 0,
+      "expected": 79,
+      "final": 0,
+      "actual": 79
+    },
+    {
+      "file": "bill70.kujo",
+      "initial": 0,
+      "expected": 80,
+      "final": 0,
+      "actual": 80
+    },
+    {
+      "file": "bill71.kujo",
+      "initial": 0,
+      "expected": 81,
+      "final": 0,
+      "actual": 81
+    }
+  ]
+}

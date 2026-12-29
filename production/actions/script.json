@@ -1,0 +1,67 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.04,
+      "text": "Fix three broken scripts with three tiny edits.",
+      "spoken": "Fix three broken scripts with three tiny edits."
+    },
+    {
+      "start": 4.09,
+      "end": 7.98,
+      "text": "We generated seventy-one sample scripts for invoice totals.",
+      "spoken": "We generated seventy-one sample scripts for invoice totals."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "Three failed to compile.",
+      "spoken": "Three failed to compile."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Our agent asks Kujo for code actions.",
+      "spoken": "Our agent asks Koo-Joe for code actions."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "Each suggestion pinpoints the line and column.",
+      "spoken": "Each suggestion pinpoints the line and column."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "Add a bracket. Close a parenthesis. Remove a brace.",
+      "spoken": "Add a bracket. Close a parenthesis. Remove a brace."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "The agent applies only those three edits.",
+      "spoken": "The agent applies only those three edits."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "All seventy-one compile. Every total checks out.",
+      "spoken": "All seventy-one compile. Every total checks out."
+    },
+    {
+      "start": 32.03,
+      "end": 35.97,
+      "text": "Kujo. Code Actions. Small fixes you can verify.",
+      "spoken": "Koo-Joe. Code Actions. Small fixes you can verify."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+1
+00:00:00,050 --> 00:00:03,476
+Fix three broken scripts
+with three tiny edits.
+
+2
+00:00:04,090 --> 00:00:07,782
+We generated seventy-one sample
+scripts for invoice totals.
+
+3
+00:00:08,030 --> 00:00:09,765
+Three failed to compile.
+
+4
+00:00:12,030 --> 00:00:14,879
+Our agent asks Kujo for code actions.
+
+5
+00:00:16,030 --> 00:00:19,005
+Each suggestion pinpoints
+the line and column.
+
+6
+00:00:20,030 --> 00:00:23,933
+Add a bracket. Close a parenthesis.
+Remove a brace.
+
+7
+00:00:24,030 --> 00:00:27,036
+The agent applies only those three edits.
+
+8
+00:00:28,030 --> 00:00:31,484
+All seventy-one compile.
+Every total checks out.
+
+9
+00:00:32,030 --> 00:00:35,945
+Kujo. Code Actions.
+Small fixes you can verify.
