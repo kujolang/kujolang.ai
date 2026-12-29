@@ -1,0 +1,54 @@
+[
+  {
+    "tag": "hf1",
+    "project": "hf",
+    "render": 218.85925772899998,
+    "muxTime": 0.5846052560000098,
+    "total": 219.44386298499998,
+    "peak": 22876160,
+    "delivery": 11239751,
+    "files": 68,
+    "allocated": 11632640,
+    "picture": 9640136,
+    "net": 11632640
+  },
+  {
+    "tag": "bs1",
+    "project": "bs",
+    "render": 354.830677863,
+    "muxTime": 0.6213429900000338,
+    "total": 355.452020853,
+    "peak": 275476480,
+    "delivery": 6769680,
+    "files": 2051,
+    "allocated": 268705792,
+    "picture": 5169685,
+    "net": 268705792
+  },
+  {
+    "tag": "hf2",
+    "project": "hf",
+    "render": 235.81076353699999,
+    "muxTime": 0.5008480430000054,
+    "total": 236.31161158,
+    "peak": 20889600,
+    "delivery": 11239751,
+    "files": 2,
+    "allocated": 9646080,
+    "picture": 9640136,
+    "net": 9646080
+  },
+  {
+    "tag": "bs2",
+    "project": "bs",
+    "render": 123.562886996,
+    "muxTime": 0.4374367169999896,
+    "total": 124.00032371299999,
+    "peak": 11943936,
+    "delivery": 6769680,
+    "files": 1,
+    "allocated": 5173248,
+    "picture": 5169685,
+    "net": 5173248
+  }
+]

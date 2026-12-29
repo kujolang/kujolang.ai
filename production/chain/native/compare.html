@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kujo / Chain of Command • Native render comparison</title>
+<style>
+@font-face{font-family:Departure;src:url(DepartureMono-Regular.woff2)}
+*{box-sizing:border-box}body{font:16px Departure,monospace;background:#090909;color:white;margin:3vw auto;padding:0 3vw;max-width:2100px}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:inherit;font-size:clamp(18px,2.4vw,36px);margin:0}
+main{position:relative;aspect-ratio:16/9;overflow:hidden;cursor:ew-resize;touch-action:none;margin:20px 0;border:1px solid #555}
+video{position:absolute;width:100%;inset:0}
+#b{clip-path:inset(0 0 0 var(--cut,50%))}
+i{position:absolute;left:var(--cut,50%);top:0;height:100%;width:1px;background:white;mix-blend-mode:difference}
+button{font:inherit;color:inherit;background:#111;padding:.5em .8em;border:1px solid #666;cursor:pointer}
+button:hover,button:focus{color:#090909;background:white}input{flex:auto;accent-color:#fff}footer,p{color:#bbb;font-size:14px;margin:20px 0}
+</style>
+<header><h1>Kujo / Chain of Command</h1><span>1920 × 1080 &nbsp; 24 FPS</span></header>
+<footer><button data-x="100">A &nbsp; Bloodshot</button><button data-x="50">Split view</button><button data-x="0">B &nbsp; HyperFrames</button></footer>
+<main aria-label="Drag to move the split"><video id="a" src="Bloodshot.mp4" preload="auto" playsinline></video><video id="b" src="HyperFrames.mp4" preload="auto" muted playsinline></video><i></i></main>
+<nav><button id="play">Play</button><button id="prev">−1</button><button id="next">+1</button><input id="scrub" aria-label="Frame" type="range" min="0" max="1151" value="0"><output>0000 / 1152</output></nav>
+<p>Drag across the picture to compare. Pause and use ← → for precise frame matching. Audio plays from A.</p>
+<nav id="shots"></nav>
+<script>
+const $=s=>document.querySelector(s), a=$('#a'), b=$('#b'), stage=$('main'), scrub=$('#scrub');
+const split=x=>stage.style.setProperty('--cut',Math.max(0,Math.min(100,x))+'%');
+document.querySelectorAll('[data-x]').forEach(button=>button.onclick=()=>split(button.dataset.x));
+const drag=e=>{const r=stage.getBoundingClientRect();split((e.clientX-r.left)*100/r.width)};
+stage.onpointerdown=e=>{stage.setPointerCapture(e.pointerId);drag(e)};
+stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId))drag(e)};
+function display(n){scrub.value=n;$('output').value=String(n+1).padStart(4,'0')+' / 1152'}
+function seek(n){
+  a.pause();b.pause();$('#play').textContent='Play';
+  n=Math.min(1151,Math.max(0,n));display(n);
+  a.currentTime=b.currentTime=(n+.25)/24;
+}
+function tick(){
+  if(a.paused)return;
+  display(Math.min(1151,Math.floor(a.currentTime*24)));
+  if(!b.seeking && Math.abs(b.currentTime-a.currentTime)>.065)b.currentTime=a.currentTime;
+  requestAnimationFrame(tick);
+}
+$('#play').onclick=async()=>{
+  if(!a.paused)return seek(+scrub.value);
+  if(+scrub.value===1151)seek(0);
+  await Promise.all([a.play(),b.play()]);$('#play').textContent='Pause';tick();
+};
+a.onended=()=>seek(1151);
+$('#prev').onclick=()=>seek(+scrub.value-1);
+$('#next').onclick=()=>seek(+scrub.value+1);
+scrub.oninput=()=>seek(+scrub.value);
+document.onkeydown=e=>{if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();seek(+scrub.value+(e.key==='ArrowRight'?1:-1))}};
+['Opening','28 roles','Brief','Spec','Patch 1','Test','Review','Failure','Patch 2','Retest','Handoff','Kujo'].forEach((s,i)=>{
+ const btn=document.createElement('button');btn.textContent=s;btn.onclick=()=>seek(i*96+48);$('#shots').append(btn);
+});
+display(0);
+</script></html>
