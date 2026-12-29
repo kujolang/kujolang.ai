@@ -1,0 +1,70 @@
+{
+  "wide": {
+    "run": "software-factory-launch-2026-11-13T04-53-26-722Z",
+    "width": 1920,
+    "height": 1080,
+    "frames": 360,
+    "sha256": "c51ed721819491349b336f3ea2b962e59d079609b33b682e6b7f58865f0d2b2b",
+    "technical": "PASS",
+    "playback": "REVIEW_INCOMPLETE",
+    "scenes": [
+      "compositions/shot-1.html",
+      "compositions/shot-2.html",
+      "compositions/shot-3.html",
+      "compositions/shot-4.html"
+    ],
+    "handoffs": [
+      "producer",
+      "creative-director",
+      "asset-scout",
+      "media-generator",
+      "hyperframes-editor",
+      "video-critic"
+    ],
+    "inputs": [
+      "factory-floor",
+      "converter-app",
+      "kujo-logo",
+      "departure-mono"
+    ]
+  },
+  "first": {
+    "run": "software-factory-social-2026-11-13T04-56-02-034Z",
+    "width": 1080,
+    "height": 1920,
+    "frames": 360,
+    "sha256": "ef4b500924681c1250665f4b3a89c0018eb01476d2576c57f73b1c2d628309f8",
+    "technical": "PASS",
+    "playback": "REVIEW_INCOMPLETE"
+  },
+  "tall": {
+    "run": "software-factory-social-2026-11-13T05-05-01-969Z",
+    "width": 1080,
+    "height": 1920,
+    "frames": 360,
+    "sha256": "56f47b0ac82cbf705b05b88d192d2e698cfb8c767445e0e75bab8e5c0a118876",
+    "technical": "PASS",
+    "playback": "REVIEW_INCOMPLETE",
+    "revision": "First portrait used wide screenshots that were too small. Registered portrait capture and full-card crop; same controller.",
+    "scenes": [
+      "compositions/shot-1.html",
+      "compositions/shot-2.html",
+      "compositions/shot-3.html",
+      "compositions/shot-4.html"
+    ],
+    "handoffs": [
+      "producer",
+      "creative-director",
+      "asset-scout",
+      "media-generator",
+      "hyperframes-editor",
+      "video-critic"
+    ],
+    "inputs": [
+      "factory-floor-portrait",
+      "converter-app-portrait",
+      "kujo-logo",
+      "departure-mono"
+    ]
+  }
+}

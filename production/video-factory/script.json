@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.08,
+      "end": 4.04,
+      "text": "Your launch needs a widescreen video and a vertical cut.",
+      "spoken": "Your launch needs a widescreen video and a vertical cut."
+    },
+    {
+      "start": 4.15,
+      "end": 7.99,
+      "text": "Shrink the wide shot, and the details disappear.",
+      "spoken": "Shrink the wide shot, and the details disappear."
+    },
+    {
+      "start": 8.1,
+      "end": 12.26,
+      "text": "With Kujo VideoOps Factory, give your agents a brief for each format.",
+      "spoken": "With Koojo Video Ops Factory, give your agents a brief for each format."
+    },
+    {
+      "start": 12.35,
+      "end": 16.34,
+      "text": "They plan the shots and check the assets.",
+      "spoken": "They plan the shots and check the assets."
+    },
+    {
+      "start": 16.45,
+      "end": 20.28,
+      "text": "You get editable scenes and a record of every handoff.",
+      "spoken": "You get editable scenes and a record of every handoff."
+    },
+    {
+      "start": 20.4,
+      "end": 24.49,
+      "text": "Watch both cuts. Same story, framed for each screen.",
+      "spoken": "Watch both cuts. Same story, framed for each screen."
+    },
+    {
+      "start": 24.6,
+      "end": 28.3,
+      "text": "Both passed technical checks. Playback review is still yours.",
+      "spoken": "Both passed technical checks. Playback review is still yours."
+    },
+    {
+      "start": 28.4,
+      "end": 31.89,
+      "text": "Inspect the cuts. Decide what ships.",
+      "spoken": "Inspect the cuts. Decide what ships."
+    }
+  ]
+}
