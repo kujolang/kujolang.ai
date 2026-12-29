@@ -1,0 +1,93 @@
+{
+  "version": "kujo 1.11.0",
+  "steps": [
+    {
+      "command": "kujo run cart.kujo",
+      "exit": 0,
+      "result": "36",
+      "file": "func total(price,qty){\nreturn price*qty\n}\nprint(total(12,3))\n"
+    },
+    {
+      "command": "kujo format cart.kujo --check --json",
+      "exit": 4,
+      "result": {
+        "changed": true,
+        "command": "format",
+        "file": "cart.kujo",
+        "formatted_source": "func total(price, qty){\n    return price * qty\n}\nprint(total(12, 3))\n",
+        "options": {
+          "check": true,
+          "indent": 4,
+          "line_length": 100,
+          "sort_imports": true,
+          "write": false
+        },
+        "status": "needs_formatting"
+      },
+      "file": "func total(price,qty){\nreturn price*qty\n}\nprint(total(12,3))\n"
+    },
+    {
+      "command": "kujo format cart.kujo --json",
+      "exit": 0,
+      "result": {
+        "changed": true,
+        "command": "format",
+        "file": "cart.kujo",
+        "formatted_source": "func total(price, qty){\n    return price * qty\n}\nprint(total(12, 3))\n",
+        "options": {
+          "check": false,
+          "indent": 4,
+          "line_length": 100,
+          "sort_imports": true,
+          "write": false
+        },
+        "status": "preview"
+      },
+      "file": "func total(price,qty){\nreturn price*qty\n}\nprint(total(12,3))\n"
+    },
+    {
+      "command": "kujo format cart.kujo --write --json",
+      "exit": 0,
+      "result": {
+        "changed": true,
+        "command": "format",
+        "file": "cart.kujo",
+        "formatted_source": null,
+        "options": {
+          "check": false,
+          "indent": 4,
+          "line_length": 100,
+          "sort_imports": true,
+          "write": true
+        },
+        "status": "written"
+      },
+      "file": "func total(price, qty){\n    return price * qty\n}\nprint(total(12, 3))\n"
+    },
+    {
+      "command": "kujo format cart.kujo --check --json",
+      "exit": 0,
+      "result": {
+        "changed": false,
+        "command": "format",
+        "file": "cart.kujo",
+        "formatted_source": "func total(price, qty){\n    return price * qty\n}\nprint(total(12, 3))\n",
+        "options": {
+          "check": true,
+          "indent": 4,
+          "line_length": 100,
+          "sort_imports": true,
+          "write": false
+        },
+        "status": "already_formatted"
+      },
+      "file": "func total(price, qty){\n    return price * qty\n}\nprint(total(12, 3))\n"
+    },
+    {
+      "command": "kujo run cart.kujo",
+      "exit": 0,
+      "result": "36",
+      "file": "func total(price, qty){\n    return price * qty\n}\nprint(total(12, 3))\n"
+    }
+  ]
+}

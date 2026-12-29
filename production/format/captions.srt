@@ -1,0 +1,38 @@
+1
+00:00:00,050 --> 00:00:03,740
+Stop spending code reviews
+on spaces and indentation.
+
+2
+00:00:04,270 --> 00:00:07,127
+Your agent can catch
+both with Kujo format.
+
+3
+00:00:08,500 --> 00:00:12,324
+Check this cart file.
+Exit four. It needs formatting.
+
+4
+00:00:12,570 --> 00:00:16,489
+Preview the fix in JSON.
+The file stays untouched.
+
+5
+00:00:16,680 --> 00:00:20,602
+Add the write flag.
+Watch the spacing snap into place.
+
+6
+00:00:20,760 --> 00:00:24,435
+Check again. Exit zero.
+The formatting passes.
+
+7
+00:00:24,800 --> 00:00:28,634
+Run the calculation again.
+Same result. Thirty-six.
+
+8
+00:00:28,750 --> 00:00:29,943
+Kujo format.

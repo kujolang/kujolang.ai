@@ -1,0 +1,15 @@
+Stop spending code reviews on spaces and indentation.
+
+Your agent can catch both with Kujo format.
+
+Check this cart file. Exit four. It needs formatting.
+
+Preview the fix in JSON. The file stays untouched.
+
+Add the write flag. Watch the spacing snap into place.
+
+Check again. Exit zero. The formatting passes.
+
+Run the calculation again. Same result. Thirty-six.
+
+Kujo format.

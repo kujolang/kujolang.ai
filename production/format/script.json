@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.17,
+      "text": "Stop spending code reviews on spaces and indentation.",
+      "spoken": "Stop spending code reviews on spaces and indentation."
+    },
+    {
+      "start": 4.27,
+      "end": 8.4,
+      "text": "Your agent can catch both with Kujo format.",
+      "spoken": "Your agent can catch both with Koojo format."
+    },
+    {
+      "start": 8.5,
+      "end": 12.47,
+      "text": "Check this cart file. Exit four. It needs formatting.",
+      "spoken": "Check this cart file. Exit four. It needs formatting."
+    },
+    {
+      "start": 12.57,
+      "end": 16.58,
+      "text": "Preview the fix in JSON. The file stays untouched.",
+      "spoken": "Preview the fix in JSON. The file stays untouched."
+    },
+    {
+      "start": 16.68,
+      "end": 20.66,
+      "text": "Add the write flag. Watch the spacing snap into place.",
+      "spoken": "Add the write flag. Watch the spacing snap into place."
+    },
+    {
+      "start": 20.76,
+      "end": 24.7,
+      "text": "Check again. Exit zero. The formatting passes.",
+      "spoken": "Check again. Exit zero. The formatting passes."
+    },
+    {
+      "start": 24.8,
+      "end": 28.65,
+      "text": "Run the calculation again. Same result. Thirty-six.",
+      "spoken": "Run the calculation again. Same result. Thirty-six."
+    },
+    {
+      "start": 28.75,
+      "end": 31.97,
+      "text": "Kujo format.",
+      "spoken": "Koojo format."
+    }
+  ]
+}

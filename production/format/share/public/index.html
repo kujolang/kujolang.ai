@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kujo format</title>
+  <meta
+    name="description"
+    content="See an agent check, preview and format a Kujo file before review."
+  />
+  <meta
+    property="og:image"
+    content="https://kujo-format-1110.devio-digital.workers.dev/poster-mono.jpg"
+  />
+  <style>
+    * {
+      font-synthesis: none;
+    }
+    b,
+    strong {
+      font-weight: 400;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    @font-face {
+      font-family: "Departure Mono";
+      src: url(DepartureMono-Regular.woff2) format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+    body {
+      margin: 0;
+      background: white;
+      color: black;
+      font:
+        16px/1.5 "Departure Mono",
+        monospace;
+    }
+    main {
+      width: min(92vw, 1160px, 132vh);
+      margin: 4vh auto;
+    }
+    header,
+    footer,
+    h1 {
+      display: flex;
+      gap: 1em;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    h1 {
+      font-size: clamp(20px, 3vw, 30px);
+      font-weight: 400;
+      gap: 0.55em;
+      margin-right: auto;
+    }
+    video {
+      width: 100%;
+      aspect-ratio: 16/9;
+      display: block;
+      background: white;
+      border-block: 2px solid black;
+    }
+    video::cue {
+      font-family: "Departure Mono", monospace;
+      color: white;
+      background: black;
+    }
+    footer {
+      margin-top: 1.4em;
+    }
+    span {
+      margin-right: auto;
+    }
+    a {
+      color: black;
+      text-underline-offset: 5px;
+    }
+    header a,
+    a[download] {
+      background: black;
+      color: white;
+      padding: 0.45em 0.85em;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 1em 0;
+      border-bottom: 2px solid;
+    }
+    h2 {
+      font-size: 1.3em;
+      font-weight: 400;
+    }
+    button {
+      border: 2px solid;
+      font: inherit;
+      background: white;
+      color: black;
+      padding: 0.55em 0.8em;
+      margin: 0 0.7em 0.6em 0;
+      cursor: pointer;
+    }
+    button:hover,
+    button:focus-visible {
+      background: black;
+      color: white;
+      border-color: black;
+    }
+    pre {
+      font: inherit;
+      font-size: clamp(13px, 3.3vw, 25px);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      padding: 1em;
+      background: #111;
+      color: white;
+    }
+    button[aria-pressed="true"] {
+      background: black;
+      color: white;
+    }
+  </style>
+  <main>
+    <header>
+      <h1><img src="K.svg" width="36" height="36" alt="" />Kujo format</h1>
+      <a href="https://kujolang.ai/ecosystem/kujo/">Explore Kujo</a>
+    </header>
+    <video
+      controls
+      playsinline
+      preload="metadata"
+      poster="poster-mono.jpg"
+      src="Format.mp4"
+      aria-label="Kujo format"
+    >
+      <track kind="captions" src="captions.vtt" srclang="en" label="English" />
+    </video>
+    <footer>
+      <span>00:32 · 1080p · English CC</span
+      ><a href="transcript.txt">Transcript</a
+      ><a download href="Format.mp4">Download MP4</a>
+    </footer>
+    <section>
+      <h2>Give your agent a formatting check</h2>
+      <button data-time="8.45">Check</button
+      ><button data-time="12.52">Preview</button
+      ><button data-time="16.62">Write</button>
+      <p>
+        Kujo reports a formatting mismatch with exit code 4. An agent can read
+        the proposed changes in JSON before it writes the file. The second check
+        exits with code 0.
+      </p>
+      <h2>Inspect cart.kujo</h2>
+      <button data-step="1" aria-pressed="true">Before</button
+      ><button data-step="2" aria-pressed="false">Preview</button
+      ><button data-step="4" aria-pressed="false">After</button>
+      <div aria-live="polite">
+        <pre id="sample"></pre>
+        <p id="result"></p>
+      </div>
+      <p>
+        These results come from a local Kujo 1.11.0 run. Both versions printed
+        36 for this input. The formatting check alone doesn't test the
+        calculation.
+      </p>
+      <footer>
+        <a href="proof.json">Recorded commands and JSON</a
+        ><a
+          href="https://github.com/kujolang/kujo/blob/main/docs/CLI_MACHINE_READABLE_CONTRACTS.md"
+          >CLI reference</a
+        >
+      </footer>
+    </section>
+  </main>
+  <script>
+    fetch("proof.json")
+      .then((r) => r.json())
+      .then(({ steps }) => {
+        const buttons = document.querySelectorAll("button[data-step]");
+        for (const button of buttons)
+          button.onclick = () => {
+            const { command, exit, result, file } = steps[button.dataset.step];
+            document.querySelector("#sample").textContent =
+              result.status === "preview" ? result.formatted_source : file;
+            document.querySelector("#result").textContent =
+              command + " · " + result.status + " · exit " + exit;
+            for (const b of buttons)
+              b.setAttribute("aria-pressed", String(button === b));
+          };
+        buttons[0].click();
+      })
+      .catch(
+        () =>
+          (document.querySelector("#result").textContent =
+            "Open the recorded JSON below to inspect the results."),
+      );
+    const video = document.querySelector("video");
+    for (const button of document.querySelectorAll("button[data-time]"))
+      button.onclick = () => {
+        video.currentTime = Number(button.dataset.time);
+        video.play();
+      };
+  </script>
+</html>
