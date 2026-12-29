@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.2,
+      "text": "Thirty-eight tools. Does your agent need all of them at once?",
+      "spoken": "Thirty-eight tools. Does your agent need all of them at once?"
+    },
+    {
+      "start": 4.3,
+      "end": 8.2,
+      "text": "With Kujo C M D, Command Code starts with just five.",
+      "spoken": "With Koojo C M D, Command Code starts with just five."
+    },
+    {
+      "start": 8.3,
+      "end": 12.5,
+      "text": "Pick a profile to match the job. Restart to switch.",
+      "spoken": "Pick a profile to match the job. Restart to switch."
+    },
+    {
+      "start": 12.6,
+      "end": 16.6,
+      "text": "Ask your agent to review a change and check release readiness.",
+      "spoken": "Ask your agent to review a change and check release readiness."
+    },
+    {
+      "start": 16.7,
+      "end": 20.6,
+      "text": "PatchBrief spots the change. ShipCheck flags a missing readme.",
+      "spoken": "PatchBrief spots the change. ShipCheck flags a missing readme."
+    },
+    {
+      "start": 20.7,
+      "end": 24.4,
+      "text": "Each call leaves a receipt you can inspect.",
+      "spoken": "Each call leaves a receipt you can inspect."
+    },
+    {
+      "start": 24.5,
+      "end": 28.45,
+      "text": "Scout needs to write a report? You approve it first.",
+      "spoken": "Scout needs to write a report? You approve it first."
+    },
+    {
+      "start": 28.55,
+      "end": 31.92,
+      "text": "Choose your tools. Keep control.",
+      "spoken": "Choose your tools. Keep control."
+    }
+  ]
+}

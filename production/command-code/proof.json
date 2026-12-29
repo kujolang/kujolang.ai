@@ -1,0 +1,156 @@
+{
+  "revision": "f2c35c2d1fbbae8f26da85372e5288333b9f3058",
+  "profiles": {
+    "Essentials": [
+      "kujo_ability_catalog",
+      "kujo_ability_receipts",
+      "kujo_scout_inspect",
+      "kujo_patchbrief_summarize",
+      "kujo_shipcheck_scan"
+    ],
+    "Review": [
+      "kujo_ability_catalog",
+      "kujo_ability_receipts",
+      "kujo_scout_inspect",
+      "kujo_patchbrief_summarize",
+      "kujo_shipcheck_scan",
+      "kujo_changebucket_measure",
+      "kujo_fence_check",
+      "kujo_spec_validate",
+      "kujo_scent_pack",
+      "kujo_concord_scan",
+      "kujo_versionseal_validate",
+      "kujo_packwrite_validate",
+      "kujo_packwrite_summary",
+      "kujo_tribunal_validate",
+      "kujo_dossier_validate",
+      "kujo_dossier_report",
+      "kujo_howl_validate",
+      "kujo_lens_flow_validate"
+    ],
+    "Ship": [
+      "kujo_ability_catalog",
+      "kujo_ability_receipts",
+      "kujo_scout_inspect",
+      "kujo_patchbrief_summarize",
+      "kujo_shipcheck_scan",
+      "kujo_changebucket_measure",
+      "kujo_fence_check",
+      "kujo_spec_validate",
+      "kujo_scent_pack",
+      "kujo_concord_scan",
+      "kujo_versionseal_validate",
+      "kujo_packwrite_validate",
+      "kujo_packwrite_summary",
+      "kujo_tribunal_validate",
+      "kujo_dossier_validate",
+      "kujo_dossier_report",
+      "kujo_howl_validate",
+      "kujo_lens_flow_validate",
+      "kujo_eval_run",
+      "kujo_runledger_report",
+      "kujo_runledger_start",
+      "kujo_runledger_finish",
+      "kujo_casefile_capture",
+      "kujo_watchdog_record",
+      "kujo_redact_scan",
+      "kujo_redact_sanitize",
+      "kujo_tribunal_review",
+      "kujo_howl_render",
+      "kujo_lens_check"
+    ],
+    "Full": [
+      "kujo_ability_catalog",
+      "kujo_ability_receipts",
+      "kujo_scout_inspect",
+      "kujo_patchbrief_summarize",
+      "kujo_shipcheck_scan",
+      "kujo_changebucket_measure",
+      "kujo_fence_check",
+      "kujo_spec_validate",
+      "kujo_scent_pack",
+      "kujo_concord_scan",
+      "kujo_versionseal_validate",
+      "kujo_packwrite_validate",
+      "kujo_packwrite_summary",
+      "kujo_tribunal_validate",
+      "kujo_dossier_validate",
+      "kujo_dossier_report",
+      "kujo_howl_validate",
+      "kujo_lens_flow_validate",
+      "kujo_eval_run",
+      "kujo_runledger_report",
+      "kujo_runledger_start",
+      "kujo_runledger_finish",
+      "kujo_casefile_capture",
+      "kujo_watchdog_record",
+      "kujo_redact_scan",
+      "kujo_redact_sanitize",
+      "kujo_tribunal_review",
+      "kujo_howl_render",
+      "kujo_lens_check",
+      "kujo_dispatch_validate",
+      "kujo_dispatch_run",
+      "kujo_rag_query",
+      "kujo_rag_ingest",
+      "kujo_watchdog_health",
+      "kujo_muzzle_run",
+      "kujo_kennel_validate",
+      "kujo_kennel_install",
+      "kujo_packwrite_init"
+    ]
+  },
+  "calls": [
+    {
+      "evidence": {
+        "language": "JavaScript",
+        "path": "cart.js"
+      },
+      "status": "succeeded",
+      "name": "kujo_patchbrief_summarize",
+      "args": {
+        "path": ".",
+        "format": "json"
+      },
+      "ok": true,
+      "receipt": "receipt-252e87f0-f4f8-4732-b307-63dd28afb72c"
+    },
+    {
+      "evidence": {
+        "detail": "Add a README.md with install and usage instructions",
+        "message": "No README file found",
+        "name": "readme",
+        "passed": 0,
+        "severity": "error"
+      },
+      "status": "succeeded",
+      "name": "kujo_shipcheck_scan",
+      "args": {
+        "path": "."
+      },
+      "ok": true,
+      "receipt": "receipt-e4ce58eb-38bc-46f2-aaac-7a3dfcd33ef2"
+    },
+    {
+      "status": "approval_required",
+      "name": "kujo_scout_inspect",
+      "args": {
+        "path": ".",
+        "quick": true,
+        "output_dir": ".kujo/scout",
+        "_kujo": {
+          "invocationId": "scout-1",
+          "idempotencyKey": "scout-1"
+        }
+      },
+      "ok": false,
+      "code": "ability_approval_required",
+      "receipt": "receipt-cc6d7c48-b089-45f5-bc6f-1d1b57b5d3e6"
+    }
+  ],
+  "diff": [
+    "-export const free = total => total > 50;",
+    "+export const free = total => total >= 50;"
+  ],
+  "verified": true
+}

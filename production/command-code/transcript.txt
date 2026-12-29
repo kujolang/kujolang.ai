@@ -1,0 +1,15 @@
+Thirty-eight tools. Does your agent need all of them at once?
+
+With Kujo C M D, Command Code starts with just five.
+
+Pick a profile to match the job. Restart to switch.
+
+Ask your agent to review a change and check release readiness.
+
+PatchBrief spots the change. ShipCheck flags a missing readme.
+
+Each call leaves a receipt you can inspect.
+
+Scout needs to write a report? You approve it first.
+
+Choose your tools. Keep control.

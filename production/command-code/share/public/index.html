@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kujo · CMD for Command Code</title>
+  <meta
+    name="description"
+    content="Give Command Code five tools to start. See a real release check and the approval required for a report."
+  />
+  <meta
+    property="og:image"
+    content="https://kujo-cmd-f2c35c2.devio-digital.workers.dev/poster-mono.jpg"
+  />
+  <style>
+    * {
+      font-synthesis: none;
+    }
+    b,
+    strong {
+      font-weight: 400;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    @font-face {
+      font-family: "Departure Mono";
+      src: url(DepartureMono-Regular.woff2) format("woff2");
+      font-weight: 400;
+      font-display: swap;
+    }
+    body {
+      margin: 0;
+      background: white;
+      color: black;
+      font:
+        16px/1.5 "Departure Mono",
+        monospace;
+    }
+    main {
+      width: min(92vw, 1160px, 132vh);
+      margin: 4vh auto;
+    }
+    header,
+    footer,
+    h1 {
+      display: flex;
+      gap: 1em;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    h1 {
+      font-size: clamp(20px, 3vw, 30px);
+      font-weight: 400;
+      gap: 0.55em;
+      margin-right: auto;
+    }
+    video {
+      width: 100%;
+      aspect-ratio: 16/9;
+      display: block;
+      background: white;
+      border-block: 2px solid black;
+    }
+    video::cue {
+      font-family: "Departure Mono", monospace;
+      color: white;
+      background: black;
+    }
+    footer {
+      margin-top: 1.4em;
+    }
+    span {
+      margin-right: auto;
+    }
+    a {
+      color: black;
+      text-underline-offset: 5px;
+    }
+    header a,
+    a[download] {
+      background: black;
+      color: white;
+      padding: 0.45em 0.85em;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 1em 0;
+      border-bottom: 2px solid;
+    }
+    h2 {
+      font-size: 1.3em;
+      font-weight: 400;
+    }
+    button {
+      border: 2px solid;
+      font: inherit;
+      background: white;
+      color: black;
+      padding: 0.55em 0.8em;
+      margin: 0 0.7em 0.6em 0;
+      cursor: pointer;
+    }
+    button:hover,
+    button:focus-visible {
+      background: black;
+      color: white;
+      border-color: black;
+    }
+  </style>
+  <main>
+    <header>
+      <h1>
+        <img src="K.svg" width="36" height="36" alt="" />Kujo / CMD for Command
+        Code
+      </h1>
+      <a href="https://kujolang.ai/ecosystem/kujo-cmd/">Explore Kujo CMD</a>
+    </header>
+    <video
+      controls
+      playsinline
+      preload="metadata"
+      poster="poster-mono.jpg"
+      src="Command.mp4"
+      aria-label="Kujo CMD for Command Code"
+    >
+      <track kind="captions" src="captions.vtt" srclang="en" label="English" />
+    </video>
+    <footer>
+      <span>00:32 · 1080p · English CC</span
+      ><a href="transcript.txt">Transcript</a
+      ><a download href="Command.mp4">Download MP4</a>
+    </footer>
+    <section>
+      <h2>Which tools does your agent need?</h2>
+      <nav aria-label="Jump to a scene">
+        <button data-time="4.22">Profiles</button>
+        <button data-time="12.55">Release check</button>
+        <button data-time="24.45">Write approval</button>
+      </nav>
+      <p>
+        Kujo CMD connects Command Code to 38 tools through one local MCP server.
+        Essentials exposes five by default. Change profiles and restart Command
+        Code to update the list.
+      </p>
+      <p>
+        We sent the illustrated agent calls directly to the MCP server in a
+        temporary Git project. PatchBrief identified cart.js and ShipCheck found
+        a missing README. Both calls returned receipts. Scout stopped for
+        approval before writing a report.
+      </p>
+      <footer>
+        <a href="proof.json">Captured results</a
+        ><a href="https://github.com/kujolang/kujo-cmd">Setup instructions</a>
+      </footer>
+    </section>
+  </main>
+  <script>
+    const video = document.querySelector("video");
+    for (const button of document.querySelectorAll("button[data-time]"))
+      button.onclick = () => {
+        video.currentTime = Number(button.dataset.time);
+        video.play();
+      };
+  </script>
+</html>

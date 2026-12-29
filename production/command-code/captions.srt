@@ -1,0 +1,38 @@
+1
+00:00:00,050 --> 00:00:04,157
+Thirty-eight tools.
+Does your agent need all of them at once?
+
+2
+00:00:04,300 --> 00:00:08,166
+With Kujo C M D, Command
+Code starts with just five.
+
+3
+00:00:08,300 --> 00:00:12,068
+Pick a profile to match the job.
+Restart to switch.
+
+4
+00:00:12,600 --> 00:00:16,359
+Ask your agent to review a change
+and check release readiness.
+
+5
+00:00:16,700 --> 00:00:20,567
+PatchBrief spots the change.
+ShipCheck flags a missing readme.
+
+6
+00:00:20,700 --> 00:00:23,108
+Each call leaves a
+receipt you can inspect.
+
+7
+00:00:24,500 --> 00:00:27,970
+Scout needs to write a report?
+You approve it first.
+
+8
+00:00:28,550 --> 00:00:31,027
+Choose your tools. Keep control.
