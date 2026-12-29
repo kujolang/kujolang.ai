@@ -1,0 +1,181 @@
+{
+  "requests": [
+    {
+      "messages": [
+        {
+          "content": "Can build 42 ship?",
+          "role": "user"
+        }
+      ],
+      "model": "build-fixture",
+      "stream": false,
+      "tools": [
+        {
+          "function": {
+            "name": "tests",
+            "parameters": {
+              "properties": {},
+              "type": "object"
+            }
+          },
+          "type": "function"
+        },
+        {
+          "function": {
+            "name": "approval",
+            "parameters": {
+              "properties": {},
+              "type": "object"
+            }
+          },
+          "type": "function"
+        }
+      ]
+    },
+    {
+      "messages": [
+        {
+          "content": "Can build 42 ship?",
+          "role": "user"
+        },
+        {
+          "content": null,
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "function": {
+                "arguments": "{}",
+                "name": "tests"
+              },
+              "id": "call_1",
+              "type": "function"
+            },
+            {
+              "function": {
+                "arguments": "{}",
+                "name": "approval"
+              },
+              "id": "call_2",
+              "type": "function"
+            }
+          ]
+        },
+        {
+          "content": "passed",
+          "name": "tests",
+          "role": "tool",
+          "tool_call_id": "call_1"
+        },
+        {
+          "content": "pending",
+          "name": "approval",
+          "role": "tool",
+          "tool_call_id": "call_2"
+        }
+      ],
+      "model": "build-fixture",
+      "stream": false,
+      "tools": [
+        {
+          "function": {
+            "name": "tests",
+            "parameters": {
+              "properties": {},
+              "type": "object"
+            }
+          },
+          "type": "function"
+        },
+        {
+          "function": {
+            "name": "approval",
+            "parameters": {
+              "properties": {},
+              "type": "object"
+            }
+          },
+          "type": "function"
+        }
+      ]
+    }
+  ],
+  "output": {
+    "ready": false,
+    "reply": {
+      "finish_reason": "stop",
+      "headers": {
+        "connection": "close",
+        "content-type": "application/json",
+        "transfer-encoding": "chunked"
+      },
+      "json": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "Hold build 42. Approval is pending.",
+              "role": "assistant"
+            }
+          }
+        ],
+        "model": "build-fixture"
+      },
+      "message": "Hold build 42. Approval is pending.",
+      "messages": [
+        {
+          "content": "Can build 42 ship?",
+          "role": "user"
+        },
+        {
+          "content": null,
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "function": {
+                "arguments": "{}",
+                "name": "tests"
+              },
+              "id": "call_1",
+              "type": "function"
+            },
+            {
+              "function": {
+                "arguments": "{}",
+                "name": "approval"
+              },
+              "id": "call_2",
+              "type": "function"
+            }
+          ]
+        },
+        {
+          "content": "passed",
+          "name": "tests",
+          "role": "tool",
+          "tool_call_id": "call_1"
+        },
+        {
+          "content": "pending",
+          "name": "approval",
+          "role": "tool",
+          "tool_call_id": "call_2"
+        },
+        {
+          "content": "Hold build 42. Approval is pending.",
+          "role": "assistant"
+        }
+      ],
+      "model": "build-fixture",
+      "provider": "",
+      "status": 200,
+      "steps": 2,
+      "text": "{\"model\":\"build-fixture\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"Hold build 42. Approval is pending.\"},\"finish_reason\":\"stop\"}]}",
+      "tool_calls": []
+    },
+    "results": {
+      "approval": "pending",
+      "tests": "passed"
+    }
+  }
+}

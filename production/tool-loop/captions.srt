@@ -1,0 +1,41 @@
+1
+00:00:00,030 --> 00:00:03,380
+Tests passed. Why did the agent say hold?
+
+2
+00:00:04,030 --> 00:00:06,718
+Trace the answer back to both tool calls.
+
+3
+00:00:08,030 --> 00:00:10,598
+We asked if build 42 could ship.
+
+4
+00:00:12,030 --> 00:00:14,999
+Our sample model requests
+tests and approval.
+
+5
+00:00:16,030 --> 00:00:18,058
+The app supplies both results.
+
+6
+00:00:20,030 --> 00:00:23,179
+Kujo pairs each reply with its call ID.
+
+7
+00:00:24,030 --> 00:00:27,056
+Tests passed. Approval is still pending.
+
+8
+00:00:28,030 --> 00:00:30,028
+Both replies go back together.
+
+9
+00:00:32,030 --> 00:00:35,679
+The model says hold.
+Our code checks independently.
+
+10
+00:00:36,030 --> 00:00:38,838
+Kujo. Follow every tool call.

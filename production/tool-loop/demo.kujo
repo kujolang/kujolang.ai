@@ -1,0 +1,20 @@
+func tool(name) {
+    return {"type":"function", "function":{"name":name, "parameters":{"type":"object","properties":{}}}}
+}
+
+let results := {"tests":"passed", "approval":"pending"}
+let answer := ai_tool_loop("Can build 42 ship?", {
+    "endpoint":"http://127.0.0.1:38871/v1/chat/completions",
+    "model":"build-fixture",
+    "tools":[tool("tests"), tool("approval")],
+    "tool_results":results,
+    "max_steps":2,
+    "cassette":{"mode":"strict","dir":"tapes"}
+})
+match answer {
+    case Ok(reply): {
+        let ready := results["tests"] == "passed" && results["approval"] == "approved"
+        print(to_json({"reply":reply, "results":results, "ready":ready}))
+    }
+    case Err(error): { print(to_json(error)) }
+}

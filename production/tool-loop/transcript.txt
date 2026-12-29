@@ -1,0 +1,19 @@
+Tests passed. Why did the agent say hold?
+
+Trace the answer back to both tool calls.
+
+We asked if build 42 could ship.
+
+Our sample model requests tests and approval.
+
+The app supplies both results.
+
+Kujo pairs each reply with its call ID.
+
+Tests passed. Approval is still pending.
+
+Both replies go back together.
+
+The model says hold. Our code checks independently.
+
+Kujo. Follow every tool call.

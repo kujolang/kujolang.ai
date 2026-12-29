@@ -1,0 +1,90 @@
+{
+  "_cassette_version": 1,
+  "request_meta": {
+    "hash": "62a71a94ad8c8f26c6994f6f727297f12bc9e76ea1de02c1bfafc28d4d71c22c",
+    "surface": "ai_tool_loop",
+    "endpoint": "http://127.0.0.1:38871/v1/chat/completions",
+    "model": "build-fixture",
+    "normalized": {
+      "_hash_version": 1,
+      "body": {
+        "messages": [
+          {
+            "content": "Can build 42 ship?",
+            "role": "user"
+          },
+          {
+            "content": null,
+            "role": "assistant",
+            "tool_calls": [
+              {
+                "function": {
+                  "arguments": "{}",
+                  "name": "tests"
+                },
+                "id": "call_1",
+                "type": "function"
+              },
+              {
+                "function": {
+                  "arguments": "{}",
+                  "name": "approval"
+                },
+                "id": "call_2",
+                "type": "function"
+              }
+            ]
+          },
+          {
+            "content": "passed",
+            "name": "tests",
+            "role": "tool",
+            "tool_call_id": "call_1"
+          },
+          {
+            "content": "pending",
+            "name": "approval",
+            "role": "tool",
+            "tool_call_id": "call_2"
+          }
+        ],
+        "model": "build-fixture",
+        "stream": false,
+        "tools": [
+          {
+            "function": {
+              "name": "tests",
+              "parameters": {
+                "properties": {},
+                "type": "object"
+              }
+            },
+            "type": "function"
+          },
+          {
+            "function": {
+              "name": "approval",
+              "parameters": {
+                "properties": {},
+                "type": "object"
+              }
+            },
+            "type": "function"
+          }
+        ]
+      },
+      "endpoint": "http://127.0.0.1:38871/v1/chat/completions",
+      "headers": [],
+      "model": "build-fixture"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "connection": "close",
+      "content-type": "application/json",
+      "transfer-encoding": "chunked"
+    },
+    "body": "{\"model\":\"build-fixture\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"Hold build 42. Approval is pending.\"},\"finish_reason\":\"stop\"}]}"
+  }
+}
