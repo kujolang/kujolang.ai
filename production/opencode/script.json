@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.04,
+      "end": 4.1,
+      "text": "The scan succeeded. The release check failed. How?",
+      "spoken": "The scan succeeded. The release check failed. How?"
+    },
+    {
+      "start": 4.2,
+      "end": 8.45,
+      "text": "In OpenCode, ask Kujo’s Ship specialist what’s blocking release.",
+      "spoken": "In OpenCode, ask Koojo’s Ship specialist what’s blocking release."
+    },
+    {
+      "start": 8.53,
+      "end": 12.35,
+      "text": "It can run ShipCheck locally. Here’s our actual scan.",
+      "spoken": "It can run Ship Check locally. Here’s our actual scan."
+    },
+    {
+      "start": 12.45,
+      "end": 16.4,
+      "text": "Sixteen checks. Eleven warnings. One error.",
+      "spoken": "Sixteen checks. Eleven warnings. One error."
+    },
+    {
+      "start": 16.5,
+      "end": 20.45,
+      "text": "The blocker? We forgot the changelog.",
+      "spoken": "The blocker? We forgot the changelog."
+    },
+    {
+      "start": 20.55,
+      "end": 24.5,
+      "text": "We add the missing file and run the same check again.",
+      "spoken": "We add the missing file and run the same check again."
+    },
+    {
+      "start": 24.6,
+      "end": 28.7,
+      "text": "The gate passes. All eleven warnings still need review.",
+      "spoken": "The gate passes. All eleven warnings still need review."
+    },
+    {
+      "start": 28.8,
+      "end": 31.96,
+      "text": "Kujo for OpenCode. Check before you ship.",
+      "spoken": "Koojo for OpenCode. Check before you ship."
+    }
+  ]
+}

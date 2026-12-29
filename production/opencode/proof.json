@@ -1,0 +1,263 @@
+{
+  "specialists": [
+    "kujo-understand",
+    "kujo-build",
+    "kujo-review",
+    "kujo-browser",
+    "kujo-workflow",
+    "kujo-ship"
+  ],
+  "runs": [
+    {
+      "receipt_id": "receipt-cbfac9d5-dc48-4ccd-bf99-4ae6f323b060",
+      "status": "succeeded",
+      "checks": [
+        {
+          "detail": "",
+          "message": "Git repository detected",
+          "name": "git-repo",
+          "passed": 1,
+          "severity": "info"
+        },
+        {
+          "detail": "",
+          "message": "README found: README.md",
+          "name": "readme",
+          "passed": 1,
+          "severity": "info"
+        },
+        {
+          "detail": "Consider adding a LICENSE file",
+          "message": "No LICENSE file found",
+          "name": "license",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Add a .gitignore to exclude build artifacts",
+          "message": "No .gitignore found",
+          "name": "ignore-files",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "",
+          "message": "Test directory found: tests/",
+          "name": "tests-exist",
+          "passed": 1,
+          "severity": "info"
+        },
+        {
+          "detail": "Add a lint script or Makefile target",
+          "message": "No lint command detected",
+          "name": "lint-command",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Add a format script or Makefile target",
+          "message": "No format command detected",
+          "name": "format-command",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Consider adding CI (e.g., .github/workflows/ci.yml)",
+          "message": "No CI configuration detected",
+          "name": "ci-config",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Add an 'Install' or 'Quick Start' section",
+          "message": "README may lack install instructions",
+          "name": "readme-install",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Add a 'Usage' section with examples",
+          "message": "README may lack usage instructions",
+          "name": "readme-usage",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Add examples to help users get started",
+          "message": "No examples/ or demo/ directory found",
+          "name": "examples",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Consider adding a docs/ directory",
+          "message": "No docs/ directory found",
+          "name": "docs",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "",
+          "message": "VERSION file found: 1.0.0",
+          "name": "version-metadata",
+          "passed": 1,
+          "severity": "info"
+        },
+        {
+          "detail": "Add a CHANGELOG.md to track version changes",
+          "message": "No changelog found",
+          "name": "changelog",
+          "passed": 0,
+          "severity": "error"
+        },
+        {
+          "detail": "Add kennel.toml for Kujo package metadata (if this is a Kujo project)",
+          "message": "No kennel.toml found",
+          "name": "kennel-manifest",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Define 'entry' in kennel.toml [kujo] section or add a main .kujo script",
+          "message": "No clear entry point detected",
+          "name": "entry-point",
+          "passed": 0,
+          "severity": "warning"
+        }
+      ],
+      "summary": {
+        "failed_errors": 1,
+        "gate_passed": 0,
+        "passed": 4,
+        "total_checks": 16,
+        "warnings": 11
+      }
+    },
+    {
+      "receipt_id": "receipt-8fef5591-4a8f-4f2e-a51d-f7b993dd5a0f",
+      "status": "succeeded",
+      "checks": [
+        {
+          "detail": "",
+          "message": "Git repository detected",
+          "name": "git-repo",
+          "passed": 1,
+          "severity": "info"
+        },
+        {
+          "detail": "",
+          "message": "README found: README.md",
+          "name": "readme",
+          "passed": 1,
+          "severity": "info"
+        },
+        {
+          "detail": "Consider adding a LICENSE file",
+          "message": "No LICENSE file found",
+          "name": "license",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Add a .gitignore to exclude build artifacts",
+          "message": "No .gitignore found",
+          "name": "ignore-files",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "",
+          "message": "Test directory found: tests/",
+          "name": "tests-exist",
+          "passed": 1,
+          "severity": "info"
+        },
+        {
+          "detail": "Add a lint script or Makefile target",
+          "message": "No lint command detected",
+          "name": "lint-command",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Add a format script or Makefile target",
+          "message": "No format command detected",
+          "name": "format-command",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Consider adding CI (e.g., .github/workflows/ci.yml)",
+          "message": "No CI configuration detected",
+          "name": "ci-config",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Add an 'Install' or 'Quick Start' section",
+          "message": "README may lack install instructions",
+          "name": "readme-install",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Add a 'Usage' section with examples",
+          "message": "README may lack usage instructions",
+          "name": "readme-usage",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Add examples to help users get started",
+          "message": "No examples/ or demo/ directory found",
+          "name": "examples",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Consider adding a docs/ directory",
+          "message": "No docs/ directory found",
+          "name": "docs",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "",
+          "message": "VERSION file found: 1.0.0",
+          "name": "version-metadata",
+          "passed": 1,
+          "severity": "info"
+        },
+        {
+          "detail": "",
+          "message": "Changelog found: CHANGELOG.md",
+          "name": "changelog",
+          "passed": 1,
+          "severity": "info"
+        },
+        {
+          "detail": "Add kennel.toml for Kujo package metadata (if this is a Kujo project)",
+          "message": "No kennel.toml found",
+          "name": "kennel-manifest",
+          "passed": 0,
+          "severity": "warning"
+        },
+        {
+          "detail": "Define 'entry' in kennel.toml [kujo] section or add a main .kujo script",
+          "message": "No clear entry point detected",
+          "name": "entry-point",
+          "passed": 0,
+          "severity": "warning"
+        }
+      ],
+      "summary": {
+        "failed_errors": 0,
+        "gate_passed": 1,
+        "passed": 5,
+        "total_checks": 16,
+        "warnings": 11
+      }
+    }
+  ],
+  "tool": "kujo_shipcheck_scan"
+}

@@ -1,0 +1,37 @@
+1
+00:00:00,040 --> 00:00:04,070
+The scan succeeded.
+The release check failed. How?
+
+2
+00:00:04,200 --> 00:00:08,410
+In OpenCode, ask Kujo’s Ship
+specialist what’s blocking release.
+
+3
+00:00:08,530 --> 00:00:11,990
+It can run ShipCheck locally.
+Here’s our actual scan.
+
+4
+00:00:12,450 --> 00:00:16,369
+Sixteen checks.
+Eleven warnings. One error.
+
+5
+00:00:16,500 --> 00:00:19,113
+The blocker? We forgot the changelog.
+
+6
+00:00:20,550 --> 00:00:23,582
+We add the missing file and
+run the same check again.
+
+7
+00:00:24,600 --> 00:00:28,648
+The gate passes.
+All eleven warnings still need review.
+
+8
+00:00:28,800 --> 00:00:31,928
+Kujo for OpenCode. Check before you ship.

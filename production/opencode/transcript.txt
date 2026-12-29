@@ -1,0 +1,15 @@
+The scan succeeded. The release check failed. How?
+
+In OpenCode, ask Kujo’s Ship specialist what’s blocking release.
+
+It can run ShipCheck locally. Here’s our actual scan.
+
+Sixteen checks. Eleven warnings. One error.
+
+The blocker? We forgot the changelog.
+
+We add the missing file and run the same check again.
+
+The gate passes. All eleven warnings still need review.
+
+Kujo for OpenCode. Check before you ship.
