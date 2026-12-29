@@ -1,0 +1,24 @@
+// Toy topic weights in the order login, timeout, deploy.
+let titles := [
+    "Roll back a deploy", "Reset a password", "Slow sign-in",
+    "Deploy checklist", "Build timeout", "Login after deploy",
+    "Session timeout", "Deploy permissions", "Upgrade stalled",
+    "Login failures", "Reset a session", "Request timeout"
+]
+let vectors := [
+    [0,0,4], [3,0,0], [3,3,0], [0,1,4], [0,3,2], [3,0,3],
+    [1,2,0], [1,0,4], [0,2,3], [4,1,0], [2,1,1], [0,4,0]
+]
+func shortlist(query, k) {
+    let hits := vec_top_k(query, vectors, k)
+    mut context := []
+    for hit in hits {
+        context = push(context, titles[hit["index"]])
+    }
+    print(to_json({"query":query,"k":k,"hits":hits,"context":context}))
+}
+print(to_json({"titles":titles,"vectors":vectors}))
+shortlist([1,1,0], 2)
+shortlist([1,1,0], 1)
+shortlist([1,1,0], 4)
+shortlist([0,0,1], 2)

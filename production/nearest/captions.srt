@@ -1,0 +1,44 @@
+1
+00:00:00,030 --> 00:00:02,845
+Give your agent two
+leads instead of twelve.
+
+2
+00:00:04,030 --> 00:00:06,620
+A user reports a timeout during login.
+
+3
+00:00:08,030 --> 00:00:10,495
+Which runbooks should
+the agent open first?
+
+4
+00:00:12,030 --> 00:00:14,788
+We gave each title three topic weights.
+
+5
+00:00:16,030 --> 00:00:18,302
+Kujo ranks these vectors locally.
+
+6
+00:00:20,030 --> 00:00:22,672
+Closer angles mean higher similarity.
+
+7
+00:00:24,030 --> 00:00:27,906
+Slow sign-in comes first.
+Session timeout comes second.
+
+8
+00:00:28,030 --> 00:00:30,986
+Ask for four, and two
+more titles make the cut.
+
+9
+00:00:32,030 --> 00:00:35,217
+Switch to deployment.
+The shortlist changes.
+
+10
+00:00:36,030 --> 00:00:38,637
+Kujo. Rank before you read.

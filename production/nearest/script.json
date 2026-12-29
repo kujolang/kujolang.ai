@@ -1,0 +1,73 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.03,
+      "end": 3.98,
+      "text": "Give your agent two leads instead of twelve.",
+      "spoken": "Give your agent two leads instead of twelve."
+    },
+    {
+      "start": 4.03,
+      "end": 7.98,
+      "text": "A user reports a timeout during login.",
+      "spoken": "A user reports a timeout during login."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "Which runbooks should the agent open first?",
+      "spoken": "Which runbooks should the agent open first?"
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "We gave each title three topic weights.",
+      "spoken": "We gave each title three topic weights."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "Kujo ranks these vectors locally.",
+      "spoken": "Koo-Joe ranks these vectors locally."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "Closer angles mean higher similarity.",
+      "spoken": "Closer angles mean higher similarity."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "Slow sign-in comes first. Session timeout comes second.",
+      "spoken": "Slow sign-in comes first. Session timeout comes second."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Ask for four, and two more titles make the cut.",
+      "spoken": "Ask for four, and two more titles make the cut."
+    },
+    {
+      "start": 32.03,
+      "end": 35.98,
+      "text": "Switch to deployment. The shortlist changes.",
+      "spoken": "Switch to deployment. The shortlist changes."
+    },
+    {
+      "start": 36.03,
+      "end": 39.98,
+      "text": "Kujo. Rank before you read.",
+      "spoken": "Koo-Joe. Rank before you read."
+    }
+  ]
+}

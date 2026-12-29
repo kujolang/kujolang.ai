@@ -1,0 +1,173 @@
+[
+  {
+    "titles": [
+      "Roll back a deploy",
+      "Reset a password",
+      "Slow sign-in",
+      "Deploy checklist",
+      "Build timeout",
+      "Login after deploy",
+      "Session timeout",
+      "Deploy permissions",
+      "Upgrade stalled",
+      "Login failures",
+      "Reset a session",
+      "Request timeout"
+    ],
+    "vectors": [
+      [
+        0,
+        0,
+        4
+      ],
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        3,
+        3,
+        0
+      ],
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        3,
+        0,
+        3
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        4
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        4,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        0,
+        4,
+        0
+      ]
+    ]
+  },
+  {
+    "context": [
+      "Slow sign-in",
+      "Session timeout"
+    ],
+    "hits": [
+      {
+        "index": 2,
+        "score": 0.9999999999999998
+      },
+      {
+        "index": 6,
+        "score": 0.9486832980505138
+      }
+    ],
+    "k": 2,
+    "query": [
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "context": [
+      "Slow sign-in"
+    ],
+    "hits": [
+      {
+        "index": 2,
+        "score": 0.9999999999999998
+      }
+    ],
+    "k": 1,
+    "query": [
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "context": [
+      "Slow sign-in",
+      "Session timeout",
+      "Reset a session",
+      "Login failures"
+    ],
+    "hits": [
+      {
+        "index": 2,
+        "score": 0.9999999999999998
+      },
+      {
+        "index": 6,
+        "score": 0.9486832980505138
+      },
+      {
+        "index": 10,
+        "score": 0.8660254037844387
+      },
+      {
+        "index": 9,
+        "score": 0.8574929257125441
+      }
+    ],
+    "k": 4,
+    "query": [
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "context": [
+      "Roll back a deploy",
+      "Deploy checklist"
+    ],
+    "hits": [
+      {
+        "index": 0,
+        "score": 1.0
+      },
+      {
+        "index": 3,
+        "score": 0.9701425001453319
+      }
+    ],
+    "k": 2,
+    "query": [
+      0,
+      0,
+      1
+    ]
+  }
+]

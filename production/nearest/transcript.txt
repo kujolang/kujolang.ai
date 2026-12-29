@@ -1,0 +1,19 @@
+Give your agent two leads instead of twelve.
+
+A user reports a timeout during login.
+
+Which runbooks should the agent open first?
+
+We gave each title three topic weights.
+
+Kujo ranks these vectors locally.
+
+Closer angles mean higher similarity.
+
+Slow sign-in comes first. Session timeout comes second.
+
+Ask for four, and two more titles make the cut.
+
+Switch to deployment. The shortlist changes.
+
+Kujo. Rank before you read.
