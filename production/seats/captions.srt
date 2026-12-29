@@ -1,0 +1,40 @@
+1
+00:00:00,050 --> 00:00:03,178
+Catch an overbooking bug
+before tickets go live.
+
+2
+00:00:04,090 --> 00:00:07,785
+One hundred eighty-six seats.
+Every seat sold.
+
+3
+00:00:08,030 --> 00:00:10,412
+But the booking code still says open.
+
+4
+00:00:12,030 --> 00:00:15,341
+Your agent runs Kujo test
+against the expected output.
+
+5
+00:00:16,030 --> 00:00:19,450
+Three cases. Only the exact limit fails.
+
+6
+00:00:20,030 --> 00:00:23,128
+The code waits until
+sales exceed capacity.
+
+7
+00:00:24,030 --> 00:00:27,831
+Your agent fixes one character
+and keeps the test intact.
+
+8
+00:00:28,030 --> 00:00:30,794
+Run it again. Full means full.
+
+9
+00:00:32,030 --> 00:00:35,369
+Kujo test. Make your agent prove the fix.

@@ -1,0 +1,67 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.04,
+      "text": "Catch an overbooking bug before tickets go live.",
+      "spoken": "Catch an overbooking bug before tickets go live."
+    },
+    {
+      "start": 4.09,
+      "end": 7.98,
+      "text": "One hundred eighty-six seats. Every seat sold.",
+      "spoken": "One hundred eighty-six seats. Every seat sold."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "But the booking code still says open.",
+      "spoken": "But the booking code still says open."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Your agent runs Kujo test against the expected output.",
+      "spoken": "Your agent runs Koojo test against the expected output."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "Three cases. Only the exact limit fails.",
+      "spoken": "Three cases. Only the exact limit fails."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "The code waits until sales exceed capacity.",
+      "spoken": "The code waits until sales exceed capacity."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "Your agent fixes one character and keeps the test intact.",
+      "spoken": "Your agent fixes one character and keeps the test intact."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Run it again. Full means full.",
+      "spoken": "Run it again. Full means full."
+    },
+    {
+      "start": 32.03,
+      "end": 35.97,
+      "text": "Kujo test. Make your agent prove the fix.",
+      "spoken": "Koojo test. Make your agent prove the fix."
+    }
+  ]
+}

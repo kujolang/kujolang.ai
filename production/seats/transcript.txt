@@ -1,0 +1,17 @@
+Catch an overbooking bug before tickets go live.
+
+One hundred eighty-six seats. Every seat sold.
+
+But the booking code still says open.
+
+Your agent runs Kujo test against the expected output.
+
+Three cases. Only the exact limit fails.
+
+The code waits until sales exceed capacity.
+
+Your agent fixes one character and keeps the test intact.
+
+Run it again. Full means full.
+
+Kujo test. Make your agent prove the fix.

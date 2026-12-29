@@ -1,0 +1,19 @@
+{
+  "test": "from booking import seats\nfor n in [185, 186, 187] {\n    print(n, seats(n))\n}\n",
+  "command": "kujo test --runtime vm",
+  "expected": "185 OPEN\n186 FULL\n187 FULL\n",
+  "before": {
+    "source": "export func seats(sold) {\n    if sold > 186 { return \"FULL\" }\n    return \"OPEN\"\n}\n",
+    "output": "185 OPEN\n186 OPEN\n187 FULL\n",
+    "exit": 3,
+    "stdout": "[✗] tests/seats.kujo\nExpected:\n185 OPEN\n186 FULL\n187 FULL\nGot (vm)\n185 OPEN\n186 OPEN\n187 FULL\n\n\n[✓] Passed 0/1 tests\n[i] Fixture outcomes: passed=0, failed=1, skipped=0, expected_fail=0, runnable=1, discovered=1\n[i] Runtime strategy: vm (vm_primary=0)",
+    "stderr": ""
+  },
+  "after": {
+    "source": "export func seats(sold) {\n    if sold >= 186 { return \"FULL\" }\n    return \"OPEN\"\n}\n",
+    "output": "185 OPEN\n186 FULL\n187 FULL\n",
+    "exit": 0,
+    "stdout": "[✓] tests/seats.kujo\n\n[✓] Passed 1/1 tests\n[i] Fixture outcomes: passed=1, failed=0, skipped=0, expected_fail=0, runnable=1, discovered=1\n[i] Runtime strategy: vm (vm_primary=1)",
+    "stderr": ""
+  }
+}
