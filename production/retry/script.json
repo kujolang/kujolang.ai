@@ -1,0 +1,73 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.03,
+      "end": 3.98,
+      "text": "Keep ninety-nine finished reviews. Retry just one.",
+      "spoken": "Keep ninety-nine finished reviews. Retry just one."
+    },
+    {
+      "start": 4.03,
+      "end": 7.98,
+      "text": "Our agent queues a hundred code changes.",
+      "spoken": "Our agent queues a hundred code changes."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "The test server rate limits the last one.",
+      "spoken": "The test server rate limits the last one."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "How long should the agent wait?",
+      "spoken": "How long should the agent wait?"
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "Turn on structured errors in Kujo.",
+      "spoken": "Turn on structured errors in Koo-Joe."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "Two seconds become two thousand milliseconds.",
+      "spoken": "Two seconds become two thousand milliseconds."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "Our script checks the error and the delay.",
+      "spoken": "Our script checks the error and the delay."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "It waits, then retries job one hundred.",
+      "spoken": "It waits, then retries job one hundred."
+    },
+    {
+      "start": 32.03,
+      "end": 35.98,
+      "text": "A hundred jobs finished. Just one extra request.",
+      "spoken": "A hundred jobs finished. Just one extra request."
+    },
+    {
+      "start": 36.03,
+      "end": 39.98,
+      "text": "Kujo. Retry what failed.",
+      "spoken": "Koo-Joe. Retry what failed."
+    }
+  ]
+}

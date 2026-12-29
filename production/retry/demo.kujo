@@ -1,0 +1,36 @@
+// A sequential code review queue with one bounded retry per job.
+let options := {
+    "endpoint":"http://127.0.0.1:38681/v1/chat/completions",
+    "model":"review-fixture",
+    "structured_errors":true
+}
+
+func review(job, options) {
+    let prompt := "Review this change:\n- return n\n+ return n + " + to_string(job)
+    mut attempt := 1
+    while attempt <= 2 {
+        match ai_chat(prompt, options) {
+            case Ok(reply): {
+                print(to_json({"job":job,"attempt":attempt,"reply":reply["message"]}))
+                return true
+            }
+            case Err(err): {
+                let delay := err["retry_after_ms"]
+                print(to_json({"job":job,"attempt":attempt,"kind":err["kind"],"http_status":err["http_status"],"retry_after_ms":delay}))
+                if attempt == 2 || err["kind"] != "rate_limited" { return false }
+                if delay == null || delay < 0 || delay > 5000 { return false }
+                sleep(delay)
+                attempt += 1
+            }
+        }
+    }
+    return false
+}
+
+mut job := 1
+mut done := 0
+while job <= 100 {
+    if review(job, options) { done += 1 }
+    job += 1
+}
+print(to_json({"completed":done}))

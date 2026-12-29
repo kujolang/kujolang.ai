@@ -1,0 +1,19 @@
+Keep ninety-nine finished reviews. Retry just one.
+
+Our agent queues a hundred code changes.
+
+The test server rate limits the last one.
+
+How long should the agent wait?
+
+Turn on structured errors in Kujo.
+
+Two seconds become two thousand milliseconds.
+
+Our script checks the error and the delay.
+
+It waits, then retries job one hundred.
+
+A hundred jobs finished. Just one extra request.
+
+Kujo. Retry what failed.

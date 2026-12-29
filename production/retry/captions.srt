@@ -1,0 +1,42 @@
+1
+00:00:00,030 --> 00:00:03,945
+Keep ninety-nine finished reviews.
+Retry just one.
+
+2
+00:00:04,030 --> 00:00:06,769
+Our agent queues a hundred code changes.
+
+3
+00:00:08,030 --> 00:00:10,547
+The test server rate limits the last one.
+
+4
+00:00:12,030 --> 00:00:13,950
+How long should the agent wait?
+
+5
+00:00:16,030 --> 00:00:18,351
+Turn on structured errors in Kujo.
+
+6
+00:00:20,030 --> 00:00:23,333
+Two seconds become two
+thousand milliseconds.
+
+7
+00:00:24,030 --> 00:00:26,643
+Our script checks the error and the delay.
+
+8
+00:00:28,030 --> 00:00:31,287
+It waits, then retries job one hundred.
+
+9
+00:00:32,030 --> 00:00:35,845
+A hundred jobs finished.
+Just one extra request.
+
+10
+00:00:36,030 --> 00:00:38,506
+Kujo. Retry what failed.
