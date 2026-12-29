@@ -1,0 +1,23 @@
+Your coding agent says it’s fixed. Who checked?
+
+Kujo’s Chain of Command gives you twenty-eight specialist roles.
+
+The General Commander assigns a duplicate shipment bug.
+
+The rule? One shipment per order.
+
+Our first patch filters duplicates by product.
+
+The same order arrives twice. The test passes.
+
+The Code Reviewer asks, what if two customers buy it?
+
+Two orders. One shipment. One order went missing.
+
+The Core Developer switches to order IDs.
+
+The Test Runner checks both cases. Both pass.
+
+The Release Verifier recommends. You decide.
+
+Kujo. Chain of Command.

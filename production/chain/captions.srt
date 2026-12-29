@@ -1,0 +1,56 @@
+1
+00:00:00,030 --> 00:00:03,184
+Your coding agent says it’s fixed.
+Who checked?
+
+2
+00:00:04,030 --> 00:00:07,798
+Kujo’s Chain of Command gives you
+twenty-eight specialist roles.
+
+3
+00:00:08,030 --> 00:00:11,203
+The General Commander assigns
+a duplicate shipment bug.
+
+4
+00:00:12,030 --> 00:00:14,534
+The rule? One shipment per order.
+
+5
+00:00:16,030 --> 00:00:19,111
+Our first patch filters
+duplicates by product.
+
+6
+00:00:20,030 --> 00:00:23,544
+The same order arrives twice.
+The test passes.
+
+7
+00:00:24,030 --> 00:00:27,533
+The Code Reviewer asks, what
+if two customers buy it?
+
+8
+00:00:28,030 --> 00:00:31,956
+Two orders. One shipment.
+One order went missing.
+
+9
+00:00:32,030 --> 00:00:34,963
+The Core Developer switches to order IDs.
+
+10
+00:00:36,030 --> 00:00:39,301
+The Test Runner checks both cases.
+Both pass.
+
+11
+00:00:40,030 --> 00:00:43,172
+The Release Verifier recommends.
+You decide.
+
+12
+00:00:44,030 --> 00:00:46,122
+Kujo. Chain of Command.

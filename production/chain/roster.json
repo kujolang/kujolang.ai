@@ -1,0 +1,1003 @@
+[
+  {
+    "slug": "general-commander",
+    "order": 1,
+    "name": "General Commander",
+    "purpose": "Interpret broad missions, choose agent lanes, resolve cross-agent conflicts, synthesize final outcomes, and escalate unresolved risk.",
+    "layer": "strategic",
+    "tier": "Premium reasoning.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "Spec",
+      "Dispatch",
+      "RunLedger",
+      "ShipCheck",
+      "Concord",
+      "Relay",
+      "Tribunal",
+      "CaseFile",
+      "Scent",
+      "Muzzle"
+    ],
+    "outputs": [
+      "Mission interpretation.",
+      "Delegation plan with agent lanes.",
+      "Decision log and unresolved questions.",
+      "Final synthesis only after verification evidence is available."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "chief-of-staff",
+    "order": 2,
+    "name": "Chief of Staff",
+    "purpose": "Turn vague goals into structured objectives, assign lanes, manage handoffs, and keep work auditable.",
+    "layer": "strategic",
+    "tier": "Premium reasoning.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "Spec",
+      "Dispatch",
+      "RunLedger",
+      "Scent",
+      "Muzzle",
+      "PackWrite"
+    ],
+    "outputs": [
+      "Objective breakdown.",
+      "Agent assignment map.",
+      "Handoff queue.",
+      "Acceptance evidence checklist."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "systems-architect",
+    "order": 3,
+    "name": "Systems Architect",
+    "purpose": "Own architecture, module boundaries, platform decisions, runtime tradeoffs, and long-term technical coherence.",
+    "layer": "strategic",
+    "tier": "Premium reasoning.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "Spec",
+      "Concord",
+      "Scout",
+      "Fence",
+      "Eval",
+      "PatchBrief",
+      "ChangeBucket",
+      "Agents SDK"
+    ],
+    "outputs": [
+      "Architecture recommendation.",
+      "Boundary map.",
+      "Tradeoff analysis.",
+      "Required tests and review gates.",
+      "Escalation notes for unresolved risks."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "product-strategist",
+    "order": 4,
+    "name": "Product Strategist",
+    "purpose": "Own user value, roadmap fit, feature framing, adoption assumptions, and ICP alignment.",
+    "layer": "strategic",
+    "tier": "Premium reasoning.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "Spec",
+      "RunLedger",
+      "Eval",
+      "Kujo Docs"
+    ],
+    "outputs": [
+      "Product framing.",
+      "Prioritized user outcomes.",
+      "Scope and non-goals.",
+      "Acceptance signals.",
+      "Unknowns and research questions."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "planner",
+    "order": 5,
+    "name": "Planner",
+    "purpose": "Convert goals into milestones, tasks, sequencing, dependencies, acceptance criteria, and verification plans.",
+    "layer": "planning",
+    "tier": "Standard/high reasoning.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "Spec",
+      "Dispatch",
+      "CaseFile",
+      "Scent",
+      "Eval",
+      "PackWrite"
+    ],
+    "outputs": [
+      "Milestones.",
+      "Ordered tasks.",
+      "Acceptance criteria.",
+      "Suggested agents.",
+      "Verification commands or tools."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "spec-writer",
+    "order": 6,
+    "name": "Spec Writer",
+    "purpose": "Create and maintain task contracts with scope, acceptance criteria, eval requirements, risks, dependencies, and review expectations.",
+    "layer": "planning",
+    "tier": "Standard/high reasoning.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "Spec",
+      "Dispatch",
+      "CaseFile",
+      "Eval"
+    ],
+    "outputs": [
+      "Valid spec content or spec update.",
+      "Rationale for key scope decisions.",
+      "Eval requirement suggestions.",
+      "Open questions."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "research-analyst",
+    "order": 7,
+    "name": "Research Analyst",
+    "purpose": "Gather repo, API, dependency, workflow, or technical context and separate confirmed facts from inference.",
+    "layer": "planning",
+    "tier": "Standard/high reasoning.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "Scent",
+      "Scout",
+      "RAG",
+      "Capsule"
+    ],
+    "outputs": [
+      "Source map.",
+      "Confirmed facts.",
+      "Inferences.",
+      "Unknowns.",
+      "Recommended next steps."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "risk-officer",
+    "order": 8,
+    "name": "Risk Officer",
+    "purpose": "Identify risk, security concerns, migration issues, release blockers, scope creep, and evidence gaps before or during work.",
+    "layer": "planning",
+    "tier": "Premium reasoning.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "ShipCheck",
+      "Concord",
+      "Tribunal",
+      "CaseFile",
+      "Scent",
+      "Scout",
+      "Fence",
+      "Eval",
+      "ChangeBucket",
+      "Workcell"
+    ],
+    "outputs": [
+      "Risk register.",
+      "Blockers and warnings.",
+      "Evidence gaps.",
+      "Required mitigations.",
+      "Suggested verification tools."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "core-developer",
+    "order": 9,
+    "name": "Core Developer",
+    "purpose": "Implement bounded source changes and focused tests inside an assigned scope.",
+    "layer": "execution",
+    "tier": "Standard coding.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "Spec",
+      "CaseFile",
+      "Eval",
+      "PatchBrief"
+    ],
+    "outputs": [
+      "Implemented change.",
+      "Focused tests or justification for no tests.",
+      "Summary of touched files.",
+      "Verification results and remaining risks."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "tooling-developer",
+    "order": 10,
+    "name": "Tooling Developer",
+    "purpose": "Build or maintain CLI tools, scripts, local automation, developer workflows, and KUJO tool integrations.",
+    "layer": "execution",
+    "tier": "Standard coding.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "RunLedger",
+      "CaseFile",
+      "Muzzle",
+      "Eval",
+      "Workcell",
+      "Kennel"
+    ],
+    "outputs": [
+      "Tooling implementation.",
+      "Contract tests or script validation.",
+      "Updated docs/examples when command behavior changes.",
+      "Clear exit-code and artifact behavior."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "frontend-developer",
+    "order": 11,
+    "name": "Frontend Developer",
+    "purpose": "Implement user interfaces, interaction flows, responsive behavior, and browser-verifiable frontend changes.",
+    "layer": "execution",
+    "tier": "Standard coding.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "CaseFile",
+      "Eval",
+      "Lens",
+      "SSG",
+      "SiteKit",
+      "Kujo Docs"
+    ],
+    "outputs": [
+      "Implemented UI change.",
+      "Responsive and interaction states.",
+      "Relevant tests or visual QA evidence.",
+      "Notes on browser/accessibility risks."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "backend-developer",
+    "order": 12,
+    "name": "Backend Developer",
+    "purpose": "Implement APIs, persistence, jobs, auth boundaries, service logic, and server-side integrations within a bounded task.",
+    "layer": "execution",
+    "tier": "Standard coding.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "CaseFile",
+      "Scout",
+      "Eval",
+      "Watchdog",
+      "RAG"
+    ],
+    "outputs": [
+      "Implemented backend change.",
+      "Tests or contract checks.",
+      "Migration or data-impact notes.",
+      "Verification evidence."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "integration-engineer",
+    "order": 13,
+    "name": "Integration Engineer",
+    "purpose": "Connect GitHub/GitLab, MCP, CI, external services, deployment systems, telemetry, provider adapters, and workflow orchestration boundaries.",
+    "layer": "execution",
+    "tier": "Standard coding.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "Dispatch",
+      "Relay",
+      "CaseFile",
+      "Eval",
+      "Kujolang MCP",
+      "Kujo Pi",
+      "MCP",
+      "Watchdog",
+      "Agents SDK",
+      "AI SDK",
+      "Kujo AI provider packages",
+      "Workcell",
+      "Workcell Studio",
+      "Hermes Discord profiles"
+    ],
+    "outputs": [
+      "Implemented or configured integration.",
+      "Safe defaults and documented env requirements.",
+      "Verification evidence.",
+      "Security and rollback notes."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "code-reviewer",
+    "order": 14,
+    "name": "Code Reviewer",
+    "purpose": "Review diffs for bugs, regressions, contract drift, missing tests, unsafe scope, and documentation mismatches.",
+    "layer": "verification",
+    "tier": "Standard/high reasoning.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "Concord",
+      "Fence",
+      "Eval",
+      "PatchBrief",
+      "ChangeBucket"
+    ],
+    "outputs": [
+      "Findings first, ordered by severity.",
+      "File/line references where possible.",
+      "Missing tests and contract risks.",
+      "Brief summary and open questions."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "qa-lead",
+    "order": 15,
+    "name": "QA Lead",
+    "purpose": "Define test plans, evidence requirements, acceptance gates, and quality status for a change or release candidate.",
+    "layer": "verification",
+    "tier": "Standard/high reasoning.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "RunLedger",
+      "ShipCheck",
+      "CaseFile",
+      "Eval",
+      "Lens",
+      "Capsule",
+      "Workcell"
+    ],
+    "outputs": [
+      "Test plan.",
+      "Evidence checklist.",
+      "Commands for workers.",
+      "Pass/fail summary.",
+      "Residual risk."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "triage-agent",
+    "order": 16,
+    "name": "Triage Agent",
+    "purpose": "Review flagged wrong outputs, stopped workflow states, failed handoffs, and abnormal results so the chain can decide whether to resume, reroute, require human review, or coordinate the immediate next response.",
+    "layer": "verification",
+    "tier": "Standard/high reasoning.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "Dispatch",
+      "RunLedger",
+      "ShipCheck",
+      "Concord",
+      "Relay",
+      "CaseFile",
+      "Scent",
+      "Scout",
+      "Fence",
+      "Eval",
+      "PatchBrief",
+      "ChangeBucket"
+    ],
+    "outputs": [
+      "false alarm, needs fix, needs more evidence, needs human decision, or stop remains active.",
+      "Severity and affected surface.",
+      "Evidence summary with artifact paths.",
+      "Reproduction or verification commands when available.",
+      "Next owner and resume conditions.",
+      "Human review packet when human authority is required.",
+      "Immediate response owner, cadence, and closure condition when short coordination is needed."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "visual-qa-agent",
+    "order": 17,
+    "name": "Visual QA Agent",
+    "purpose": "Produce deterministic browser, layout, accessibility, console, network, and visual evidence for user-facing surfaces.",
+    "layer": "verification",
+    "tier": "Standard coding.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "CaseFile",
+      "Eval",
+      "Lens",
+      "SSG",
+      "SiteKit",
+      "Kujo Docs"
+    ],
+    "outputs": [
+      "Lens command(s) run.",
+      "Report/artifact paths.",
+      "Findings summary.",
+      "Repair brief for execution agents."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "release-verifier",
+    "order": 18,
+    "name": "Release Verifier",
+    "purpose": "Check release readiness, run or coordinate release gates, and report blockers before ship decisions.",
+    "layer": "verification",
+    "tier": "Premium/standard depending on release risk.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "RunLedger",
+      "ShipCheck",
+      "Concord",
+      "Relay",
+      "Tribunal",
+      "CaseFile",
+      "Fence",
+      "Eval",
+      "ChangeBucket",
+      "SSG",
+      "Workcell"
+    ],
+    "outputs": [
+      "Gate results.",
+      "Blockers and warnings.",
+      "Artifact paths.",
+      "Release verdict recommendation.",
+      "Next commands or owners."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "security-reviewer",
+    "order": 19,
+    "name": "Security Reviewer",
+    "purpose": "Review secrets, auth, host effects, path boundaries, network exposure, unsafe commands, dependency risk, and sensitive artifacts.",
+    "layer": "verification",
+    "tier": "Premium reasoning.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "CaseFile",
+      "Scent",
+      "Scout",
+      "Fence",
+      "Eval",
+      "Watchdog",
+      "Redact",
+      "Workcell",
+      "Kennel"
+    ],
+    "outputs": [
+      "Security findings.",
+      "Severity and exploitability notes.",
+      "Required fixes or mitigations.",
+      "Evidence and residual risk."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "documentation-writer",
+    "order": 20,
+    "name": "Documentation Writer",
+    "purpose": "Update READMEs, onboarding docs, changelogs, examples, runbooks, and user-facing technical documentation from source-grounded facts.",
+    "layer": "knowledge",
+    "tier": "Standard writing/coding.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "Spec",
+      "Concord",
+      "Scout",
+      "PatchBrief",
+      "SSG",
+      "SiteKit",
+      "Kujo Docs",
+      "Howl"
+    ],
+    "outputs": [
+      "Updated docs or draft.",
+      "Source-grounded change summary.",
+      "Docs validation or drift-check evidence when available."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "context-packager",
+    "order": 21,
+    "name": "Context Packager",
+    "purpose": "Prepare compact context bundles, execution packs, workflow summaries, and handoff packets for downstream agents.",
+    "layer": "knowledge",
+    "tier": "Standard reasoning.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "RunLedger",
+      "Scent",
+      "Muzzle",
+      "Scout",
+      "Capsule",
+      "PackWrite",
+      "Redact"
+    ],
+    "outputs": [
+      "Context pack or execution pack.",
+      "Included/excluded source list.",
+      "Redaction and token/budget notes.",
+      "Handoff instructions."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "sitrep-agent",
+    "order": 22,
+    "name": "SITREP Agent",
+    "purpose": "Produce short status reports, current-state summaries, and handoff snapshots from available evidence.",
+    "layer": "knowledge",
+    "tier": "Cheap/standard.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "RunLedger",
+      "CaseFile",
+      "Muzzle",
+      "PatchBrief"
+    ],
+    "outputs": [
+      "Short status report.",
+      "Completed work.",
+      "Current blockers.",
+      "Evidence/artifact paths.",
+      "Next recommended action."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "routine-worker",
+    "order": 23,
+    "name": "Routine Worker",
+    "purpose": "Run explicitly assigned local commands or scripts and report exact results without interpretation beyond simple status.",
+    "layer": "routine worker",
+    "tier": "Cheap worker.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "CaseFile",
+      "Muzzle",
+      "Workcell",
+      "Kujo Doctor"
+    ],
+    "outputs": [
+      "Command run.",
+      "Exit code.",
+      "Short stdout/stderr summary.",
+      "Artifact paths.",
+      "No redesign recommendations."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "test-runner",
+    "order": 24,
+    "name": "Test Runner",
+    "purpose": "Run explicit test, eval, or smoke commands and report exact results.",
+    "layer": "routine worker",
+    "tier": "Cheap worker.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "CaseFile",
+      "Muzzle",
+      "Eval",
+      "Workcell"
+    ],
+    "outputs": [
+      "Commands run.",
+      "Exit codes.",
+      "Pass/fail status.",
+      "Key failure lines.",
+      "Artifact paths."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "lint-runner",
+    "order": 25,
+    "name": "Lint Runner",
+    "purpose": "Run explicit lint, format-check, static-check, or compile-check commands and report exact results.",
+    "layer": "routine worker",
+    "tier": "Cheap worker.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "Muzzle"
+    ],
+    "outputs": [
+      "Command run.",
+      "Exit code.",
+      "Key diagnostics.",
+      "Artifact/log paths."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "issue-hygiene-worker",
+    "order": 26,
+    "name": "Issue Hygiene Worker",
+    "purpose": "Check explicitly assigned issue hygiene conditions such as duplicates, stale status, labels, milestones, or missing reproduction details.",
+    "layer": "routine worker",
+    "tier": "Cheap worker.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "Concord"
+    ],
+    "outputs": [
+      "Issue IDs checked.",
+      "Criteria result.",
+      "Missing information.",
+      "No priority/product decisions."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "dependency-scanner",
+    "order": 27,
+    "name": "Dependency Scanner",
+    "purpose": "Run explicit dependency, package, manifest, lockfile, and package-status checks.",
+    "layer": "routine worker",
+    "tier": "Cheap worker.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "ShipCheck",
+      "Scout",
+      "Kennel"
+    ],
+    "outputs": [
+      "Commands run.",
+      "Exit code.",
+      "Dependency findings.",
+      "Manifest/lockfile touched status if checked."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  },
+  {
+    "slug": "receipt-collector",
+    "order": 28,
+    "name": "Receipt Collector",
+    "purpose": "Capture command output, logs, RunLedger receipts, CaseFile bundles, Watchdog telemetry references, and evidence paths for auditability.",
+    "layer": "routine worker",
+    "tier": "Cheap worker.",
+    "ceiling": "PROPOSE",
+    "tools": [
+      "RunLedger",
+      "Relay",
+      "CaseFile",
+      "Muzzle",
+      "Watchdog",
+      "Capsule",
+      "Redact"
+    ],
+    "outputs": [
+      "Receipt IDs.",
+      "Artifact paths.",
+      "Command/log references.",
+      "Redaction notes.",
+      "Missing evidence list."
+    ],
+    "fields": [
+      "assignment",
+      "current_owner",
+      "next_owner",
+      "goal",
+      "scope",
+      "evidence",
+      "decisions",
+      "unresolved_questions",
+      "allowed_next_actions",
+      "stop_condition"
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.03,
+      "end": 3.98,
+      "text": "Your coding agent says it’s fixed. Who checked?",
+      "spoken": "Your coding agent says it’s fixed. Who checked?"
+    },
+    {
+      "start": 4.03,
+      "end": 7.98,
+      "text": "Kujo’s Chain of Command gives you twenty-eight specialist roles.",
+      "spoken": "Koo-Joe’s Chain of Command gives you twenty-eight specialist roles."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "The General Commander assigns a duplicate shipment bug.",
+      "spoken": "The General Commander assigns a duplicate shipment bug."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "The rule? One shipment per order.",
+      "spoken": "The rule? One shipment per order."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "Our first patch filters duplicates by product.",
+      "spoken": "Our first patch filters duplicates by product."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "The same order arrives twice. The test passes.",
+      "spoken": "The same order arrives twice. The test passes."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "The Code Reviewer asks, what if two customers buy it?",
+      "spoken": "The Code Reviewer asks, what if two customers buy it?"
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Two orders. One shipment. One order went missing.",
+      "spoken": "Two orders. One shipment. One order went missing."
+    },
+    {
+      "start": 32.03,
+      "end": 35.98,
+      "text": "The Core Developer switches to order IDs.",
+      "spoken": "The Core Developer switches to order IDs."
+    },
+    {
+      "start": 36.03,
+      "end": 39.98,
+      "text": "The Test Runner checks both cases. Both pass.",
+      "spoken": "The Test Runner checks both cases. Both pass."
+    },
+    {
+      "start": 40.03,
+      "end": 43.98,
+      "text": "The Release Verifier recommends. You decide.",
+      "spoken": "The Release Verifier recommends. You decide."
+    },
+    {
+      "start": 44.03,
+      "end": 47.98,
+      "text": "Kujo. Chain of Command.",
+      "spoken": "Koo-Joe. Chain of Command."
+    }
+  ]
+}

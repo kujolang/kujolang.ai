@@ -1,0 +1,227 @@
+[
+  {
+    "allowed_next_actions": [
+      "Define the acceptance test"
+    ],
+    "assignment": "SHIP-42",
+    "current_owner": "general-commander",
+    "decisions": [
+      "Investigate repeat shipments"
+    ],
+    "evidence": [
+      {
+        "report": "Duplicate delivery event"
+      }
+    ],
+    "goal": "Ship once per order ID",
+    "next_owner": "spec-writer",
+    "permission_mode": "PROPOSE",
+    "schema": "kujo.handoff/v1",
+    "scope": "Local two-order example only",
+    "stop_condition": "Stop on unclear scope",
+    "unresolved_questions": []
+  },
+  {
+    "allowed_next_actions": [
+      "Propose a local fix"
+    ],
+    "assignment": "SHIP-42",
+    "current_owner": "spec-writer",
+    "decisions": [
+      "One shipment per order"
+    ],
+    "evidence": [
+      {
+        "events": [
+          {
+            "customer": "Ada",
+            "order_id": "A17",
+            "product": "CAP"
+          },
+          {
+            "customer": "Ada",
+            "order_id": "A17",
+            "product": "CAP"
+          }
+        ]
+      }
+    ],
+    "goal": "Ship once per order ID",
+    "next_owner": "core-developer",
+    "permission_mode": "PROPOSE",
+    "schema": "kujo.handoff/v1",
+    "scope": "Local two-order example only",
+    "stop_condition": "Stop if order identity is unknown",
+    "unresolved_questions": []
+  },
+  {
+    "allowed_next_actions": [
+      "Run the duplicate fixture"
+    ],
+    "assignment": "SHIP-42",
+    "current_owner": "core-developer",
+    "decisions": [
+      "Trial grouping by product"
+    ],
+    "evidence": [
+      {
+        "key": "product"
+      }
+    ],
+    "goal": "Ship once per order ID",
+    "next_owner": "test-runner",
+    "permission_mode": "PROPOSE",
+    "schema": "kujo.handoff/v1",
+    "scope": "Local two-order example only",
+    "stop_condition": "Stop if the fixture fails",
+    "unresolved_questions": []
+  },
+  {
+    "allowed_next_actions": [
+      "Check missing cases"
+    ],
+    "assignment": "SHIP-42",
+    "current_owner": "test-runner",
+    "decisions": [
+      "Duplicate fixture passed"
+    ],
+    "evidence": [
+      {
+        "expected": 1,
+        "key": "product",
+        "pass": true,
+        "sent": [
+          "A17"
+        ]
+      }
+    ],
+    "goal": "Ship once per order ID",
+    "next_owner": "code-reviewer",
+    "permission_mode": "PROPOSE",
+    "schema": "kujo.handoff/v1",
+    "scope": "Local two-order example only",
+    "stop_condition": "Stop on a regression",
+    "unresolved_questions": []
+  },
+  {
+    "allowed_next_actions": [
+      "Fix the missing shipment"
+    ],
+    "assignment": "SHIP-42",
+    "current_owner": "code-reviewer",
+    "decisions": [
+      "Two orders can share one product"
+    ],
+    "evidence": [
+      {
+        "expected": 2,
+        "key": "product",
+        "pass": false,
+        "sent": [
+          "A17"
+        ]
+      }
+    ],
+    "goal": "Ship once per order ID",
+    "next_owner": "core-developer",
+    "permission_mode": "PROPOSE",
+    "schema": "kujo.handoff/v1",
+    "scope": "Local two-order example only",
+    "stop_condition": "Hold until both orders ship",
+    "unresolved_questions": []
+  },
+  {
+    "allowed_next_actions": [
+      "Run both fixtures"
+    ],
+    "assignment": "SHIP-42",
+    "current_owner": "core-developer",
+    "decisions": [
+      "Group by order ID"
+    ],
+    "evidence": [
+      {
+        "key": "order_id"
+      }
+    ],
+    "goal": "Ship once per order ID",
+    "next_owner": "test-runner",
+    "permission_mode": "PROPOSE",
+    "schema": "kujo.handoff/v1",
+    "scope": "Local two-order example only",
+    "stop_condition": "Stop on any failure",
+    "unresolved_questions": []
+  },
+  {
+    "allowed_next_actions": [
+      "Inspect both results"
+    ],
+    "assignment": "SHIP-42",
+    "current_owner": "test-runner",
+    "decisions": [
+      "Submit both checks"
+    ],
+    "evidence": [
+      {
+        "expected": 1,
+        "key": "order_id",
+        "pass": true,
+        "sent": [
+          "A17"
+        ]
+      },
+      {
+        "expected": 2,
+        "key": "order_id",
+        "pass": true,
+        "sent": [
+          "A17",
+          "B24"
+        ]
+      }
+    ],
+    "goal": "Ship once per order ID",
+    "next_owner": "release-verifier",
+    "permission_mode": "PROPOSE",
+    "schema": "kujo.handoff/v1",
+    "scope": "Local two-order example only",
+    "stop_condition": "Hold on failure or missing evidence",
+    "unresolved_questions": []
+  },
+  {
+    "allowed_next_actions": [
+      "Review the evidence"
+    ],
+    "assignment": "SHIP-42",
+    "current_owner": "release-verifier",
+    "decisions": [
+      "Recommend human review"
+    ],
+    "evidence": [
+      {
+        "expected": 1,
+        "key": "order_id",
+        "pass": true,
+        "sent": [
+          "A17"
+        ]
+      },
+      {
+        "expected": 2,
+        "key": "order_id",
+        "pass": true,
+        "sent": [
+          "A17",
+          "B24"
+        ]
+      }
+    ],
+    "goal": "Ship once per order ID",
+    "next_owner": "human",
+    "permission_mode": "PROPOSE",
+    "schema": "kujo.handoff/v1",
+    "scope": "Local two-order example only",
+    "stop_condition": "No deployment without approval",
+    "unresolved_questions": []
+  }
+]

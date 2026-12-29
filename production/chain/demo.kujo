@@ -1,0 +1,45 @@
+// Scripted handoffs, real fixture checks. No network, model or live orders.
+let order_a := {"order_id":"A17", "product":"CAP", "customer":"Ada"}
+let order_b := {"order_id":"B24", "product":"CAP", "customer":"Sam"}
+let duplicate := [order_a, order_a]
+let distinct := [order_a, order_b]
+
+func shipments(events, field, expected) {
+    mut seen := {}
+    mut sent := []
+    for event in events {
+        let key := event[field]
+        if has_key(seen, key) == 0 {
+            seen[key] = true
+            sent = push(sent, event["order_id"])
+        }
+    }
+    return {"key":field, "sent":sent, "expected":expected, "pass":len(sent) == expected}
+}
+
+func handoff(owner, next, action, evidence, decision, trigger) {
+    let packet := {
+        "schema":"kujo.handoff/v1", "assignment":"SHIP-42",
+        "current_owner":owner, "next_owner":next, "permission_mode":"PROPOSE",
+        "goal":"Ship once per order ID", "scope":"Local two-order example only",
+        "evidence":evidence, "decisions":[decision], "unresolved_questions":[],
+        "allowed_next_actions":[action], "stop_condition":trigger
+    }
+    print(to_json(packet))
+}
+
+let first := shipments(duplicate, "product", 1)
+let missed := shipments(distinct, "product", 2)
+let retest := shipments(duplicate, "order_id", 1)
+let second := shipments(distinct, "order_id", 2)
+
+handoff("general-commander","spec-writer","Define the acceptance test", [{"report":"Duplicate delivery event"}],"Investigate repeat shipments","Stop on unclear scope")
+handoff("spec-writer","core-developer","Propose a local fix", [{"events":duplicate}],"One shipment per order","Stop if order identity is unknown")
+handoff("core-developer","test-runner","Run the duplicate fixture", [{"key":"product"}],"Trial grouping by product","Stop if the fixture fails")
+handoff("test-runner","code-reviewer","Check missing cases",[first],"Duplicate fixture passed","Stop on a regression")
+handoff("code-reviewer","core-developer","Fix the missing shipment",[missed],"Two orders can share one product","Hold until both orders ship")
+handoff("core-developer","test-runner","Run both fixtures",[{"key":"order_id"}],"Group by order ID","Stop on any failure")
+handoff("test-runner","release-verifier","Inspect both results",[retest,second],"Submit both checks","Hold on failure or missing evidence")
+mut verdict := "HOLD"
+if retest["pass"] && second["pass"] { verdict = "Recommend human review" }
+handoff("release-verifier","human","Review the evidence",[retest,second],verdict,"No deployment without approval")
