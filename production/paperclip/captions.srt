@@ -1,0 +1,37 @@
+1
+00:00:00,040 --> 00:00:03,967
+Show your team why a test failed
+without pasting the whole log.
+
+2
+00:00:04,100 --> 00:00:07,964
+Shipping should be free.
+Our test caught a five-dollar charge.
+
+3
+00:00:08,100 --> 00:00:11,841
+With Kujo for Paperclip, your
+agent can capture the failure.
+
+4
+00:00:12,400 --> 00:00:16,163
+It passes the command, exit
+code, and relevant log lines.
+
+5
+00:00:16,300 --> 00:00:20,299
+Kujo kept the price mismatch
+and redacted our sample token.
+
+6
+00:00:20,600 --> 00:00:24,172
+Open Evidence History to compare
+records or download a copy.
+
+7
+00:00:24,300 --> 00:00:26,566
+You decide what to attach to the issue.
+
+8
+00:00:28,700 --> 00:00:30,304
+Kujo for Paperclip.

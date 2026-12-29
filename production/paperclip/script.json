@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.04,
+      "end": 4,
+      "text": "Show your team why a test failed without pasting the whole log.",
+      "spoken": "Show your team why a test failed without pasting the whole log."
+    },
+    {
+      "start": 4.1,
+      "end": 8,
+      "text": "Shipping should be free. Our test caught a five-dollar charge.",
+      "spoken": "Shipping should be free. Our test caught a five-dollar charge."
+    },
+    {
+      "start": 8.1,
+      "end": 12.3,
+      "text": "With Kujo for Paperclip, your agent can capture the failure.",
+      "spoken": "With Koojo for Paperclip, your agent can capture the failure."
+    },
+    {
+      "start": 12.4,
+      "end": 16.2,
+      "text": "It passes the command, exit code, and relevant log lines.",
+      "spoken": "It passes the command, exit code, and relevant log lines."
+    },
+    {
+      "start": 16.3,
+      "end": 20.5,
+      "text": "Kujo kept the price mismatch and redacted our sample token.",
+      "spoken": "Koojo kept the price mismatch and redacted our sample token."
+    },
+    {
+      "start": 20.6,
+      "end": 24.2,
+      "text": "Open Evidence History to compare records or download a copy.",
+      "spoken": "Open Evidence History to compare records or download a copy."
+    },
+    {
+      "start": 24.3,
+      "end": 28.6,
+      "text": "You decide what to attach to the issue.",
+      "spoken": "You decide what to attach to the issue."
+    },
+    {
+      "start": 28.7,
+      "end": 31.97,
+      "text": "Kujo for Paperclip.",
+      "spoken": "Koojo for Paperclip."
+    }
+  ]
+}

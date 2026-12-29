@@ -1,0 +1,15 @@
+Show your team why a test failed without pasting the whole log.
+
+Shipping should be free. Our test caught a five-dollar charge.
+
+With Kujo for Paperclip, your agent can capture the failure.
+
+It passes the command, exit code, and relevant log lines.
+
+Kujo kept the price mismatch and redacted our sample token.
+
+Open Evidence History to compare records or download a copy.
+
+You decide what to attach to the issue.
+
+Kujo for Paperclip.

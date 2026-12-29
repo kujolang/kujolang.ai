@@ -1,0 +1,22 @@
+{
+  "failure": {
+    "title": "Shipping threshold",
+    "command": "node shipping.test.js",
+    "exitCode": 1
+  },
+  "redaction": {
+    "applied": true,
+    "rulesVersion": "paperclip-defense-1+casefile-1.0.0",
+    "redactedCount": 2
+  },
+  "evidence": [
+    {
+      "kind": "log",
+      "label": "Bounded failure log",
+      "content": "FAIL  shipping at $50\nExpected $0, received $5\n[REDACTED]\n",
+      "truncated": false,
+      "originalBytes": 86,
+      "storedBytes": 58
+    }
+  ]
+}
