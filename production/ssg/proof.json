@@ -1,0 +1,58 @@
+{
+  "tools": [
+    {
+      "name": "get_site_info",
+      "readOnly": true
+    },
+    {
+      "name": "search_site",
+      "readOnly": true
+    },
+    {
+      "name": "list_content",
+      "readOnly": true
+    },
+    {
+      "name": "get_content",
+      "readOnly": true
+    }
+  ],
+  "postCount": 4,
+  "site": "Kujo SSG Starter Site",
+  "search": {
+    "query": "dashboard",
+    "results": [
+      {
+        "id": "posts:2026-04-ops-dashboard",
+        "type": "posts",
+        "title": "Building an Ops Dashboard in 72 Hours",
+        "description": "A practical sprint to replace stale weekly updates with a live operating dashboard.",
+        "url": "/blog/2026-04-ops-dashboard/",
+        "score": 60
+      }
+    ],
+    "returned_count": 1,
+    "has_more": false
+  },
+  "record": {
+    "id": "posts:2026-04-ops-dashboard",
+    "type": "posts",
+    "slug": "2026-04-ops-dashboard",
+    "url": "/blog/2026-04-ops-dashboard/",
+    "title": "Building an Ops Dashboard in 72 Hours",
+    "description": "A practical sprint to replace stale weekly updates with a live operating dashboard.",
+    "summary": "Why We Rebuilt Status Reporting We moved from static updates to a dashboard because context was getting lost between teams. What We Changed Defined five non-negotiable service indicators. Added a...",
+    "language": "en",
+    "searchable": true,
+    "taxonomies": {
+      "categories": [
+        "Engineering",
+        "Field Notes"
+      ],
+      "tags": [
+        "Workflow"
+      ]
+    },
+    "published": "2026-04-22"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.04,
+      "text": "Give agents site search without running a search server.",
+      "spoken": "Give agents site search without running a search server."
+    },
+    {
+      "start": 4.09,
+      "end": 7.98,
+      "text": "Start with one Markdown post in Kujo SSG.",
+      "spoken": "Start with one Markdown post in Koojo S S G."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "Build the site. Readers get a full article.",
+      "spoken": "Build the site. Readers get a full article."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Agents get a public index from that same build.",
+      "spoken": "Agents get a public index from that same build."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "Experimental WebMCP exposes four read-only tools.",
+      "spoken": "Experimental Web M C P exposes four read-only tools."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "Ask your agent to find the dashboard story.",
+      "spoken": "Ask your agent to find the dashboard story."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "It takes the matching ID and retrieves the record.",
+      "spoken": "It takes the matching ID and retrieves the record."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "The title, date, and link. No HTML parsing.",
+      "spoken": "The title, date, and link. No HTML parsing."
+    },
+    {
+      "start": 32.03,
+      "end": 35.97,
+      "text": "Kujo SSG.",
+      "spoken": "Koojo S S G."
+    }
+  ]
+}

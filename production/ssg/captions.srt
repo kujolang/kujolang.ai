@@ -1,0 +1,42 @@
+1
+00:00:00,050 --> 00:00:03,236
+Give agents site search without
+running a search server.
+
+2
+00:00:04,090 --> 00:00:07,297
+Start with one Markdown post in Kujo SSG.
+
+3
+00:00:08,030 --> 00:00:11,145
+Build the site.
+Readers get a full article.
+
+4
+00:00:12,030 --> 00:00:14,913
+Agents get a public index
+from that same build.
+
+5
+00:00:16,030 --> 00:00:19,958
+Experimental WebMCP exposes
+four read-only tools.
+
+6
+00:00:20,030 --> 00:00:22,616
+Ask your agent to find
+the dashboard story.
+
+7
+00:00:24,030 --> 00:00:26,994
+It takes the matching ID
+and retrieves the record.
+
+8
+00:00:28,030 --> 00:00:31,939
+The title, date, and link.
+No HTML parsing.
+
+9
+00:00:32,030 --> 00:00:33,846
+Kujo SSG.

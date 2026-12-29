@@ -1,0 +1,17 @@
+Give agents site search without running a search server.
+
+Start with one Markdown post in Kujo SSG.
+
+Build the site. Readers get a full article.
+
+Agents get a public index from that same build.
+
+Experimental WebMCP exposes four read-only tools.
+
+Ask your agent to find the dashboard story.
+
+It takes the matching ID and retrieves the record.
+
+The title, date, and link. No HTML parsing.
+
+Kujo SSG.
