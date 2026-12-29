@@ -1,0 +1,73 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.03,
+      "end": 3.98,
+      "text": "Keep agent prompts on approved routes.",
+      "spoken": "Keep agent prompts on approved routes."
+    },
+    {
+      "start": 4.03,
+      "end": 7.98,
+      "text": "Even when the server redirects them.",
+      "spoken": "Even when the server redirects them."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "Watch three local calls to the chat function.",
+      "spoken": "Watch three local calls to the chat function."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Give Kujo one allowed path prefix.",
+      "spoken": "Give Koo-Joe one allowed path prefix."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "Team chat gets the prompt and replies.",
+      "spoken": "Team chat gets the prompt and replies."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "The other path gets blocked.",
+      "spoken": "The other path gets blocked."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "Now an approved route sends a redirect.",
+      "spoken": "Now an approved route sends a redirect."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Kujo checks the new destination first.",
+      "spoken": "Koo-Joe checks the new destination first."
+    },
+    {
+      "start": 32.03,
+      "end": 35.98,
+      "text": "The log confirms it. Zero requests to the other path.",
+      "spoken": "The log confirms it. Zero requests to the other path."
+    },
+    {
+      "start": 36.03,
+      "end": 39.98,
+      "text": "Kujo. Choose where your prompts go.",
+      "spoken": "Koo-Joe. Choose where your prompts go."
+    }
+  ]
+}

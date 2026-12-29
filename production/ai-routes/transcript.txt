@@ -1,0 +1,19 @@
+Keep agent prompts on approved routes.
+
+Even when the server redirects them.
+
+Watch three local calls to the chat function.
+
+Give Kujo one allowed path prefix.
+
+Team chat gets the prompt and replies.
+
+The other path gets blocked.
+
+Now an approved route sends a redirect.
+
+Kujo checks the new destination first.
+
+The log confirms it. Zero requests to the other path.
+
+Kujo. Choose where your prompts go.

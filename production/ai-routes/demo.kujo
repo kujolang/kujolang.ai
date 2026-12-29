@@ -1,0 +1,15 @@
+// run.mjs binds a loopback server and provides its port and endpoint policy.
+func ask(path) {
+    let result := ai_chat("Summarize build 42.", {
+        "endpoint": "http://127.0.0.1:38768" + path,
+        "model": "local-fixture",
+        "structured_errors": true
+    })
+    match result {
+        case Ok(reply): { print(to_json({"path":path, "message":reply["message"]})) }
+        case Err(error): { print(to_json({"path":path, "kind":error["kind"]})) }
+    }
+}
+ask("/team/chat")
+ask("/other/chat")
+ask("/team/move")

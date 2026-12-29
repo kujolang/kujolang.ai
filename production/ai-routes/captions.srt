@@ -1,0 +1,41 @@
+1
+00:00:00,030 --> 00:00:02,497
+Keep agent prompts on approved routes.
+
+2
+00:00:04,030 --> 00:00:06,083
+Even when the server redirects them.
+
+3
+00:00:08,030 --> 00:00:10,664
+Watch three local calls
+to the chat function.
+
+4
+00:00:12,030 --> 00:00:14,992
+Give Kujo one allowed path prefix.
+
+5
+00:00:16,030 --> 00:00:18,504
+Team chat gets the prompt and replies.
+
+6
+00:00:20,030 --> 00:00:21,974
+The other path gets blocked.
+
+7
+00:00:24,030 --> 00:00:26,607
+Now an approved route sends a redirect.
+
+8
+00:00:28,030 --> 00:00:30,482
+Kujo checks the new destination first.
+
+9
+00:00:32,030 --> 00:00:35,597
+The log confirms it.
+Zero requests to the other path.
+
+10
+00:00:36,030 --> 00:00:38,752
+Kujo. Choose where your prompts go.

@@ -1,0 +1,29 @@
+{
+  "allowedPrefix": "/team/",
+  "attempts": [
+    {
+      "message": "Build 42 passed.",
+      "path": "/team/chat"
+    },
+    {
+      "kind": "endpoint_denied",
+      "path": "/other/chat"
+    },
+    {
+      "kind": "endpoint_denied",
+      "path": "/team/move"
+    }
+  ],
+  "received": [
+    {
+      "path": "/team/chat",
+      "method": "POST",
+      "bytes": 86
+    },
+    {
+      "path": "/team/move",
+      "method": "POST",
+      "bytes": 86
+    }
+  ]
+}
