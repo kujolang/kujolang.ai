@@ -1,0 +1,19 @@
+You asked for five labels. Your agent says five hundred.
+
+Catch that mistake before the printer gets the job.
+
+Both requests are valid JSON.
+
+So give the tool a rule.
+
+One to fifty copies. Whole numbers only.
+
+Kujo checks the arguments locally.
+
+Five hundred exceeds the limit.
+
+Our agent retries with the original count.
+
+Five passes. Five labels enter the demo queue.
+
+Kujo. Validate before you act.

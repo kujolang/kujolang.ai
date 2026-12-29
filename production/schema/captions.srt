@@ -1,0 +1,42 @@
+1
+00:00:00,030 --> 00:00:03,945
+You asked for five labels.
+Your agent says five hundred.
+
+2
+00:00:04,030 --> 00:00:06,863
+Catch that mistake before
+the printer gets the job.
+
+3
+00:00:08,030 --> 00:00:10,329
+Both requests are valid JSON.
+
+4
+00:00:12,030 --> 00:00:13,996
+So give the tool a rule.
+
+5
+00:00:16,030 --> 00:00:19,054
+One to fifty copies. Whole numbers only.
+
+6
+00:00:20,030 --> 00:00:22,140
+Kujo checks the arguments locally.
+
+7
+00:00:24,030 --> 00:00:26,186
+Five hundred exceeds the limit.
+
+8
+00:00:28,030 --> 00:00:30,583
+Our agent retries with the original count.
+
+9
+00:00:32,030 --> 00:00:35,672
+Five passes.
+Five labels enter the demo queue.
+
+10
+00:00:36,030 --> 00:00:38,887
+Kujo. Validate before you act.

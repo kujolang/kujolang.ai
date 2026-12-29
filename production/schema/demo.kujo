@@ -1,0 +1,51 @@
+let schema := {
+    "type": "object",
+    "required": ["copies"],
+    "properties": {
+        "copies": {"type": "integer", "minimum": 1, "maximum": 50}
+    },
+    "additionalProperties": false
+}
+
+func queue_labels(count) {
+    mut queue := []
+    mut n := 1
+    while n <= count {
+        queue = push(queue, "LABEL-" + to_string(n))
+        n += 1
+    }
+    return queue
+}
+
+func attempt(candidate, schema) {
+    let check := json_schema_validate(candidate, schema)
+    mut queue := []
+    if check["valid"] {
+        queue = queue_labels(candidate["copies"])
+    }
+    print(to_json({"input": candidate, "check": check, "queue": queue}))
+    return check["valid"]
+}
+
+let requested := 5
+let prompt := "Return JSON with copies for " + to_string(requested) + " labels."
+let reply := ai_chat(prompt, {
+    "endpoint": "http://127.0.0.1:38746/v1/chat/completions",
+    "model": "label-fixture",
+    "cassette": {"mode": "strict", "dir": "tapes"}
+})
+match reply {
+    case Ok(response): {
+        let candidate := parse_json(response["message"])
+        let accepted := attempt(candidate, schema)
+        if !accepted {
+            attempt({"copies": requested}, schema)
+        }
+    }
+    case Err(error): { print(error) }
+}
+
+// Each of these extra checks has its own disposable preview queue.
+for sample in [{"copies":"5"}, {"copies":0}, {}, {"copies":5,"rush":true}, {"copies":50}, {"copies":6}] {
+    attempt(sample, schema)
+}

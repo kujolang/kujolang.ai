@@ -1,0 +1,33 @@
+{
+  "_cassette_version": 1,
+  "request_meta": {
+    "hash": "ae09cb0d4efdf87918727f4e8a9f177069bae2b5d8ef6acddb9f664a85a35f4c",
+    "surface": "ai_chat",
+    "endpoint": "http://127.0.0.1:38746/v1/chat/completions",
+    "model": "label-fixture",
+    "normalized": {
+      "_hash_version": 1,
+      "body": {
+        "messages": [
+          {
+            "content": "Return JSON with copies for 5 labels.",
+            "role": "user"
+          }
+        ],
+        "model": "label-fixture"
+      },
+      "endpoint": "http://127.0.0.1:38746/v1/chat/completions",
+      "headers": [],
+      "model": "label-fixture"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "connection": "close",
+      "content-type": "application/json",
+      "transfer-encoding": "chunked"
+    },
+    "body": "{\"model\":\"label-fixture\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"copies\\\":500}\"},\"finish_reason\":\"stop\"}]}"
+  }
+}

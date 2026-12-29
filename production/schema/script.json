@@ -1,0 +1,73 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.03,
+      "end": 3.98,
+      "text": "You asked for five labels. Your agent says five hundred.",
+      "spoken": "You asked for five labels. Your agent says five hundred."
+    },
+    {
+      "start": 4.03,
+      "end": 7.98,
+      "text": "Catch that mistake before the printer gets the job.",
+      "spoken": "Catch that mistake before the printer gets the job."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "Both requests are valid JSON.",
+      "spoken": "Both requests are valid JSON."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "So give the tool a rule.",
+      "spoken": "So give the tool a rule."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "One to fifty copies. Whole numbers only.",
+      "spoken": "One to fifty copies. Whole numbers only."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "Kujo checks the arguments locally.",
+      "spoken": "Koo-Joe checks the arguments locally."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "Five hundred exceeds the limit.",
+      "spoken": "Five hundred exceeds the limit."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Our agent retries with the original count.",
+      "spoken": "Our agent retries with the original count."
+    },
+    {
+      "start": 32.03,
+      "end": 35.98,
+      "text": "Five passes. Five labels enter the demo queue.",
+      "spoken": "Five passes. Five labels enter the demo queue."
+    },
+    {
+      "start": 36.03,
+      "end": 39.98,
+      "text": "Kujo. Validate before you act.",
+      "spoken": "Koo-Joe. Validate before you act."
+    }
+  ]
+}
