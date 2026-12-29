@@ -1,0 +1,17 @@
+Stop sending customers to a dead inbox.
+
+We hid an old address in two hundred forty sample pages.
+
+Your agent searches for the exact address with Kujo grep.
+
+Three hits. Billing, returns, and shipping.
+
+Each JSON match names the file and the line.
+
+The agent updates just those three lines.
+
+Search the old address again. Zero matches.
+
+Check the replacement. Three matches, right where expected.
+
+Kujo grep. Find it. Fix it. Verify it.

@@ -1,0 +1,41 @@
+1
+00:00:00,050 --> 00:00:02,936
+Stop sending customers to a dead inbox.
+
+2
+00:00:04,090 --> 00:00:07,978
+We hid an old address in two
+hundred forty sample pages.
+
+3
+00:00:08,030 --> 00:00:11,552
+Your agent searches for the
+exact address with Kujo grep.
+
+4
+00:00:12,030 --> 00:00:15,444
+Three hits.
+Billing, returns, and shipping.
+
+5
+00:00:16,030 --> 00:00:19,134
+Each JSON match names
+the file and the line.
+
+6
+00:00:20,030 --> 00:00:22,731
+The agent updates just those three lines.
+
+7
+00:00:24,030 --> 00:00:27,142
+Search the old address again.
+Zero matches.
+
+8
+00:00:28,030 --> 00:00:31,774
+Check the replacement.
+Three matches, right where expected.
+
+9
+00:00:32,030 --> 00:00:35,924
+Kujo grep. Find it. Fix it. Verify it.

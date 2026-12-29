@@ -1,0 +1,141 @@
+{
+  "old": "help@old.example",
+  "current": "help@new.example",
+  "before": {
+    "command": "kujo grep --json -F help@old.example docs",
+    "exit": 0,
+    "searches": 240,
+    "count": 3,
+    "matches": [
+      {
+        "absolute_offset": 11,
+        "line_number": 3,
+        "lines": {
+          "text": "Contact help@old.example\n"
+        },
+        "path": {
+          "text": "docs/billing.md"
+        },
+        "submatches": [
+          {
+            "end": 24,
+            "match": {
+              "text": "help@old.example"
+            },
+            "start": 8
+          }
+        ]
+      },
+      {
+        "absolute_offset": 49,
+        "line_number": 7,
+        "lines": {
+          "text": "Contact help@old.example\n"
+        },
+        "path": {
+          "text": "docs/returns.md"
+        },
+        "submatches": [
+          {
+            "end": 24,
+            "match": {
+              "text": "help@old.example"
+            },
+            "start": 8
+          }
+        ]
+      },
+      {
+        "absolute_offset": 31,
+        "line_number": 5,
+        "lines": {
+          "text": "Contact help@old.example\n"
+        },
+        "path": {
+          "text": "docs/shipping.md"
+        },
+        "submatches": [
+          {
+            "end": 24,
+            "match": {
+              "text": "help@old.example"
+            },
+            "start": 8
+          }
+        ]
+      }
+    ]
+  },
+  "after": {
+    "command": "kujo grep --json -F help@old.example docs",
+    "exit": 1,
+    "searches": 240,
+    "count": 0,
+    "matches": []
+  },
+  "replacement": {
+    "command": "kujo grep --json -F help@new.example docs",
+    "exit": 0,
+    "searches": 240,
+    "count": 3,
+    "matches": [
+      {
+        "absolute_offset": 11,
+        "line_number": 3,
+        "lines": {
+          "text": "Contact help@new.example\n"
+        },
+        "path": {
+          "text": "docs/billing.md"
+        },
+        "submatches": [
+          {
+            "end": 24,
+            "match": {
+              "text": "help@new.example"
+            },
+            "start": 8
+          }
+        ]
+      },
+      {
+        "absolute_offset": 49,
+        "line_number": 7,
+        "lines": {
+          "text": "Contact help@new.example\n"
+        },
+        "path": {
+          "text": "docs/returns.md"
+        },
+        "submatches": [
+          {
+            "end": 24,
+            "match": {
+              "text": "help@new.example"
+            },
+            "start": 8
+          }
+        ]
+      },
+      {
+        "absolute_offset": 31,
+        "line_number": 5,
+        "lines": {
+          "text": "Contact help@new.example\n"
+        },
+        "path": {
+          "text": "docs/shipping.md"
+        },
+        "submatches": [
+          {
+            "end": 24,
+            "match": {
+              "text": "help@new.example"
+            },
+            "start": 8
+          }
+        ]
+      }
+    ]
+  }
+}

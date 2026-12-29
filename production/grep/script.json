@@ -1,0 +1,67 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.04,
+      "text": "Stop sending customers to a dead inbox.",
+      "spoken": "Stop sending customers to a dead inbox."
+    },
+    {
+      "start": 4.09,
+      "end": 7.98,
+      "text": "We hid an old address in two hundred forty sample pages.",
+      "spoken": "We hid an old address in two hundred forty sample pages."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "Your agent searches for the exact address with Kujo grep.",
+      "spoken": "Your agent searches for the exact address with Koojo grepp."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Three hits. Billing, returns, and shipping.",
+      "spoken": "Three hits. Billing, returns, and shipping."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "Each JSON match names the file and the line.",
+      "spoken": "Each JSON match names the file and the line."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "The agent updates just those three lines.",
+      "spoken": "The agent updates just those three lines."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "Search the old address again. Zero matches.",
+      "spoken": "Search the old address again. Zero matches."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Check the replacement. Three matches, right where expected.",
+      "spoken": "Check the replacement. Three matches, right where expected."
+    },
+    {
+      "start": 32.03,
+      "end": 35.97,
+      "text": "Kujo grep. Find it. Fix it. Verify it.",
+      "spoken": "Koojo grepp. Find it. Fix it. Verify it."
+    }
+  ]
+}
