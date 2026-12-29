@@ -1,0 +1,38 @@
+1
+00:00:00,050 --> 00:00:03,656
+Your agent checked the box.
+Why is the price still wrong?
+
+2
+00:00:04,150 --> 00:00:07,487
+Kujo for Kiro checks the file
+against what you approved.
+
+3
+00:00:07,820 --> 00:00:12,319
+Ask your agent to verify the pricing
+requirement. Sixty dollars passes.
+
+4
+00:00:12,450 --> 00:00:16,239
+Change the price to seventy-five.
+The box stays checked.
+
+5
+00:00:16,700 --> 00:00:20,111
+Check status again.
+That earlier result is stale.
+
+6
+00:00:20,650 --> 00:00:24,375
+Run verification again.
+It fails, with a new receipt.
+
+7
+00:00:24,500 --> 00:00:28,616
+After a spec update, we restore
+sixty, renew approval, and pass.
+
+8
+00:00:28,750 --> 00:00:31,458
+Kujo for Kiro. Verify the work.

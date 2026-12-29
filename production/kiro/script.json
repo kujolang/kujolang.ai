@@ -1,0 +1,61 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.05,
+      "text": "Your agent checked the box. Why is the price still wrong?",
+      "spoken": "Your agent checked the box. Why is the price still wrong?"
+    },
+    {
+      "start": 4.15,
+      "end": 7.75,
+      "text": "Kujo for Kiro checks the file against what you approved.",
+      "spoken": "Koojo for Keero checks the file against what you approved."
+    },
+    {
+      "start": 7.82,
+      "end": 12.35,
+      "text": "Ask your agent to verify the pricing requirement. Sixty dollars passes.",
+      "spoken": "Ask your agent to verify the pricing requirement. Sixty dollars passes."
+    },
+    {
+      "start": 12.45,
+      "end": 16.6,
+      "text": "Change the price to seventy-five. The box stays checked.",
+      "spoken": "Change the price to seventy-five. The box stays checked."
+    },
+    {
+      "start": 16.7,
+      "end": 20.55,
+      "text": "Check status again. That earlier result is stale.",
+      "spoken": "Check status again. That earlier result is stale."
+    },
+    {
+      "start": 20.65,
+      "end": 24.4,
+      "text": "Run verification again. It fails, with a new receipt.",
+      "spoken": "Run verification again. It fails, with a new receipt."
+    },
+    {
+      "start": 24.5,
+      "end": 28.65,
+      "text": "After a spec update, we restore sixty, renew approval, and pass.",
+      "spoken": "After a spec update, we restore sixty, renew approval, and pass."
+    },
+    {
+      "start": 28.75,
+      "end": 31.96,
+      "text": "Kujo for Kiro. Verify the work.",
+      "spoken": "Koojo for Keero. Verify the work."
+    }
+  ]
+}

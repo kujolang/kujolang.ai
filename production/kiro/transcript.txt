@@ -1,0 +1,15 @@
+Your agent checked the box. Why is the price still wrong?
+
+Kujo for Kiro checks the file against what you approved.
+
+Ask your agent to verify the pricing requirement. Sixty dollars passes.
+
+Change the price to seventy-five. The box stays checked.
+
+Check status again. That earlier result is stale.
+
+Run verification again. It fails, with a new receipt.
+
+After a spec update, we restore sixty, renew approval, and pass.
+
+Kujo for Kiro. Verify the work.

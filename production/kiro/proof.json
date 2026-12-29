@@ -1,0 +1,143 @@
+{
+  "scenarios": {
+    "initial": {
+      "status": "implemented_unverified",
+      "receipt_id": null
+    },
+    "passed": {
+      "status": "verified",
+      "receipt_id": "1798509138371-33fa3e3c-6bec-4303-ae5a-cfb5c09a226e"
+    },
+    "changed_artifact": {
+      "status": "verification_stale",
+      "receipt_id": "1798509138371-33fa3e3c-6bec-4303-ae5a-cfb5c09a226e"
+    },
+    "failed": {
+      "status": "verification_failed",
+      "receipt_id": "1798509140236-e76bac2f-fe8e-4c59-8fb7-279ec087f61f"
+    },
+    "changed_requirement": {
+      "status": "verification_stale",
+      "receipt_id": "1798509140236-e76bac2f-fe8e-4c59-8fb7-279ec087f61f"
+    },
+    "reverified": {
+      "status": "verified",
+      "receipt_id": "1798509142408-be8c2b2a-69f5-49f7-9623-43421b7b377a"
+    },
+    "hook": {
+      "spec": "pricing",
+      "source": "kiro_hook_observation",
+      "states": {
+        "verified": 1,
+        "awaiting_approval": 1,
+        "unimplemented": 1
+      }
+    }
+  },
+  "receipts": [
+    {
+      "record": {
+        "schema": "kujo.kiro.evidence/v1",
+        "id": "1798509138371-33fa3e3c-6bec-4303-ae5a-cfb5c09a226e",
+        "workspace_id": "4808d1aa2aa35561b58c2cf5981d49f75f0c32bac6b5885442f023940eeb0d1b",
+        "spec": "pricing",
+        "source_fingerprint": "e504d9bd173ff2da401b375c288c4bfc6246175041705883beef4b0dc3a0f7cc",
+        "kujo_runtime": "1.10.0",
+        "eval_revision": "aadd932ed46a6a78eb4d5ee51bddc46ebe0ed9d2",
+        "integration_version": "0.2.0",
+        "evidence_origin": "kujo_managed",
+        "checks": [
+          {
+            "id": "1.1",
+            "kind": "file_sha256",
+            "observed_sha256": "5e11e169c59f66a9e68836036d63c2765f1944cf3aa691ae777e8d45cb27c40e"
+          }
+        ],
+        "requirements": [
+          {
+            "id": "1",
+            "fingerprint": "f6e8a30682a8d61126e2613484e0087c222f793b0da3b7f2fc67fdcd7f46fad0",
+            "results": {
+              "1.1": "passed"
+            }
+          }
+        ]
+      },
+      "sha256": "ac0979fe8baff57db2e9da08d6aeb6467fee524878949d177baa792d02aebea8"
+    },
+    {
+      "record": {
+        "schema": "kujo.kiro.evidence/v1",
+        "id": "1798509140236-e76bac2f-fe8e-4c59-8fb7-279ec087f61f",
+        "workspace_id": "4808d1aa2aa35561b58c2cf5981d49f75f0c32bac6b5885442f023940eeb0d1b",
+        "spec": "pricing",
+        "source_fingerprint": "e504d9bd173ff2da401b375c288c4bfc6246175041705883beef4b0dc3a0f7cc",
+        "kujo_runtime": "1.10.0",
+        "eval_revision": "aadd932ed46a6a78eb4d5ee51bddc46ebe0ed9d2",
+        "integration_version": "0.2.0",
+        "evidence_origin": "kujo_managed",
+        "checks": [
+          {
+            "id": "1.1",
+            "kind": "file_sha256",
+            "observed_sha256": "4772d988f196f9fa3cfb57b85e2484deb4bf5da725e06069c41bd1afdf7bf008"
+          }
+        ],
+        "requirements": [
+          {
+            "id": "1",
+            "fingerprint": "d6a98e88f13c698ceeed74b06f7c4e19306a51de0fb6b242447adedae9da47d3",
+            "results": {
+              "1.1": "failed"
+            }
+          }
+        ]
+      },
+      "sha256": "17e826c6f2ca7d58181f5ff6a2c6b5f62665bd033148275f3e91275e50a6f3d2"
+    },
+    {
+      "record": {
+        "schema": "kujo.kiro.evidence/v1",
+        "id": "1798509142408-be8c2b2a-69f5-49f7-9623-43421b7b377a",
+        "workspace_id": "4808d1aa2aa35561b58c2cf5981d49f75f0c32bac6b5885442f023940eeb0d1b",
+        "spec": "pricing",
+        "source_fingerprint": "97db6893976f9036f0d24d84280748636f25390adc406181e2d1e808dfb21298",
+        "kujo_runtime": "1.10.0",
+        "eval_revision": "aadd932ed46a6a78eb4d5ee51bddc46ebe0ed9d2",
+        "integration_version": "0.2.0",
+        "evidence_origin": "kujo_managed",
+        "checks": [
+          {
+            "id": "1.1",
+            "kind": "file_sha256",
+            "observed_sha256": "5e11e169c59f66a9e68836036d63c2765f1944cf3aa691ae777e8d45cb27c40e"
+          }
+        ],
+        "requirements": [
+          {
+            "id": "1",
+            "fingerprint": "f0a4f2a5ba303900ae9bed4b660aaa42726eb3287026ddf924c46e09dff9aa85",
+            "results": {
+              "1.1": "passed"
+            }
+          }
+        ]
+      },
+      "sha256": "c6219b67c2403f029ef86e7ae761ba131d1d256fa4dc79d2395cc59c48a9210a"
+    }
+  ],
+  "elapsed_ms": {
+    "install": 451,
+    "inspect": 650,
+    "policy_install": 431,
+    "verify_pass": 720,
+    "inspect_pass": 624,
+    "inspect_changed_artifact": 439,
+    "verify_fail": 797,
+    "inspect_fail": 436,
+    "inspect_changed_requirement": 514,
+    "reverify": 799,
+    "inspect_after_reverification": 769,
+    "hook_check": 492
+  }
+}
