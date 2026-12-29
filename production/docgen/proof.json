@@ -1,0 +1,48 @@
+{
+  "command": "kujo docgen shipping.js --emit-ai-tasks --fail-on-undocumented --format all --no-builtins --out-dir out",
+  "before": {
+    "code": "export function shippingDays(zone) {\n  return zone === \"local\" ? 2 : 5;\n}\n",
+    "exit": 1,
+    "error": "docgen gate failed: 1 undocumented public symbols detected",
+    "tasks": "# DocGen AI Tasks\n\n## shippingDays (Function)\n\n- Language: javascript\n- File: `shipping.js`:1\n- Signature: `function(zone)`\n- Missing sections: [MissingDocs, MissingSummary, MissingExamples]\n\n### Existing docs\n\n- Documentation needed.\n- This symbol was discovered from the source code, but no human-authored documentation was found.\n\n### Source context\n\n```text\n1: export function shippingDays(zone) {\n2:   return zone === \"local\" ? 2 : 5;\n3: }\n```\n\n### Suggested task prompt\n\nDocument this function 'shippingDays' with missing sections: docs, summary, examples. Use only the provided source context. Do not invent behavior. Mark uncertainty. Keep docs concise. Prefer examples only when the source supports them.\n\n",
+    "gaps": [
+      {
+        "id": "gap:javascript:shippingDays:1",
+        "language": "javascript",
+        "symbol_id": "javascript:<demo>/shipping.js:1:shippingDays:Function",
+        "symbol_name": "shippingDays",
+        "symbol_kind": "Function",
+        "signature": "function(zone)",
+        "source_path": "shipping.js",
+        "line": 1,
+        "missing_sections": [
+          "MissingDocs",
+          "MissingSummary",
+          "MissingExamples"
+        ],
+        "existing_docs": [
+          "Documentation needed.",
+          "This symbol was discovered from the source code, but no human-authored documentation was found."
+        ],
+        "bounded_source_context": [
+          "1: export function shippingDays(zone) {",
+          "2:   return zone === \"local\" ? 2 : 5;",
+          "3: }"
+        ],
+        "known_call_sites": [
+          "shipping.js:1: export function shippingDays(zone) {"
+        ],
+        "suggested_ai_prompt": "Document this function 'shippingDays' with missing sections: docs, summary, examples. Use only the provided source context. Do not invent behavior. Mark uncertainty. Keep docs concise. Prefer examples only when the source supports them."
+      }
+    ],
+    "markdown": "# Kujo DocGen\n\n- Root: `<demo>`\n- Languages: javascript\n- Symbols: 1\n- Gaps: 1\n\n## shipping (javascript)\n\n### shippingDays\n\n- Kind: Function\n- Visibility: Public\n- Source: `shipping.js:1`\n- Signature: `function(zone)`\n\nDocumentation needed.\nThis symbol was discovered from the source code, but no human-authored documentation was found.\n\n"
+  },
+  "after": {
+    "code": "/**\n * Returns 2 days for local, 5 otherwise.\n * ```js\n * shippingDays(\"local\") // 2\n * ```\n */\nexport function shippingDays(zone) {\n  return zone === \"local\" ? 2 : 5;\n}\n",
+    "exit": 0,
+    "error": "",
+    "tasks": "# DocGen AI Tasks\n\n",
+    "gaps": [],
+    "markdown": "# Kujo DocGen\n\n- Root: `<demo>`\n- Languages: javascript\n- Symbols: 1\n- Gaps: 0\n\n## shipping (javascript)\n\n### shippingDays\n\n- Kind: Function\n- Visibility: Public\n- Source: `shipping.js:7`\n- Signature: `function(zone)`\n\nReturns 2 days for local, 5 otherwise.\n```js\nshippingDays(\"local\") // 2\n```\n\n"
+  }
+}

@@ -1,0 +1,17 @@
+Catch missing docs before your code ships.
+
+Kujo DocGen turns each gap into an agent task.
+
+Take this JavaScript function. How long does delivery take?
+
+Run DocGen. One undocumented function stops the build.
+
+Your agent gets the file, line, and source code.
+
+It adds the rule. Two days locally, five elsewhere.
+
+Then it shows exactly how to call the function.
+
+Run it again. The check passes. Reference pages ready.
+
+Kujo DocGen. Ship the docs with the code.

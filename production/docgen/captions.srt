@@ -1,0 +1,42 @@
+1
+00:00:00,050 --> 00:00:02,839
+Catch missing docs before your code ships.
+
+2
+00:00:04,090 --> 00:00:07,821
+Kujo DocGen turns each
+gap into an agent task.
+
+3
+00:00:08,030 --> 00:00:11,775
+Take this JavaScript function.
+How long does delivery take?
+
+4
+00:00:12,030 --> 00:00:15,955
+Run DocGen.
+One undocumented function stops the build.
+
+5
+00:00:16,030 --> 00:00:19,429
+Your agent gets the file,
+line, and source code.
+
+6
+00:00:20,030 --> 00:00:23,874
+It adds the rule.
+Two days locally, five elsewhere.
+
+7
+00:00:24,030 --> 00:00:26,734
+Then it shows exactly how
+to call the function.
+
+8
+00:00:28,030 --> 00:00:31,799
+Run it again. The check passes.
+Reference pages ready.
+
+9
+00:00:32,030 --> 00:00:35,174
+Kujo DocGen. Ship the docs with the code.

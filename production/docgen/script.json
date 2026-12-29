@@ -1,0 +1,67 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.04,
+      "text": "Catch missing docs before your code ships.",
+      "spoken": "Catch missing docs before your code ships."
+    },
+    {
+      "start": 4.09,
+      "end": 7.98,
+      "text": "Kujo DocGen turns each gap into an agent task.",
+      "spoken": "Koojo Doc Jen turns each gap into an agent task."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "Take this JavaScript function. How long does delivery take?",
+      "spoken": "Take this JavaScript function. How long does delivery take?"
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Run DocGen. One undocumented function stops the build.",
+      "spoken": "Run Doc Jen. One undocumented function stops the build."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "Your agent gets the file, line, and source code.",
+      "spoken": "Your agent gets the file, line, and source code."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "It adds the rule. Two days locally, five elsewhere.",
+      "spoken": "It adds the rule. Two days locally, five elsewhere."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "Then it shows exactly how to call the function.",
+      "spoken": "Then it shows exactly how to call the function."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Run it again. The check passes. Reference pages ready.",
+      "spoken": "Run it again. The check passes. Reference pages ready."
+    },
+    {
+      "start": 32.03,
+      "end": 35.97,
+      "text": "Kujo DocGen. Ship the docs with the code.",
+      "spoken": "Koojo Doc Jen. Ship the docs with the code."
+    }
+  ]
+}
