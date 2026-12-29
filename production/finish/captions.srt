@@ -1,0 +1,41 @@
+1
+00:00:00,030 --> 00:00:03,488
+This patch applies cleanly.
+Half the job is missing.
+
+2
+00:00:04,030 --> 00:00:06,426
+We asked for a fix and a test.
+
+3
+00:00:08,030 --> 00:00:10,172
+Our test server returns success.
+
+4
+00:00:12,030 --> 00:00:15,522
+Git accepts the patch.
+But where’s the test?
+
+5
+00:00:16,030 --> 00:00:18,737
+Kujo exposes why the model stopped.
+
+6
+00:00:20,030 --> 00:00:22,578
+Length. The reply hit its limit.
+
+7
+00:00:24,030 --> 00:00:26,332
+Our script holds the patch for inspection.
+
+8
+00:00:28,030 --> 00:00:30,755
+No finish reason? We hold that one too.
+
+9
+00:00:32,030 --> 00:00:34,806
+A normal stop sends both files to review.
+
+10
+00:00:36,030 --> 00:00:38,113
+Kujo. Catch the cutoff.

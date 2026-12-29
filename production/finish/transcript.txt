@@ -1,0 +1,19 @@
+This patch applies cleanly. Half the job is missing.
+
+We asked for a fix and a test.
+
+Our test server returns success.
+
+Git accepts the patch. But where’s the test?
+
+Kujo exposes why the model stopped.
+
+Length. The reply hit its limit.
+
+Our script holds the patch for inspection.
+
+No finish reason? We hold that one too.
+
+A normal stop sends both files to review.
+
+Kujo. Catch the cutoff.

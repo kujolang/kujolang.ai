@@ -1,0 +1,21 @@
+let options := {
+    "endpoint":"http://127.0.0.1:38684/v1/chat/completions",
+    "model":"patch-fixture"
+}
+let prompt := "Fix total.kujo to multiply price by count. Update test.kujo too. Return a unified diff."
+
+// A normal stop only qualifies the patch for review.
+for sample in ["cut", "complete", "unspecified"] {
+    match ai_chat(prompt, options) {
+        case Ok(reply): {
+            let reason := reply["finish_reason"]
+            mut decision := "HOLD"
+            if reason == "stop" { decision = "REVIEW" }
+            print(to_json({
+                "sample":sample, "status":reply["status"], "finish_reason":reason,
+                "decision":decision, "patch":reply["message"]
+            }))
+        }
+        case Err(error): { print(error) }
+    }
+}
