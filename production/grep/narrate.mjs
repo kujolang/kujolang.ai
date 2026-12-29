@@ -200,6 +200,10 @@ let subs = [],
 for (const [index, job] of jobs.entries()) {
   const { start, end, text, path } = job;
   const length = samples(end - start);
+  // Shorten only the pauses in the approved Siren bumper take.
+  const trimPauses = path.endsWith("d7bc446c78ed0b512305c96d50435f3ca3aabce5a2d2de651fdfa90fda56c465.mp3")
+    ? ",silenceremove=stop_periods=-1:stop_duration=0.18:stop_threshold=-45dB:stop_silence=0.16"
+    : "";
   const decode = (speed) =>
     pcm([
       "-i",
@@ -208,6 +212,7 @@ for (const [index, job] of jobs.entries()) {
       "1",
       "-af",
       "highpass=f=70,aresample=48000,areverse,silenceremove=start_periods=1:start_threshold=-52dB:start_silence=0.09,areverse" +
+        trimPauses +
         (speed > 1 ? ",atempo=" + speed : ""),
     ]);
   let clip = decode(1);
