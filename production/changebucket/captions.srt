@@ -1,0 +1,42 @@
+1
+00:00:00,050 --> 00:00:02,760
+Catch a deleted translation
+before it ships.
+
+2
+00:00:04,090 --> 00:00:07,914
+Your agent changes one
+English button to Save draft.
+
+3
+00:00:08,030 --> 00:00:11,598
+But the entire Spanish
+translation file disappears.
+
+4
+00:00:12,030 --> 00:00:15,399
+Give your agent a rule. No file deletions.
+
+5
+00:00:16,030 --> 00:00:19,593
+ChangeBucket checks the working
+tree and catches the deletion.
+
+6
+00:00:20,030 --> 00:00:23,941
+Exit one.
+The agent can see exactly which file failed.
+
+7
+00:00:24,030 --> 00:00:26,752
+The agent restores the
+Spanish file from Git.
+
+8
+00:00:28,030 --> 00:00:31,283
+Check again.
+Only the English edit remains.
+
+9
+00:00:32,030 --> 00:00:34,495
+ChangeBucket. Built with Kujo.

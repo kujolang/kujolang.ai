@@ -1,0 +1,123 @@
+{
+  "command": "changebucket check --no-deletes --json",
+  "old": "Save",
+  "fixed": "Save draft",
+  "before": {
+    "exit": 1,
+    "diff": "diff --git a/locales/en.json b/locales/en.json\nindex d144d87..c9f598b 100644\n--- a/locales/en.json\n+++ b/locales/en.json\n@@ -1,3 +1,3 @@\n {\n-  \"save\": \"Save\"\n+  \"save\": \"Save draft\"\n }\ndiff --git a/locales/es.json b/locales/es.json\ndeleted file mode 100644\nindex 8e75e0e..0000000\n--- a/locales/es.json\n+++ /dev/null\n@@ -1,5 +0,0 @@\n-{\n-  \"save\": \"Guardar\",\n-  \"cancel\": \"Cancelar\",\n-  \"close\": \"Cerrar\"\n-}",
+    "result": {
+      "base": "HEAD",
+      "budget": {
+        "checked": true,
+        "failures": [
+          "Deletes not allowed: 1 file(s) deleted"
+        ],
+        "passed": false
+      },
+      "categories": {
+        "ci": [],
+        "config": [],
+        "dependency_manifests": [],
+        "docs": [],
+        "generated": [],
+        "lockfiles": [],
+        "other": [
+          "locales/en.json",
+          "locales/es.json"
+        ],
+        "scripts": [],
+        "source": [],
+        "tests": []
+      },
+      "files": [
+        {
+          "additions": 1,
+          "binary": false,
+          "categories": [
+            "other"
+          ],
+          "churn": 2,
+          "deletions": 1,
+          "path": "locales/en.json",
+          "status": "modified"
+        },
+        {
+          "additions": 0,
+          "binary": false,
+          "categories": [
+            "other"
+          ],
+          "churn": 5,
+          "deletions": 5,
+          "path": "locales/es.json",
+          "status": "deleted"
+        }
+      ],
+      "head": "working tree",
+      "summary": {
+        "binary_files": 0,
+        "files_added": 0,
+        "files_changed": 2,
+        "files_deleted": 1,
+        "files_modified": 1,
+        "files_renamed": 0,
+        "lines_added": 1,
+        "lines_deleted": 6,
+        "risk_level": "high",
+        "total_churn": 7
+      }
+    }
+  },
+  "after": {
+    "exit": 0,
+    "diff": "diff --git a/locales/en.json b/locales/en.json\nindex d144d87..c9f598b 100644\n--- a/locales/en.json\n+++ b/locales/en.json\n@@ -1,3 +1,3 @@\n {\n-  \"save\": \"Save\"\n+  \"save\": \"Save draft\"\n }",
+    "result": {
+      "base": "HEAD",
+      "budget": {
+        "checked": true,
+        "failures": [],
+        "passed": true
+      },
+      "categories": {
+        "ci": [],
+        "config": [],
+        "dependency_manifests": [],
+        "docs": [],
+        "generated": [],
+        "lockfiles": [],
+        "other": [
+          "locales/en.json"
+        ],
+        "scripts": [],
+        "source": [],
+        "tests": []
+      },
+      "files": [
+        {
+          "additions": 1,
+          "binary": false,
+          "categories": [
+            "other"
+          ],
+          "churn": 2,
+          "deletions": 1,
+          "path": "locales/en.json",
+          "status": "modified"
+        }
+      ],
+      "head": "working tree",
+      "summary": {
+        "binary_files": 0,
+        "files_added": 0,
+        "files_changed": 1,
+        "files_deleted": 0,
+        "files_modified": 1,
+        "files_renamed": 0,
+        "lines_added": 1,
+        "lines_deleted": 1,
+        "risk_level": "low",
+        "total_churn": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Catch a deleted translation before it ships.
+
+Your agent changes one English button to Save draft.
+
+But the entire Spanish translation file disappears.
+
+Give your agent a rule. No file deletions.
+
+ChangeBucket checks the working tree and catches the deletion.
+
+Exit one. The agent can see exactly which file failed.
+
+The agent restores the Spanish file from Git.
+
+Check again. Only the English edit remains.
+
+ChangeBucket. Built with Kujo.

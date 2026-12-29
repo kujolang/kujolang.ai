@@ -1,0 +1,67 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "eXpIbVcVbLo8ZJQDlDnl",
+  "settings": {
+    "stability": 0.5
+  },
+  "bed_db": 0,
+  "duck_db": 8,
+  "attack_ms": 180,
+  "release_ms": 350,
+  "cues": [
+    {
+      "start": 0.05,
+      "end": 4.04,
+      "text": "Catch a deleted translation before it ships.",
+      "spoken": "Catch a deleted translation before it ships."
+    },
+    {
+      "start": 4.09,
+      "end": 7.98,
+      "text": "Your agent changes one English button to Save draft.",
+      "spoken": "Your agent changes one English button to Save draft."
+    },
+    {
+      "start": 8.03,
+      "end": 11.98,
+      "text": "But the entire Spanish translation file disappears.",
+      "spoken": "But the entire Spanish translation file disappears."
+    },
+    {
+      "start": 12.03,
+      "end": 15.98,
+      "text": "Give your agent a rule. No file deletions.",
+      "spoken": "Give your agent a rule. No file deletions."
+    },
+    {
+      "start": 16.03,
+      "end": 19.98,
+      "text": "ChangeBucket checks the working tree and catches the deletion.",
+      "spoken": "Change Bucket checks the working tree and catches the deletion."
+    },
+    {
+      "start": 20.03,
+      "end": 23.98,
+      "text": "Exit one. The agent can see exactly which file failed.",
+      "spoken": "Exit one. The agent can see exactly which file failed."
+    },
+    {
+      "start": 24.03,
+      "end": 27.98,
+      "text": "The agent restores the Spanish file from Git.",
+      "spoken": "The agent restores the Spanish file from Git."
+    },
+    {
+      "start": 28.03,
+      "end": 31.98,
+      "text": "Check again. Only the English edit remains.",
+      "spoken": "Check again. Only the English edit remains."
+    },
+    {
+      "start": 32.03,
+      "end": 35.97,
+      "text": "ChangeBucket. Built with Kujo.",
+      "spoken": "Change Bucket. Built with Koojo."
+    }
+  ]
+}
