@@ -1,0 +1,19 @@
+Rerun your agent a hundred times without another model call.
+
+Our order agent counted eight pens. We expected twenty-four.
+
+Kujo records the reply from our local test server.
+
+It saves a JSON cassette keyed by the request hash.
+
+Take the server offline. Switch to strict replay.
+
+Same request. Same reply. Same bug.
+
+We forgot to multiply by three boxes.
+
+One hundred replays. Twenty-four pens every time.
+
+Change the prompt? Strict replay reports a miss.
+
+Kujo. Record once. Replay offline.

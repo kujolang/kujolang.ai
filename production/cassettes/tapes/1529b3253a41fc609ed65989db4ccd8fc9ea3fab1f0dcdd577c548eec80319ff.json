@@ -1,0 +1,33 @@
+{
+  "_cassette_version": 1,
+  "request_meta": {
+    "hash": "1529b3253a41fc609ed65989db4ccd8fc9ea3fab1f0dcdd577c548eec80319ff",
+    "surface": "ai_chat",
+    "endpoint": "http://127.0.0.1:38741/v1/chat/completions",
+    "model": "order-fixture",
+    "normalized": {
+      "_hash_version": 1,
+      "body": {
+        "messages": [
+          {
+            "content": "Extract boxes and each as JSON: 3 boxes of 8 pens.",
+            "role": "user"
+          }
+        ],
+        "model": "order-fixture"
+      },
+      "endpoint": "http://127.0.0.1:38741/v1/chat/completions",
+      "headers": [],
+      "model": "order-fixture"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "connection": "close",
+      "content-type": "application/json",
+      "transfer-encoding": "chunked"
+    },
+    "body": "{\"model\":\"order-fixture\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"boxes\\\":3,\\\"each\\\":8}\"},\"finish_reason\":\"stop\"}]}"
+  }
+}

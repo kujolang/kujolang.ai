@@ -1,0 +1,46 @@
+1
+00:00:00,030 --> 00:00:03,757
+Rerun your agent a hundred times
+without another model call.
+
+2
+00:00:04,030 --> 00:00:07,950
+Our order agent counted eight pens.
+We expected twenty-four.
+
+3
+00:00:08,030 --> 00:00:11,043
+Kujo records the reply from
+our local test server.
+
+4
+00:00:12,030 --> 00:00:15,381
+It saves a JSON cassette
+keyed by the request hash.
+
+5
+00:00:16,030 --> 00:00:19,276
+Take the server offline.
+Switch to strict replay.
+
+6
+00:00:20,030 --> 00:00:23,837
+Same request. Same reply. Same bug.
+
+7
+00:00:24,030 --> 00:00:26,673
+We forgot to multiply by three boxes.
+
+8
+00:00:28,030 --> 00:00:31,944
+One hundred replays.
+Twenty-four pens every time.
+
+9
+00:00:32,030 --> 00:00:35,487
+Change the prompt?
+Strict replay reports a miss.
+
+10
+00:00:36,030 --> 00:00:39,799
+Kujo. Record once. Replay offline.

@@ -1,0 +1,14 @@
+let prompt := "Extract boxes and each as JSON: 3 boxes of 8 pens."
+let options := {
+    "endpoint": "http://127.0.0.1:38741/v1/chat/completions",
+    "model": "order-fixture"
+}
+let result := ai_chat(prompt, options)
+match result {
+    case Ok(reply): {
+        let order := parse_json(reply["message"])
+        let total := order["boxes"] * order["each"]
+        print(total)
+    }
+    case Err(error): { print(error) }
+}
