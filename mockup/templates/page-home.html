@@ -1,0 +1,77 @@
+<header>
+  <nav aria-label="Main">
+    <a href="#top" class="brand"><img src="/assets/images/kujo-logomark.svg" width="26" height="26" alt="">Kujo</a>
+    <a href="#language">Language</a>
+    <a href="#runtime">Runtime</a>
+    <a href="https://docs.kujolang.ai/">Docs ↗</a>
+    <a class="start" href="#install">Get started →</a>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <canvas aria-hidden="true"></canvas>
+    <h1 aria-label="Build AI-native software. Run it locally."><span>Build</span> <span>AI-native</span> <span>software.</span> <span>Run it</span> <span>locally<i></i></span></h1>
+    <p class="lead">Kujo is a programming language for scripts, agents and workflows you can replay.</p>
+    <small>IN / SOURCE</small><small>OUT / BYTECODE</small>
+    <a href="#language" class="scroll" aria-label="Scroll to language">↓</a>
+  </section>
+  <section id="language">
+    <div class="pin">
+      <h2>Record a model response once. <em>Replay it offline</em> every time you test your code.</h2>
+      <div class="wire" aria-hidden="true"><i></i></div>
+    </div>
+  </section>
+  <section id="runtime">
+    <div class="pin">
+      <h2>Inside the<br>runtime</h2>
+      <p class="lead">Follow a line of Kujo from a source file to the virtual machine.</p>
+      <div class="stack" aria-hidden="true">
+        <div>01 / SOURCE</div><div>02 / SYNTAX TREE</div><div>03 / BYTECODE</div><div>04 / VM</div>
+      </div>
+      <ol>
+        <li>Write a UTF-8 source file.<code>print(6 * 7)</code></li>
+        <li>The parser groups the tokens into expressions.<code>call → multiply</code></li>
+        <li>The compiler emits instructions for the VM.<code>6 × 7 → print</code></li>
+        <li>The VM runs the program and prints the result.<code>42</code></li>
+      </ol>
+    </div>
+  </section>
+  <div class="dark" data-theme="kujo-dark">
+    <section id="examples">
+      <h2>Read the code<i></i></h2>
+      <div class="split">
+        <div>
+          <button aria-pressed="true" aria-controls="sum">01 &nbsp; Functions</button>
+          <button aria-pressed="false" aria-controls="loop">02 &nbsp; Collections</button>
+          <button aria-pressed="false" aria-controls="data">03 &nbsp; JSON</button>
+        </div>
+        <div class="samples">
+          <pre id="sum"><code>func double(n) {
+    return n * 2
+}
+
+print(double(21))</code><samp>→ 42</samp></pre>
+          <pre id="loop"><code>let tools := ["ssg", "sitekit"]
+for tool in tools {
+    print(tool)
+}</code><samp>→ ssg
+→ sitekit</samp></pre>
+          <pre id="data"><code>let job := {"status": "ready"}
+print(to_json(job))</code><samp>→ {"status":"ready"}</samp></pre>
+        </div>
+      </div>
+      <a href="https://kujolang.ai/examples/">Explore all examples ↗</a>
+    </section>
+    <section id="install">
+      <h2>Get started<i></i></h2>
+      <p>Install the Kujo runtime with npm.</p>
+      <div class="command"><code>npm install --global @kujolang/kujo-runtime</code><button aria-live="polite">Copy</button></div>
+      <a href="https://kujolang.ai/language/">Run your first script →</a>
+    </section>
+    <footer><a class="brand" href="#top"><img src="/assets/images/kujo-logomark.svg" width="26" height="26" alt="">Kujo ↑</a>
+      <a href="https://kennel.kujolang.ai/">Kennel ↗</a>
+      <a href="https://github.com/kujolang/kujo">GitHub ↗</a>
+      <a href="https://docs.kujolang.ai/">Docs ↗</a>
+    </footer>
+  </div>
+</main>

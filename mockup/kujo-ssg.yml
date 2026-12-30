@@ -1,0 +1,5 @@
+site_title: Kujo
+site_tagline: A programming language for AI-native software, local automation and reproducible workflows.
+assets: ../assets
+no_aux: true
+robots: private
