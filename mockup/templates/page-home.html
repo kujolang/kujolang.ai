@@ -1,10 +1,16 @@
 <header>
   <nav aria-label="Main">
-    <a href="#top" class="brand"><img src="/assets/images/kujo-logomark.svg" width="26" height="26" alt="">Kujo</a>
-    <a href="#language">Language</a>
-    <a href="#runtime">Runtime</a>
-    <a href="https://docs.kujolang.ai/">Docs ↗</a>
-    <a class="start" href="#install">Get started →</a>
+    <a href="#top" class="brand"><img src="/assets/images/kujo-logomark.svg" width="28" height="28" alt="">Kujo</a>
+    <a class="start" href="#install">Get started <svg class="glyph arrow-right" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#arrow-right"></use></svg></a>
+    <button class="menu-toggle" aria-label="Menu" aria-controls="navigation" aria-expanded="false"><svg class="glyph menu-2" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#menu-2"></use></svg><svg class="glyph x" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#x"></use></svg></button>
+    <div id="navigation">
+      <a href="#language">Language</a>
+      <a href="#replay">Replay</a>
+      <a href="#runtime">Runtime</a>
+      <a href="#examples">Examples</a>
+      <a href="https://docs.kujolang.ai/">Docs <svg class="glyph arrow-up-right" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#arrow-up-right"></use></svg></a>
+      <a href="https://github.com/kujolang/kujo" aria-label="GitHub"><svg class="glyph brand-github" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#brand-github"></use></svg><span>GitHub</span></a>
+    </div>
   </nav>
 </header>
 <main id="top">
@@ -13,7 +19,7 @@
     <h1 aria-label="Build AI-native software. Run it locally."><span>Build</span> <span>AI-native</span> <span>software.</span> <span>Run it</span> <span>locally<i></i></span></h1>
     <p class="lead">Kujo is a programming language for scripts, agents and workflows you can replay.</p>
     <small>IN / SOURCE</small><small>OUT / BYTECODE</small>
-    <a href="#language" class="scroll" aria-label="Scroll to language">↓</a>
+    <a href="#language" class="scroll" aria-label="Scroll to language"><svg class="glyph arrow-down" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#arrow-down"></use></svg></a>
   </section>
   <section id="language">
     <div class="pin">
@@ -23,8 +29,8 @@
   </section>
   <section id="fan">
     <div class="pin">
-      <p>One call to <em>ai_chat</em> brings together the prompt, model and options.</p>
-      <p>Kujo can save the reply in a local file called a cassette.</p>
+      <p>Call <em>ai_chat</em> with a prompt, a model and your options.</p>
+      <p>Save the reply in a local file called a cassette.</p>
       <div class="nodes">
         <span>Prompt</span><span>Model</span><span>Options</span><span>Request ID</span><span>Response</span><span>Usage</span>
       </div>
@@ -32,39 +38,39 @@
   </section>
   <section id="replay">
     <div class="pin">
-      <h2>Inside a<br>recorded call<i></i></h2>
-      <div class="inspector">
-        <div class="window">
-          <div class="bar">KUJO / AI REPLAY <b>● OFFLINE</b></div>
-          <div class="records">
-            <div class="choices">
-              <button>01 &nbsp; Request</button>
-              <button>02 &nbsp; Cassette</button>
-              <button>03 &nbsp; Response</button>
-              <button>04 &nbsp; Checks</button>
-            </div>
-            <div class="details">
-              <article><span>INPUT / MESSAGE</span><strong>Hello model</strong><code>ai_chat("Hello model", base_options)</code><p>Model &nbsp; gpt-replay</p></article>
-              <article><span>LOOKUP / LOCAL FILE</span><strong>Match found</strong><code>tests/fixtures/ai_cassettes</code><p>Mode &nbsp; replay</p></article>
-              <article><span>OUTPUT / MESSAGE</span><strong>hello from cassette</strong><code>chat_message</code><p>Recorded usage &nbsp; 12 tokens</p></article>
-              <article><span>RESULT / SCHEMA</span><strong>Valid</strong><code>schema_valid: true</code><p>Source &nbsp; strict replay</p></article>
-            </div>
-          </div>
-          <div class="bar">ai_enterprise_replay_showcase.kujo <b>VM</b></div>
+      <div class="replay-body">
+        <h2>Inside a recorded call<i></i></h2>
+        <div class="choices" role="group" aria-label="Replay steps">
+          <button aria-controls="record-0" aria-pressed="true"><svg class="glyph message-2" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#message-2"></use></svg>Request</button>
+          <button aria-controls="record-1" aria-pressed="false"><svg class="glyph device-floppy" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#device-floppy"></use></svg>Cassette</button>
+          <button aria-controls="record-2" aria-pressed="false"><svg class="glyph message-reply" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#message-reply"></use></svg>Response</button>
+          <button aria-controls="record-3" aria-pressed="false"><svg class="glyph checks" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#checks"></use></svg>Checks</button>
         </div>
-        <aside>
-          <p>Start with a prompt. Kujo identifies the request from its contents, excluding credentials.</p>
-          <p>Strict replay looks for a matching recording on disk. A missing recording stops the call.</p>
-          <p>The script reads the saved answer and usage data without contacting a model provider.</p>
-          <p>Check the response against a JSON schema. Run the same test again with the same input.</p>
-          <a href="https://github.com/kujolang/kujo/blob/main/examples/ai_enterprise_replay_showcase.kujo">View fixture ↗</a>
-        </aside>
+        <div class="details">
+          <article id="record-0">
+            <div><span>01 / INPUT / MESSAGE</span><strong>Hello model</strong><code>ai_chat("Hello model", base_options)</code><p>Model · gpt-replay</p></div>
+            <p>Start with a prompt. Kujo identifies the request from its contents, excluding credentials.</p>
+          </article>
+          <article id="record-1" hidden>
+            <div><span>02 / LOOKUP / LOCAL FILE</span><strong>Match found</strong><code>tests/fixtures/ai_cassettes</code><p>Mode · replay</p></div>
+            <p>Strict replay looks for a matching recording on disk. A missing recording stops the call.</p>
+          </article>
+          <article id="record-2" hidden>
+            <div><span>03 / OUTPUT / MESSAGE</span><strong>hello from cassette</strong><code>chat_message</code><p>Recorded usage · 12 tokens</p></div>
+            <p>The script reads the saved answer and usage data without contacting a model provider.</p>
+          </article>
+          <article id="record-3" hidden>
+            <div><span>04 / RESULT / SCHEMA</span><strong>Valid</strong><code>schema_valid: true</code><p>Source · strict replay</p></div>
+            <p>Check the response against a JSON schema. Run the same test again with the same input.</p>
+          </article>
+        </div>
+        <a href="https://github.com/kujolang/kujo/blob/main/examples/ai_enterprise_replay_showcase.kujo">View fixture <svg class="glyph arrow-up-right" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#arrow-up-right"></use></svg></a>
       </div>
     </div>
   </section>
   <section id="network">
     <div class="pin">
-      <h2><span>One</span> <span>script.</span><br>&nbsp; <span>Many</span> <span>inputs</span><i></i></h2>
+      <h2><span>One</span> <span>script.</span><br><span>Many</span> <span>inputs</span><i></i></h2>
       <p class="lead">Combine files, HTTP responses and local data. Choose which resources the script can use.</p>
       <div class="rail">
         <p>Read<code>read_file</code></p>
@@ -91,39 +97,41 @@
   <div class="dark" data-theme="kujo-dark">
     <section id="examples">
       <h2>Read the code<i></i></h2>
-      <div class="split">
-        <div>
-          <button aria-pressed="true" aria-controls="sum">01 &nbsp; Functions</button>
-          <button aria-pressed="false" aria-controls="loop">02 &nbsp; Collections</button>
-          <button aria-pressed="false" aria-controls="data">03 &nbsp; JSON</button>
-        </div>
-        <div class="samples">
-          <pre id="sum"><code>func double(n) {
+      <div class="examples">
+        <details open>
+          <summary><span>01</span>Functions<svg class="glyph plus" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#plus"></use></svg></summary>
+          <div class="sample"><pre><code>func double(n) {
     return n * 2
 }
 
-print(double(21))</code><samp>→ 42</samp></pre>
-          <pre id="loop"><code>let tools := ["ssg", "sitekit"]
+print(double(21))</code></pre><div><span>OUTPUT</span><samp>42</samp></div></div>
+        </details>
+        <details>
+          <summary><span>02</span>Collections<svg class="glyph plus" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#plus"></use></svg></summary>
+          <div class="sample"><pre><code>let tools := ["ssg", "sitekit"]
 for tool in tools {
     print(tool)
-}</code><samp>→ ssg
-→ sitekit</samp></pre>
-          <pre id="data"><code>let job := {"status": "ready"}
-print(to_json(job))</code><samp>→ {"status":"ready"}</samp></pre>
-        </div>
+}</code></pre><div><span>OUTPUT</span><samp>ssg
+sitekit</samp></div></div>
+        </details>
+        <details>
+          <summary><span>03</span>JSON<svg class="glyph plus" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#plus"></use></svg></summary>
+          <div class="sample"><pre><code>let job := {"status": "ready"}
+print(to_json(job))</code></pre><div><span>OUTPUT</span><samp>{"status":"ready"}</samp></div></div>
+        </details>
       </div>
-      <a href="https://kujolang.ai/examples/">Explore all examples ↗</a>
+      <a href="https://kujolang.ai/examples/">Explore all examples <svg class="glyph arrow-up-right" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#arrow-up-right"></use></svg></a>
     </section>
     <section id="tools">
       <h2>Built with Kujo<i></i></h2>
-      <p>This page starts with a Kujo script. Explore the tools behind it.</p>
+      <p>A Kujo script generates this page. Explore the tools behind it.</p>
       <div class="tools">
-        <a href="https://github.com/kujolang/ssg">SSG ↗<span>Generate pages</span></a>
-        <a href="https://sitekit.kujolang.ai/">SiteKit ↗<span>Style the interface</span></a>
-        <a href="https://kennel.kujolang.ai/">Kennel ↗<span>Find packages</span></a>
-        <a href="https://docs.kujolang.ai/">Docs ↗<span>Learn the language</span></a>
+        <a href="https://github.com/kujolang/ssg">SSG <svg class="glyph arrow-up-right" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#arrow-up-right"></use></svg><span>Generate pages</span></a>
+        <a href="https://sitekit.kujolang.ai/">SiteKit <svg class="glyph arrow-up-right" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#arrow-up-right"></use></svg><span>Style the interface</span></a>
+        <a href="https://kennel.kujolang.ai/">Kennel <svg class="glyph arrow-up-right" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#arrow-up-right"></use></svg><span>Find packages</span></a>
+        <a href="https://docs.kujolang.ai/">Docs <svg class="glyph arrow-up-right" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#arrow-up-right"></use></svg><span>Learn the language</span></a>
       </div>
-      <svg viewBox="0 0 1000 320" preserveAspectRatio="none" aria-hidden="true">
+      <svg class="branches" viewBox="0 0 1000 320" preserveAspectRatio="none" aria-hidden="true">
         <path d="M125 0V60L500 200V320"/><path d="M375 0V95L500 200"/>
         <path d="M625 0V95L500 200"/><path d="M875 0V60L500 200"/>
       </svg>
@@ -131,13 +139,13 @@ print(to_json(job))</code><samp>→ {"status":"ready"}</samp></pre>
     <section id="install">
       <h2>Get started<i></i></h2>
       <p>Install the Kujo runtime with npm.</p>
-      <div class="command"><code>npm install --global @kujolang/kujo-runtime</code><button aria-live="polite">Copy</button></div>
-      <a href="https://kujolang.ai/language/">Run your first script →</a>
+      <div class="command"><code>npm install --global @kujolang/kujo-runtime</code><button aria-live="polite"><svg class="glyph copy" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#copy"></use></svg><svg class="glyph check" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#check"></use></svg><span>Copy</span></button></div>
+      <a href="https://kujolang.ai/language/">Run your first script <svg class="glyph arrow-right" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#arrow-right"></use></svg></a>
     </section>
-    <footer><a class="brand" href="#top"><img src="/assets/images/kujo-logomark.svg" width="26" height="26" alt="">Kujo ↑</a>
-      <a href="https://kennel.kujolang.ai/">Kennel ↗</a>
-      <a href="https://github.com/kujolang/kujo">GitHub ↗</a>
-      <a href="https://docs.kujolang.ai/">Docs ↗</a>
+    <footer><a class="brand" href="#top"><img src="/assets/images/kujo-logomark.svg" width="26" height="26" alt="">Kujo <svg class="glyph arrow-up" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#arrow-up"></use></svg></a>
+      <a href="https://kennel.kujolang.ai/">Kennel <svg class="glyph arrow-up-right" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#arrow-up-right"></use></svg></a>
+      <a href="https://github.com/kujolang/kujo">GitHub <svg class="glyph arrow-up-right" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#arrow-up-right"></use></svg></a>
+      <a href="https://docs.kujolang.ai/">Docs <svg class="glyph arrow-up-right" aria-hidden="true" width="20" height="20"><use href="/assets/mockup/tabler.svg#arrow-up-right"></use></svg></a>
     </footer>
   </div>
 </main>

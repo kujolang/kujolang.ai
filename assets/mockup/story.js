@@ -1,34 +1,58 @@
 const all = (selector) => [...document.querySelectorAll(selector)];
 const get = (selector) => document.querySelector(selector);
-const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const reduced = matchMedia('(prefers-reduced-motion: reduce), (max-height: 600px), (max-width: 350px) and (max-height: 700px)');
 const compact = matchMedia('(max-width:760px), (max-aspect-ratio:1/1)');
 const clamp = (n) => Math.min(1, Math.max(0, n));
 const mix = (a, b, t) => a + (b - a) * t;
 
-const buttons = all('[aria-controls]');
-function select(button) {
-  for (const item of buttons) {
-    item.setAttribute('aria-pressed', item === button);
-    document.getElementById(item.getAttribute('aria-controls')).hidden = item !== button;
-  }
+const header = get('header');
+const toggle = get('.menu-toggle');
+const navigation = get('#navigation');
+const sectionLinks = all('#navigation a[href^="#"]');
+const narrow = matchMedia('(max-width: 920px)');
+function setMenu(open) {
+  toggle.setAttribute('aria-expanded', String(open));
+  navigation.classList.toggle('open', open);
 }
-buttons.forEach((button) => (button.onclick = () => select(button)));
-select(buttons[0]);
+toggle.addEventListener('click', () => setMenu(!navigation.classList.contains('open')));
+document.addEventListener('click', (event) => {
+  if (navigation.classList.contains('open') && (!header.contains(event.target) || event.target.closest('a'))) setMenu(false);
+});
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && navigation.classList.contains('open')) {
+    setMenu(false);
+    toggle.focus();
+  }
+});
+header.addEventListener('focusout', (event) => {
+  if (event.relatedTarget && !header.contains(event.relatedTarget)) setMenu(false);
+});
+narrow.addEventListener('change', () => setMenu(false));
+
 const copy = get('.command button');
+const caption = copy.querySelector('span');
+let resetCopy;
 copy.onclick = async () => {
   const command = get('.command code');
+  clearTimeout(resetCopy);
   try {
     await navigator.clipboard.writeText(command.textContent);
-    copy.textContent = 'Copied';
+    caption.textContent = 'Copied';
+    copy.classList.add('copied');
   } catch {
     const range = document.createRange();
     range.selectNodeContents(command);
     getSelection().removeAllRanges();
     getSelection().addRange(range);
-    copy.textContent = 'Selected';
+    caption.textContent = 'Selected';
+    copy.classList.remove('copied');
   }
-  setTimeout(() => (copy.textContent = 'Copy'), 1800);
+  resetCopy = setTimeout(() => {
+    caption.textContent = 'Copy';
+    copy.classList.remove('copied');
+  }, 1800);
 };
+all('.examples details').forEach((item) => item.addEventListener('toggle', invalidate));
 
 // Orthographic cubes. Each exposed face gets its own shade and edge.
 const canvas = get('canvas');
@@ -201,7 +225,7 @@ const hero = all('h1 span');
 const language = get('#language');
 const runtime = get('#runtime');
 const layers = all('.stage-names span');
-const steps = all('li');
+const steps = all('#runtime li');
 steps.forEach((step, i) => (step.value = i + 1));
 if (!reduced.matches) {
   hero.forEach((line, i) => {
@@ -253,24 +277,27 @@ const fan = get('#fan');
 const labels = all('.nodes span');
 const copyLines = all('#fan p');
 const replay = get('#replay');
-const panel = get('.window');
+const panel = get('.replay-body');
 const choices = all('.choices button');
 const records = all('.details article');
-const notes = all('aside p');
+
 const network = get('#network');
+const examples = get('#examples');
+const tools = get('#tools');
+const install = get('#install');
 const rail = all('.rail p');
-const paths = all('#tools path');
-const header = get('header');
+rail.forEach((item, i) => { item.dataset.step = '0' + (i + 1); });
+const paths = all('.branches path');
 const period = get('h1 i');
 let origin,
   selected = -1;
 function choose(index) {
   if (selected === index) return;
   selected = index;
+  panel.style.setProperty('--step', index);
   choices.forEach((choice, i) => {
     choice.setAttribute('aria-pressed', i === index);
-    notes[i].dataset.index = '0' + (i + 1) + ' / 04';
-    notes[i].hidden = records[i].hidden = i !== index;
+    records[i].hidden = i !== index;
   });
 }
 choices.forEach((choice, i) => {
@@ -278,7 +305,7 @@ choices.forEach((choice, i) => {
     choose(i);
     if (!reduced.matches)
       scrollTo({
-        top: replay.offsetTop + (replay.offsetHeight - h) * (0.19 + 0.22 * i),
+        top: replay.offsetTop + (replay.offsetHeight - h) * (i + 0.5) / 4,
         behavior: 'instant',
       });
   };
@@ -345,8 +372,8 @@ function voxel(list, center, coord, size, angle, tilt, color = 2) {
 function thread(y, time) {
   const x = w * (compact.matches ? 0.94 : 0.745);
   const fall = phase(y, 0, 1);
-  const fork = phase(y, 1.89, 2.49);
-  const gather = phase(y, 2.22, 2.9);
+  const fork = phase(y, 1.82, 2.16);
+  const gather = phase(y, 2.0, 2.65);
   const bend = [x, h * (0.76 - (y - 1.82) * 1.15)];
   const end = [mix(x, w * 0.5, gather), mix(h * 0.76, h * 0.5, gather)];
   if (y < 1.82) {
@@ -463,8 +490,8 @@ function branches(t, time, layoutChanged) {
 function graph(t, time) {
   const mobile = compact.matches;
   const build = phase(t, -0.08, 0.56);
-  const join = phase(t, 0.35, 2.25);
-  const leave = phase(t, 2.65, 3.6);
+  const join = phase(t, 0.35, 2.05);
+  const leave = phase(t, 2.2, 3.12);
   const center = [w * 0.5, h * (mobile ? 0.616 : 0.55) - leave * h * 0.56];
   const unit = Math.min(w * (mobile ? 0.024 : 0.014), h * 0.027) * build * (1 - leave);
   const voxels = [];
@@ -550,7 +577,7 @@ function machine(stage, time, offset) {
     voxel(voxels, root, at, size, yaw, tilt, i % 4 === index ? 1 : 2);
   }
   line([[root[0], offset + (compact.matches ? 0.34 * h : 0)], root], 1, light);
-  line([root, [root[0], offset + h]], 1, light);
+  line([root, [root[0], offset + (compact.matches ? 0.74 * h : h)]], 1, light);
   paint(voxels);
 }
 
@@ -560,10 +587,19 @@ function layout() {
   const intro = language.getBoundingClientRect();
   const ft = (scrollY - fan.offsetTop) / h;
   const rt = (scrollY - replay.offsetTop) / h;
+  const replayProgress = clamp(-replay.getBoundingClientRect().top / Math.max(1, replay.offsetHeight - h));
   const nt = (scrollY - network.offsetTop) / h;
-  const toolsBox = get('#tools svg').getBoundingClientRect();
+  const toolsBox = get('.branches').getBoundingClientRect();
   header.classList.toggle('scrolled', scrollY > 10);
-  header.classList.toggle('inverse', box.top < 45);
+  header.classList.toggle('inverse', box.top < header.offsetHeight);
+  const current = [language, replay, runtime, examples, tools, install].filter(
+    (section) => section.getBoundingClientRect().top <= header.offsetHeight + 1
+  ).pop();
+  for (const link of sectionLinks) {
+    const activeLink = current && link.hash === '#' + current.id;
+    if (activeLink && !link.hasAttribute('aria-current')) link.setAttribute('aria-current', 'location');
+    if (!activeLink && link.hasAttribute('aria-current')) link.removeAttribute('aria-current');
+  }
   const stage = clamp(-box.top / Math.max(1, box.height - h));
   const active = Math.min(3, Math.floor(stage * 4));
   layers.forEach((layer, i) => {
@@ -599,32 +635,18 @@ function layout() {
     const fade = compact.matches && i === 1 ? 1 - phase(ft, 0.51, 0.74) : 1 - phase(ft, 2.56, 2.93);
     p.style.opacity = still ? 1 : phase(ft, -0.19, 0.16) * fade;
   });
-  const exit = still ? 0 : phase(nt, -1.12, -0.57);
-  const flat = still ? 1 : phase(rt, -0.14, 0.57);
-  panel.style.setProperty('--gap', (1 - flat) * Math.min(w, h) * 0.24 + 'px');
-  panel.style.setProperty('--ghost', 1 - flat);
-  panel.style.transform =
-    'translateX(' +
-    (compact.matches ? 0 : 15 * (1 - flat)) +
-    'vw) rotateX(' +
-    54 * (1 - flat) +
-    'deg) rotateZ(' +
-    -34 * (1 - flat) +
-    'deg) translateX(' +
-    (compact.matches ? 0 : 13 * exit) +
-    'vw) scale(' +
-    (1 - 0.55 * exit) +
-    ')';
-  get('aside').style.opacity = phase(flat, 0.74, 1) * (1 - exit);
+  const enter = still ? 1 : phase(rt, -0.55, 0);
+  panel.style.transform = 'translateY(' + (1 - enter) * 32 + 'px)';
+  panel.style.opacity = enter;
   const settle = still ? 1 : phase(nt, -0.69, 0.32);
   all('#network h2 span').forEach((span, i) => {
     const distance = (1 - settle) * [0.06, 0.19, 0.34, 0.51][i];
     span.style.transform = 'translate(' + distance * (compact.matches ? 18 : 48) + 'vw,' + distance * 60 + 'vh)';
   });
   get('#network .lead').style.opacity = settle;
-  if (!still) choose(Math.floor(clamp((rt - 0.52) / 3.28) * 3.99));
+  if (!still) choose(Math.min(3, Math.floor(replayProgress * 4)));
   else if (selected < 0) choose(0);
-  const progress = still ? 1 : clamp((nt - 0.25) / 2.1);
+  const progress = still ? 1 : clamp((nt - 0.14) / 1.98);
   get('.rail').style.setProperty('--progress', progress * 100 + '%');
   rail.forEach((item, i) => {
     item.classList.toggle('lit', i <= progress * 5);
@@ -653,7 +675,7 @@ function render(now) {
   }
   ctx.clearRect(0, 0, w, h);
   if (reduced.matches) {
-    draw(0, 0);
+    if (h > 600 || (h >= 540 && w <= 500)) draw(0, 0);
     return;
   }
   const { y, ft, rt, nt, stage, box, toolsVisible, toolsBox, trail } = state;
@@ -705,6 +727,9 @@ function refresh() {
 addEventListener('resize', refresh);
 reduced.onchange = refresh;
 document.addEventListener('visibilitychange', refresh);
-addEventListener('scroll', invalidate, { passive: true });
+addEventListener('scroll', () => {
+  if (navigation.classList.contains('open')) setMenu(false);
+  invalidate();
+}, { passive: true });
 refresh();
 document.fonts.ready.then(refresh);
