@@ -21,7 +21,7 @@ seo_description: "Install Kujo Kiro 0.2.1 to trace requirements to tasks, run lo
 
 ## Install for a Kiro workspace
 
-Use Node.js 22 or later and [Kujo 1.11.0](https://github.com/kujolang/kujo/releases/tag/v1.11.0). Keep the extension checkout outside the project you want to open in Kiro.
+Use Node.js 22 or later and [Kujo 1.12.0](https://github.com/kujolang/kujo/releases/tag/v1.12.0). Keep the extension checkout outside the project you want to open in Kiro.
 
 ```sh
 git clone --branch v0.2.1 --single-branch https://github.com/kujolang/kujo-kiro.git

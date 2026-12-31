@@ -81,6 +81,6 @@ The [Ability repository](https://github.com/kujolang/ability) is the source of t
 
 ## Controlled execution and evidence
 
-The [current release](https://github.com/kujolang/ability/releases/tag/v1.3.1) targets the reviewed Kujo runtime and exports the portable v2 definition digest through the public API. See the [installation guide](https://docs.kujolang.ai/tools/ability/) for the exact runtime requirement. It includes the experimental application-assurance profile and local HTTP/OpenAPI controlled integration. Applications own authentication and business transactions; Dispatch owns replay. Stable Ability and receipt identities remain unchanged.
+The [current release](https://github.com/kujolang/ability/releases/tag/v1.3.1) targets the reviewed Kujo runtime and exports the portable v2 definition digest through the public API. See the [installation guide](https://docs.kujolang.ai/tools/ability/) for the exact runtime requirement. It includes the opt-in application-assurance profile and local HTTP/OpenAPI controlled integration. Applications own authentication and business transactions; Dispatch owns replay. Stable Ability and receipt identities remain unchanged.
 
 Wave C beta remains opt-in in the bounded single-effect required/deny domain, with alpha retained. Wave D handoffs remain alpha under a trusted local host. No remote participant trust or exactly-once guarantee is claimed.

@@ -48,7 +48,7 @@ Sources: https://github.com/BoundaryML/baml/blob/01f5c412c73c213846ea8cb6ead89d3
 
 ### Execution
 
-Kujo — Verified supported (language): The CLI includes a bytecode VM, an interpreter and optional JIT paths. Check which backends work with the runtime version and target you choose.
+Kujo — Verified supported (language): Kujo 1.12.0 runs checked Rust execution plans with bytecode fallback. You can select the interpreter or use --vm for ordinary bytecode. The legacy JIT flags do not generate native code.
 
 Sources: https://github.com/kujolang/kujo/blob/549bdb4d5aa8edc60a83c81bf3be4b1c688ad3e1/src/main.rs
 

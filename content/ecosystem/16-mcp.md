@@ -54,7 +54,7 @@ The Ability Gateway repository is private; public source access is not available
 
 ## Version 1.3.3
 
-MCP 1.3.3 targets Kujo 1.7.0 and retains `kujo mcp make` as a first-class generator command, standard MCP JSON-RPC methods, bounded scans, fail-closed configuration, audit-safe metadata, and a portable `kujo-ability` host package for Codex, Copilot, Cursor, VS Code, and generic MCP clients. Experimental controlled local STDIO Ability handoffs retain one-use host admission and bounded evidence references. Lost completion remains uncertain until the effect owner verifies it; Dispatch alone decides replay.
+MCP 1.3.3 targets Kujo 1.7.0 and retains `kujo mcp make` as a first-class generator command, standard MCP JSON-RPC methods, bounded scans, fail-closed configuration, audit-safe metadata, and a portable `kujo-ability` host package for Codex, Copilot, Cursor, VS Code, and generic MCP clients. Opt-in local STDIO Ability handoffs retain one-use host admission and bounded evidence references. Lost completion remains uncertain until the effect owner verifies it; Dispatch alone decides replay.
 
 Wave C beta remains opt-in in the bounded single-effect required/deny domain, with alpha retained. Wave D handoffs remain alpha under a trusted local host. No remote participant trust or exactly-once guarantee is claimed.
 

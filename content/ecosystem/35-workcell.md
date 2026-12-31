@@ -50,7 +50,7 @@ The [Workcell repository](https://github.com/kujolang/workcell) includes install
 
 ## Version 1.3.1
 
-Workcell 1.3.1 requires Kujo 1.11.0 and includes retained-workspace observations, experimental checked Git boundaries, and cancellation improvements alongside bounded preservation and portable execution results. The Git CAS assurance profile and controlled process participant are experimental; Dispatch decides replay. Stable Docker/Podman scope and remote-adapter alpha boundaries remain unchanged.
+Workcell 1.3.1 requires Kujo 1.11.0 and includes retained-workspace observations, opt-in checked Git boundaries, and cancellation improvements alongside bounded preservation and portable execution results. The Git CAS assurance profile and controlled process participant are opt-in; Dispatch decides replay. Stable Docker/Podman scope and remote-adapter alpha boundaries remain unchanged.
 
 Wave C beta remains opt-in in the bounded single-effect required/deny domain, with alpha retained. Wave D handoffs remain alpha under a trusted local host. No remote participant trust or exactly-once guarantee is claimed.
 

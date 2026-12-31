@@ -173,9 +173,9 @@ Where does the program run?
 
 ### Kujo
 
-VM, interpreter and optional JIT paths
+Checked VM plans, bytecode and interpreter
 
-verified-supported · language: The CLI includes a bytecode VM, an interpreter and optional JIT paths. Check which backends work with the runtime version and target you choose.
+verified-supported · language: Kujo 1.12.0 runs checked Rust execution plans with bytecode fallback. You can select the interpreter or use --vm for ordinary bytecode. The legacy JIT flags do not generate native code.
 
 https://github.com/kujolang/kujo/blob/549bdb4d5aa8edc60a83c81bf3be4b1c688ad3e1/src/main.rs
 

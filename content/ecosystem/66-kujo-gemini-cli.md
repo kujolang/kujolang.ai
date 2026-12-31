@@ -10,7 +10,7 @@ order: 660
 install_command: "gemini extensions install ./kujo-gemini-cli"
 github_url: "https://github.com/kujolang/kujo-gemini-cli"
 launch_story: "Check a file against an approved checksum, see whether it passed, and keep the receipt."
-scope_note: "Use Gemini CLI 0.71.1, Kujo 1.11.0, and Node.js 22 or later. Live model runs use your Gemini CLI authentication."
+scope_note: "Use Gemini CLI 0.71.1, Kujo 1.12.0, and Node.js 22 or later. Live model runs use your Gemini CLI authentication."
 version: "0.9.3"
 latest_release_url: "https://github.com/kujolang/kujo-gemini-cli/releases/tag/v0.9.3"
 release_status: "Gemini CLI 0.71.1 passed on Linux with scripted responses."
@@ -21,7 +21,7 @@ seo_description: "Install Kujo for Gemini CLI 0.9.3 to check artifacts locally, 
 
 ## Install the extension
 
-Put Gemini CLI 0.71.1, [Kujo 1.11.0](https://github.com/kujolang/kujo/releases/tag/v1.11.0), and Node.js 22 or later on your path. Download the [extension archive](https://github.com/kujolang/kujo-gemini-cli/releases/download/v0.9.3/kujo-gemini-cli-0.9.3.tar.gz) and its [SHA256SUMS file](https://github.com/kujolang/kujo-gemini-cli/releases/download/v0.9.3/SHA256SUMS) into the same folder.
+Put Gemini CLI 0.71.1, [Kujo 1.12.0](https://github.com/kujolang/kujo/releases/tag/v1.12.0), and Node.js 22 or later on your path. Download the [extension archive](https://github.com/kujolang/kujo-gemini-cli/releases/download/v0.9.3/kujo-gemini-cli-0.9.3.tar.gz) and its [SHA256SUMS file](https://github.com/kujolang/kujo-gemini-cli/releases/download/v0.9.3/SHA256SUMS) into the same folder.
 
 ```sh
 shasum -a 256 -c SHA256SUMS &&

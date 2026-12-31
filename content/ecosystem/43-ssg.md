@@ -9,7 +9,7 @@ order: 430
 install_command: "kennel add ssg"
 github_url: "https://github.com/kujolang/ssg"
 launch_story: "An agent-inspectable publishing pipeline where content and generated output remain visible."
-scope_note: "SSG 1.2.1 hardens publication boundaries and requires esbuild 0.28.2 for minified builds. Experimental public read-only WebMCP remains enabled by default with ten local Ability workflows. The independently versioned Ability pack is 1.0.0; builds require approval and keyed idempotency. No hosted deployment service or deploy Ability is included."
+scope_note: "SSG 1.2.1 hardens publication boundaries and requires esbuild 0.28.2 for minified builds. Public read-only WebMCP remains enabled by default with ten local Ability workflows. The independently versioned Ability pack is 1.0.0; builds require approval and keyed idempotency. No hosted deployment service or deploy Ability is included."
 keywords: "SSG, Kujo ecosystem, Showcase, Publishing"
 seo_title: "SSG — Kujo Ecosystem"
 version: "1.2.2"

@@ -9,7 +9,7 @@ order: 100
 install_command: "kennel add github:kujolang/agents-sdk@v1.1.4 --alias agents-sdk"
 github_url: "https://github.com/kujolang/agents-sdk"
 launch_story: "Build local agents with explicit tools, approvals, state, and run evidence."
-scope_note: "Version 1.1.3 hardens approvals, state recovery, storage, retries, and token accounting while preserving public contracts. Use Kujo 1.6.0+ and Kennel 1.1.0+. Controlled Ability handoffs remain experimental; the host owns provider permissions and cost governance."
+scope_note: "Version 1.1.3 hardens approvals, state recovery, storage, retries, and token accounting while preserving public contracts. Use Kujo 1.6.0+ and Kennel 1.1.0+. Controlled Ability handoffs remain opt-in; the host owns provider permissions and cost governance."
 keywords: "Agents SDK, Kujo ecosystem, Primitive, Agents"
 seo_title: "Agents SDK — Build Inspectable Agent Runtimes | Kujo"
 version: "1.1.4"
@@ -30,7 +30,7 @@ Build local agents with explicit tools, approvals, state, and run evidence.
 
 ## Operating boundary
 
-Version 1.1.3 hardens approvals, state recovery, storage, retries, and token accounting while preserving public contracts. Use Kujo 1.6.0+ and Kennel 1.1.0+. Controlled Ability handoffs remain experimental; the host owns provider permissions and cost governance.
+Version 1.1.3 hardens approvals, state recovery, storage, retries, and token accounting while preserving public contracts. Use Kujo 1.6.0+ and Kennel 1.1.0+. Controlled Ability handoffs remain opt-in; the host owns provider permissions and cost governance.
 
 ## Version 1.1.3
 

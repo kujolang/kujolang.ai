@@ -13,7 +13,7 @@ launch_story: "What happens if checkout submits a receipt twice? Run the same re
 scope_note: "Developer preview for local evaluation. Public SMTP, Internet delivery and production capacity remain uncertified."
 version: "0.1.0"
 latest_release_url: "https://github.com/kujolang/email/releases/tag/v0.1.0"
-release_status: "Download the v0.1.0 source preview from GitHub and run it with Kujo 1.11.0."
+release_status: "Download the v0.1.0 source preview from GitHub and run it with Kujo 1.12.0."
 last_updated: "2026-12-28"
 keywords: "Kujo Email, transactional email, SMTP, HTTPS, local mail queue, idempotency, suppression, MCP"
 seo_title: "Kujo Email — Test transactional mail and retries locally"
@@ -26,7 +26,7 @@ Kujo Email accepts transactional messages over the CLI, SMTP or HTTPS and stores
 
 ## Try the local preview
 
-Install [Kujo 1.11.0](https://github.com/kujolang/kujo/releases/tag/v1.11.0), clone the tagged source with the command above and open the checkout.
+Install [Kujo 1.12.0](https://github.com/kujolang/kujo/releases/tag/v1.12.0), clone the tagged source with the command above and open the checkout.
 
 ```sh
 cd email

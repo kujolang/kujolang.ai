@@ -9,12 +9,12 @@ order: 30
 install_command: "git clone --branch v0.2.0 https://github.com/kujolang/source.git"
 github_url: "https://github.com/kujolang/source"
 launch_story: "Make the path from an agent's proposal to accepted code explicit and inspectable."
-scope_note: "Source 0.2.0 is an experimental self-hosted Node.js application. Use Git and npm, not kennel add. Local demos use scripted contributors. The Cloudflare profile runs review locally and canonical Git on Artifacts. Exposed deployments require the documented storage, TLS and writer controls."
+scope_note: "Source 0.2.0 is a self-hosted Node.js application in preview. Use Git and npm, not kennel add. Local demos use scripted contributors. The Cloudflare profile runs review locally and canonical Git on Artifacts. Exposed deployments require the documented storage, TLS and writer controls."
 keywords: "Source, Kujo, Git review, agent collaboration, evidence, Cloudflare Artifacts"
 seo_title: "Source — Git Review for Agent Contributions"
 version: "0.2.0"
 latest_release_url: "https://github.com/kujolang/source/releases/tag/v0.2.0"
-release_status: "Published MIT feature release. Experimental 0.x software; publication does not certify production readiness."
+release_status: "Published MIT feature release. Early 0.x software; publication does not certify production readiness."
 last_updated: "2026-11-10"
 ---
 
@@ -59,7 +59,7 @@ The [recorded live profile](https://github.com/kujolang/source/blob/v0.2.0/docs/
 
 ## Operating boundary
 
-Version 0.2.0 is an experimental release for evaluation and integration. JSON storage is single-process. Exposed deployments require PostgreSQL, shared durable Git storage, TLS and writer controls. Synchronous PostgreSQL maintenance lacks atomic rollback across records, and a worker timeout does not guarantee cancellation of arbitrary action handlers.
+Version 0.2.0 is a developer preview for evaluation and integration. JSON storage is single-process. Exposed deployments require PostgreSQL, shared durable Git storage, TLS and writer controls. Synchronous PostgreSQL maintenance lacks atomic rollback across records, and a worker timeout does not guarantee cancellation of arbitrary action handlers.
 
 Local validation includes actual Source history, isolated component tests, browser staging, worker crash recovery and coordinated restore. Those proofs do not certify deployment failover, sustained production capacity or 1,000-agent end-to-end operation.
 
