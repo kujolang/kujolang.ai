@@ -952,10 +952,10 @@
       "default_branch": "main",
       "default_commit": "38e7900a16f8482d12ad6b8b6a15f538d7ee3099",
       "source_commit": "38e7900a16f8482d12ad6b8b6a15f538d7ee3099",
-      "release_tag": "v0.1.1",
-      "release_url": "https://github.com/kujolang/publishing-house-factory/releases/tag/v0.1.1",
+      "release_tag": "v0.2.0",
+      "release_url": "https://github.com/kujolang/publishing-house-factory/releases/tag/v0.2.0",
       "release_status": "Published GitHub release",
-      "package_version": "0.1.1",
+      "package_version": "0.2.0",
       "fields": {
         "audience": {
           "summary": "Editorial teams producing a reviewable article and adaptations from supplied source material.",
@@ -1332,8 +1332,8 @@
         "image_path": "docs/factory-floor.png",
         "label": "Recorded live editorial campaign; package awaits human review"
       },
-      "release_commit": "dd546b1fd0439f348708a39fd0ddd42475e4b9a5",
-      "release_checked": "2026-12-23"
+      "release_commit": "c3c5916040df34079610cdc74b87a1a447ec7cd1",
+      "release_checked": "2027-01-01"
     },
     {
       "id": "webops-factory",
