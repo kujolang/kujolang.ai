@@ -1342,10 +1342,10 @@
       "default_branch": "main",
       "default_commit": "a2aba2c63777f37bf47d64dc93748949658b977b",
       "source_commit": "a2aba2c63777f37bf47d64dc93748949658b977b",
-      "release_tag": "v0.1.1",
-      "release_url": "https://github.com/kujolang/webops-factory/releases/tag/v0.1.1",
+      "release_tag": "v0.2.0",
+      "release_url": "https://github.com/kujolang/webops-factory/releases/tag/v0.2.0",
       "release_status": "Published GitHub release",
-      "package_version": "0.1.1",
+      "package_version": "0.2.0",
       "fields": {
         "audience": {
           "summary": "Owners of bounded static exports needing scoped metadata, image-alternative and internal-link fixes on a disposable copy.",
@@ -1613,8 +1613,8 @@
         "image_path": "docs/factory-floor.png",
         "label": "Recorded live repair evidence; narrated demo listening not attested"
       },
-      "release_commit": "82eaa57036af4b5ac444704c3498e84587f8024c",
-      "release_checked": "2026-12-23"
+      "release_commit": "7c934147f0780ca1217601d0accde5abf242d913",
+      "release_checked": "2026-12-31"
     },
     {
       "id": "product-launch-factory",

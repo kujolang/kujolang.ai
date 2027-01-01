@@ -77,7 +77,7 @@ test('release claims match verified publication records and clone commands match
     assert.equal(field(source, 'latest_release_url'), record.release_url);
     assert.equal(field(source, 'release_status'), `Published ${record.release_tag}`);
     const install = field(source, 'install_command');
-    if (slug === 'software-factory') {
+    if (slug === 'software-factory' || slug === 'webops-factory') {
       assert.ok(install.startsWith(`git clone --branch ${record.release_tag} ${record.repository}.git`));
     } else {
       assert.doesNotMatch(install, /checkout|--branch/);

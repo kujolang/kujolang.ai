@@ -1,37 +1,37 @@
 ---
 title: "WebOps Factory"
 custom_url: "webops-factory"
-description: "Inspect a static site and review a bounded repair candidate."
+description: "Inspect a static site offline, compare snapshots and review a verified repair candidate."
 featured_image: "/assets/images/ecosystem/webops-factory.webp"
 social_image: "/assets/images/social/webops-factory.jpg"
 section: "Factories"
 template: factory
 order: 930
-install_command: "git clone https://github.com/kujolang/webops-factory.git\ncd webops-factory"
+install_command: "git clone --branch v0.2.0 https://github.com/kujolang/webops-factory.git\ncd webops-factory"
 github_url: "https://github.com/kujolang/webops-factory"
 launch_story: "Site maintainers with a static export who want to inspect a patch before applying it themselves."
 scope_note: "Local software. Inspect the setup guide and review boundaries before authorizing live model calls."
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 seo_title: "WebOps Factory \u2014 Kujo Factories"
-release_status: "Published v0.1.1"
-version: "v0.1.1"
-latest_release_url: "https://github.com/kujolang/webops-factory/releases/tag/v0.1.1"
+release_status: "Published v0.2.0"
+version: "v0.2.0"
+latest_release_url: "https://github.com/kujolang/webops-factory/releases/tag/v0.2.0"
 ---
 
 ## What you give it
 
-A JSON mission such as `examples/studio.json`, pointing to a static export directory. Supported files include HTML, CSS, SVG, common images, text and XML. Intake is limited to 120 files and 8 MB; worker context is limited to 150 KB. Scripts, event handlers, frames, active embeds and symlinks are rejected.
+Provide a static export and a site profile such as `examples/docs.json`. Inspection accepts up to 480 files. Repairs accept up to 120. Both have an 8 MB input limit. Use plain HTML, CSS, SVG, common images, text or XML. Scripts, event handlers, frames, active embeds and symlinks are rejected.
 
 ## What happens
 
-1. The controller copies admitted source files and runs SiteProbe and Lens. The original directory is preserved.
-2. Metadata Auditor proposes missing or empty titles and descriptions. Accessibility Auditor supplies missing image alt attributes. Link Health Auditor proposes existing local targets for broken file links.
-3. Trusted code accepts values for known findings and applies only the four supported operations. Agents cannot introduce commands, arbitrary HTML or new operations.
-4. The controller repeats the crawl and browser checks. An independent model reviewer examines the exact patch. Failed checks or requested revisions leave the run blocked.
+1. Inspect a local copy without signing in. Compare snapshots to see new issues, resolved findings and gaps in coverage.
+2. Choose owner-authored fixes, a labeled rehearsal or separately authorized live proposals. Metadata Auditor handles titles and descriptions, Accessibility Auditor handles missing image alternatives and Link Health Auditor proposes existing local destinations.
+3. The controller applies only validated values to a candidate copy. It repeats the checks on affected pages and preserves the original.
+4. Review the patch and browser evidence. Live proposals include independent model review. A human decides whether to use the candidate.
 
 ## What you receive
 
-`before/` and `candidate/` directories, before/after findings JSON, retained specialist and review responses, `patches/repairs.diff`, SiteProbe and Lens artifacts under `evidence/`, and a `package.json` binding the candidate and evidence to file hashes.
+A v2 inspection retains findings, coverage and a checksummed `packet.json`. Candidate runs add a repaired copy, `patches/repairs.diff` and before-and-after evidence. Compare local runs, query the read-only MCP tools or export a verified packet for review.
 
 ## Factory Floor and demonstration
 
@@ -41,20 +41,21 @@ FACTORY_MEDIA
 
 ## Accountability and verification
 
-The static audit examines every imported HTML page; SiteProbe adds bounded crawl evidence. Lens captures the homepage at desktop and mobile sizes. The independent review is a model judgment; a human still reviews the patch and candidate. Fixture mode uses fixed proposals with real crawl/browser checks and remains labeled. Live mode makes provider calls.
+SiteProbe crawls the copy, Lens checks desktop and mobile layouts, and ContentGraph identifies pages that may need incoming links. You can import SearchBridge measurements from a local file. Check coverage alongside the findings. A missing page is a gap in evidence.
 
 ## Installation and first run
 
 macOS or Linux, Git, Python 3.10+, Node 26.12.1 or later 26.x and a Codex account for live workers. Setup installs pinned sources, Kujo and Chromium. Linux may need Playwright system libraries; use the setup guide. Native Windows is unsupported; use a compatible WSL environment.
 
-Read the [authoritative setup guide](https://github.com/kujolang/webops-factory/blob/82eaa57036af4b5ac444704c3498e84587f8024c/docs/AGENT-SETUP.md). The clone command gets the current default branch. Follow the setup guide in your checkout for current requirements. Install the dependencies and pinned tools:
+Read the [authoritative setup guide](https://github.com/kujolang/webops-factory/blob/7c934147f0780ca1217601d0accde5abf242d913/docs/AGENT-SETUP.md). The clone command selects v0.2.0. Install the pinned tools and inspect a sample site without signing in.
 
 ```sh
 npm ci
 npm run setup
+python3 src/factory.py inspect examples/docs.json
 ```
 
-Authenticate separately with `npm run login`. Live execution uses your provider allowance and needs your authorization. Authentication reuse, where supported, copies only auth into the factory’s private ignored home, not personal tools or hooks.
+Only for live proposals, authenticate separately with `npm run login`. Live execution uses your provider allowance and needs your authorization. Authentication reuse, where supported, copies only auth into the factory’s private ignored home, not personal tools or hooks.
 
 Run local checks:
 
@@ -66,18 +67,18 @@ npm run verify
 Start the loopback Factory Floor with `npm start`, then open `http://127.0.0.1:4383`. In another terminal, an authorized live run uses:
 
 ```sh
-npm run factory -- run examples/studio.json --live
+python3 src/factory.py propose examples/studio.json --live
 ```
 
 For a read-only recorded example, use `npm run demo` then `npm start`. This imports evidence without making model calls.
 
-Use `--fixture` instead of `--live` for fixed proposals with real checks. Verify a retained package with `npm run factory -- verify RUN_ID`.
+Use `--fixture` instead of `--live` for fixed proposals with real checks. Verify a legacy v1 package with `npm run factory -- verify RUN_ID`.
 
 ## Release status and limitations
 
-Published GitHub release [v0.1.1](https://github.com/kujolang/webops-factory/releases/tag/v0.1.1). This page uses commit [`82eaa57036af`](https://github.com/kujolang/webops-factory/tree/82eaa57036af4b5ac444704c3498e84587f8024c).
+Published GitHub release [v0.2.0](https://github.com/kujolang/webops-factory/releases/tag/v0.2.0). This page uses commit [`7c934147f078`](https://github.com/kujolang/webops-factory/tree/7c934147f0780ca1217601d0accde5abf242d913).
 
-Only missing or empty titles and descriptions, missing image alt attributes and broken internal file links are repairable. This is not general website repair or full accessibility compliance. Fragment-only links, external link health, rankings and analytics are outside scope. No automatic retry/resume, original-site mutation or deployment is implemented.
+Only missing or empty titles and descriptions, missing image alt attributes and broken internal file links are repairable. Fragment checks are advisory. This workflow does not certify accessibility, guarantee rankings or deploy changes. Interrupted offline work can resume after the source is checked. Live calls require explicit authorization.
 
 ## Related tools and factories
 
@@ -85,4 +86,4 @@ Only missing or empty titles and descriptions, missing image alt attributes and 
 
 ## Get started
 
-[Read the setup guide](https://github.com/kujolang/webops-factory/blob/82eaa57036af4b5ac444704c3498e84587f8024c/docs/AGENT-SETUP.md), [inspect the source](https://github.com/kujolang/webops-factory/tree/82eaa57036af4b5ac444704c3498e84587f8024c) or [compare all five factories](/ecosystem/factories/). Kujo remains the programming language and runtime beneath this wider set of tools; [start with the language](/language/) if you want to write your own programs.
+[Follow the WebOps Factory guide](https://docs.kujolang.ai/showcases/webops-factory/), [read the setup guide](https://github.com/kujolang/webops-factory/blob/7c934147f0780ca1217601d0accde5abf242d913/docs/AGENT-SETUP.md), [inspect the source](https://github.com/kujolang/webops-factory/tree/7c934147f0780ca1217601d0accde5abf242d913) or [compare all five factories](/ecosystem/factories/). Kujo remains the programming language and runtime beneath this wider set of tools; [start with the language](/language/) if you want to write your own programs.
