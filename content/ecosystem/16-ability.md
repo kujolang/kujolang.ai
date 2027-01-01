@@ -57,7 +57,7 @@ For local use, an MCP host can start the Kujo Ability STDIO bridge and connect i
 
 The Kujo Ability Gateway runs a controlled beta at [ability.kujolang.ai](https://ability.kujolang.ai). It supplies authenticated discovery and an application execution boundary. Access remains controlled; the gateway repository is private.
 
-The [public Kujo MCP server 0.3.0](https://github.com/kujolang/kujolang-mcp/releases/tag/v0.3.0) at `mcp.kujolang.ai` provides read-only catalog search, quickstarts and versioned documentation. It should not hold customer credentials or become the privileged Ability execution plane.
+The [public Kujo MCP server](https://github.com/kujolang/kujolang-mcp/releases/tag/v0.3.0) at `mcp.kujolang.ai` provides read-only catalog search, quickstarts and versioned documentation. It should not hold customer credentials or become the privileged Ability execution plane.
 
 ## CMS and SSG
 
