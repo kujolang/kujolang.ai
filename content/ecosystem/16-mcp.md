@@ -24,6 +24,14 @@ release_status: "Version identifies the published release. The Kennel command se
 
 Kujo MCP is a released framework and scaffold for MCP servers with tools, resources, path guards, authentication, limits, safety tiers, and multi-root workspaces. It also includes the portable Ability host package for projecting reviewed Ability contracts into MCP tools.
 
+## Try the public Kujo MCP server
+
+[Kujo MCP server 0.3.0](https://github.com/kujolang/kujolang-mcp/releases/tag/v0.3.0) is a hosted, read-only preview. Connect an MCP client to `https://mcp.kujolang.ai/mcp` over Streamable HTTP. No account, API key or local server is required.
+
+Ask your agent to help you run your first Kujo program. It can use `get_kujo_quickstart` with `{"recipe":"hello-world"}` to show the file, command and expected output. You run the example locally.
+
+The server has nine tools, seven quickstarts, 14 resources and three prompts. Search versioned docs, browse every catalog page, choose a stack and check installation guidance. See the [public server guide](https://docs.kujolang.ai/tools/mcp/#public-catalog-and-application-gateways) for the full list.
+
 ## Why it belongs in Kujo
 
 A guarded gateway for exposing useful capabilities to agents through explicit contracts.
