@@ -262,10 +262,17 @@ async function draw(t) {
     pop("passed.", 904, 570, 138, u - 0.15);
     type("next_owner: human", 917, 845, 82, (u - 0.68) * 1.05);
   } else {
-    logo(c, 480, 257 - 610 * p, 309);
-    pop("Kujo", 880, 510, 223, u - 0.09, B);
-    mid("Chain of Command", 960, 710, 98 * e((u - 0.28) * 2.4), B);
-    mid("agents.kujolang.ai", 960, 845, 61 * e((u - 0.46) * 2.5), B);
+    logo(c, 525, 154 - 480 * p, 273);
+    pop("Kujo", 873, 375, 211, u - 0.09, B);
+    const reveal = e((u - 0.18) * 2.9);
+    clip(0, 476, 1920, 160, () =>
+      mid("Get all 28 Chain of Command agents", 960, 584 + 135 * (1 - reveal), 73, B),
+    );
+    const width = 1130 * e((u - 0.39) * 2.8);
+    clip(960 - width / 2, 670, width, 160, () => {
+      box(395, 670, 1130, 160);
+      mid("agents.kujolang.ai", 960, 780, 88);
+    });
   }
   if (i < 11 && u > 3.62) {
     for (let j = 0; j < 7; j++) {
